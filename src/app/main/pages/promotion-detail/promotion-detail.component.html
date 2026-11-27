@@ -2,8 +2,8 @@
 <div class="promo-detail-layout">
   @if (promotion(); as promo) {
   <main class="pd-main">
-    <button class="pd-back" (click)="goBack()">
-      ← Back to Promotions
+    <button class="pd-back" (click)="goBack()" i18n>
+      ← Volver a las promociones
     </button>
 
     <div class="pd-content">
@@ -20,23 +20,21 @@
         <h1 class="pd-title">{{ promo.contenidoPromocional }}</h1>
 
         <section class="pd-section">
-          <h2 class="pd-section-title">Promotion Details</h2>
-          <p class="pd-text"><strong>Restaurant:</strong> {{ promo.razonSocial }}</p>
+          <h2 class="pd-section-title" i18n>Detalle de la promoción</h2>
+          <p class="pd-text" i18n><strong>Restaurante:</strong> {{ promo.razonSocial }}</p>
           @if (promo.nomSucursal) {
-            <p class="pd-text"><strong>Branch:</strong> {{ promo.nomSucursal }}</p>
+            <p class="pd-text" i18n><strong>Sucursal:</strong> {{ promo.nomSucursal }}</p>
           }
           @if (promo.costoClick) {
-            <p class="pd-text"><strong>Cost per Click:</strong> ${{ promo.costoClick }}</p>
+            <p class="pd-text" i18n><strong>Costo por clic:</strong> ${{ promo.costoClick }}</p>
           }
         </section>
 
         <section class="pd-section">
-          <h2 class="pd-section-title">Terms &amp; Conditions</h2>
+          <h2 class="pd-section-title" i18n>Condiciones</h2>
           <ul class="pd-list">
-            <li>Offer valid for dine-in only.</li>
-            <li>Valid until {{ promo.fechaFinVigencia | date:'mediumDate' }}</li>
-            <li>Not valid on public holidays or special events.</li>
-            <li>Subject to availability at the participating restaurant location.</li>
+            <li i18n>Válida hasta el {{ promo.fechaFinVigencia | date:'mediumDate' }}.</li>
+            <li i18n>Sujeta a disponibilidad en la sucursal.</li>
           </ul>
         </section>
       </section>
@@ -44,34 +42,39 @@
       <!-- COLUMNA DERECHA -->
       <aside class="pd-aside">
         <section class="pd-card pd-cta-card">
-          <h3>Reserve Now</h3>
-          <p>Secure your table at {{ promo.razonSocial }}.</p>
+          <h3 i18n>Reservá ahora</h3>
+          <p i18n>Asegurá tu mesa en {{ promo.razonSocial }}.</p>
           <button class="pd-btn-primary"
-                  [routerLink]="promo.nroSucursal ? ['/reservar', promo.nroRestaurante, promo.nroSucursal] : ['/restaurantes', promo.nroRestaurante]">
-            Reserve Now →
+                  [routerLink]="promo.nroSucursal ? ['/reservar', promo.nroRestaurante, promo.nroSucursal] : ['/restaurantes', promo.nroRestaurante]"
+                  i18n>
+            Reservar →
           </button>
         </section>
 
         <section class="pd-card">
-          <h4 class="pd-aside-title">Validity Period</h4>
-          <p class="pd-text">
-            <strong>Start:</strong> {{ promo.fechaIniVigencia | date:'mediumDate' }}<br>
-            <strong>End:</strong> {{ promo.fechaFinVigencia | date:'mediumDate' }}
+          <h4 class="pd-aside-title" i18n>Vigencia</h4>
+          <p class="pd-text" i18n>
+            <strong>Desde:</strong> {{ promo.fechaIniVigencia | date:'mediumDate' }}<br>
+            <strong>Hasta:</strong> {{ promo.fechaFinVigencia | date:'mediumDate' }}
           </p>
         </section>
 
         <section class="pd-card">
-          <h4 class="pd-aside-title">Participating Location</h4>
+          <h4 class="pd-aside-title" i18n>Dónde vale</h4>
           <p class="pd-text"><strong>{{ promo.razonSocial }}</strong></p>
-          <p class="pd-text">Branch: {{ promo.nomSucursal || 'All branches' }}</p>
+          @if (promo.nomSucursal) {
+            <p class="pd-text" i18n>Sucursal: {{ promo.nomSucursal }}</p>
+          } @else {
+            <p class="pd-text" i18n>Todas las sucursales</p>
+          }
         </section>
       </aside>
     </div>
   </main>
   } @else {
-    <p class="pd-text">Promotion not found.</p>
+    <p class="pd-text" i18n>No encontramos la promoción.</p>
   }
 </div>
 } @else {
-  <div class="pd-loading">Loading promotion…</div>
+  <div class="pd-loading" i18n>Cargando la promoción…</div>
 }

@@ -6,9 +6,9 @@
     <section class="hero">
       <div class="hero-overlay"></div>
       <div class="hero-content">
-        <h1 class="hero-title">Your next great meal awaits.</h1>
-        <p class="hero-subtitle">
-          Discover and book the best restaurants in your city.
+        <h1 class="hero-title" i18n>Tu próxima gran comida te espera.</h1>
+        <p class="hero-subtitle" i18n>
+          Descubrí y reservá los mejores restaurantes de tu ciudad.
         </p>
 
         <!-- Req 10: buscador en lenguaje natural -->
@@ -22,25 +22,23 @@
       </div>
     </section>
 
-    <!-- EXCLUSIVE PROMOTIONS -->
+    <!-- PROMOCIONES -->
     <section class="section section-promos">
       <div class="section-header">
         <div>
-          <h2>Exclusive Promotions</h2>
-          <p class="section-subtitle">Handpicked deals at top restaurants.</p>
+          <h2 i18n>Promociones exclusivas</h2>
+          <p class="section-subtitle" i18n>Las mejores ofertas de los restaurantes de Córdoba.</p>
         </div>
-        <button class="btn-link">View all</button>
+        <button class="btn-link" i18n>Ver todas</button>
       </div>
 
       <div class="promotions-grid">
         @for (promo of promos(); track promo.nroRestaurante + '-' + promo.nroIdioma + '-' + promo.nroContenido) {
           <rs-promotion-card [promotion]="promo"></rs-promotion-card>
+        } @empty {
+          <p class="section-empty" i18n>Por el momento no hay promociones.</p>
         }
       </div>
-
-      <ng-template #emptyPromos>
-        <p class="section-empty">No promotions available at the moment.</p>
-      </ng-template>
     </section>
   </main>
 </div>

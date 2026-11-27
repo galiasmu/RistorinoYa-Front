@@ -41,7 +41,7 @@ export class HomeComponent implements OnInit {
         this.loading.set(false);
       },
       error: () => {
-        this.error.set('No se pudieron cargar las promociones');
+        this.error.set($localize`No se pudieron cargar las promociones`);
         this.loading.set(false);
       }
     });
