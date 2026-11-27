@@ -1,7 +1,7 @@
 import { CommonModule } from '@angular/common';
 import { Component } from '@angular/core';
 import { Router, RouterModule } from '@angular/router';
-import { AuthResource } from '../../../home/api/resources/auth-resource';
+import { AuthResource } from '../../../main/api/resources/auth-resource';
 import { AuthService } from '../../../core/services/auth-service';
 import { ISesion } from '../../../core/models/i-sesion';
 
