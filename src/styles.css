@@ -9,6 +9,7 @@
   --radius-lg: 16px;
   --radius-xl: 24px;
   --shadow-soft: 0 18px 40px rgba(0, 0, 0, 0.55);
+  color-scheme: dark;
 }
 
 *,
@@ -29,6 +30,17 @@ button {
   font-family: inherit;
 }
 
+/* El footer queda abajo aunque la página sea corta */
+app-root > .layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+app-root > .layout > main {
+  flex: 1;
+}
+
 /* Páginas del portal: formularios, tarjetas y grilla de reservas */
 .page {
   max-width: 1120px;
@@ -46,6 +58,15 @@ button {
 
 .page a:not(.btn) {
   color: var(--color-primary);
+  text-decoration: none;
+}
+
+.page a:not(.btn):hover {
+  text-decoration: underline;
+}
+
+p.text-muted > a {
+  margin-left: 4px;
 }
 
 .text-muted {
@@ -58,6 +79,14 @@ button {
   border-radius: var(--radius-lg);
   padding: 20px;
   margin-bottom: 16px;
+}
+
+.card h3 {
+  margin: 0 0 10px;
+}
+
+.card .btn + .btn {
+  margin-left: 8px;
 }
 
 .cards {
@@ -212,12 +241,23 @@ button {
   .table td {
     display: block;
     border: none;
-    padding: 4px 0;
+    padding: 3px 0;
+  }
+
+  .table td[data-label]::before {
+    content: attr(data-label);
+    display: inline-block;
+    min-width: 110px;
+    color: var(--color-text-muted);
+    font-size: 0.85rem;
   }
 
   .table tr {
     display: block;
-    border-bottom: 1px solid var(--color-card-border);
-    padding: 8px 0;
+    background: var(--color-bg-elevated);
+    border: 1px solid var(--color-card-border);
+    border-radius: var(--radius-lg);
+    padding: 12px 16px;
+    margin-bottom: 12px;
   }
 }

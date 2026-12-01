@@ -41,13 +41,13 @@
     <tbody>
       @for (reserva of reservas(); track reserva.nroReserva) {
         <tr>
-          <td>{{ reserva.codReservaSucursal }}</td>
-          <td>{{ reserva.razonSocial }} · {{ reserva.nomSucursal }}</td>
-          <td>{{ reserva.fechaReserva }}</td>
-          <td>{{ reserva.horaReserva }}</td>
-          <td>{{ reserva.zona }}</td>
-          <td>{{ reserva.cantAdultos + reserva.cantMenores }}</td>
-          <td>{{ reserva.estado }}</td>
+          <td data-label="Código" i18n-data-label>{{ reserva.codReservaSucursal }}</td>
+          <td data-label="Restaurante" i18n-data-label>{{ reserva.razonSocial }} · {{ reserva.nomSucursal }}</td>
+          <td data-label="Fecha" i18n-data-label>{{ reserva.fechaReserva }}</td>
+          <td data-label="Hora" i18n-data-label>{{ reserva.horaReserva }}</td>
+          <td data-label="Zona" i18n-data-label>{{ reserva.zona }}</td>
+          <td data-label="Comensales" i18n-data-label>{{ reserva.cantAdultos + reserva.cantMenores }}</td>
+          <td data-label="Estado" i18n-data-label>{{ reserva.estado }}</td>
           <td><a [href]="reserva | mapa" target="_blank" rel="noopener" i18n>Cómo llegar</a></td>
         </tr>
       } @empty {

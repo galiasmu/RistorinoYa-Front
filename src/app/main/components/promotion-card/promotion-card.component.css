@@ -1,25 +1,29 @@
+:host {
+  display: block;
+}
+
 .promo-card {
+  height: 100%;
   background: var(--color-bg-elevated);
   border-radius: var(--radius-lg);
   overflow: hidden;
   border: 1px solid var(--color-card-border);
-  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.55);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.45);
   display: flex;
   flex-direction: column;
   cursor: pointer;
-  transition: transform 0.18s ease-out, box-shadow 0.18s ease-out,
-  border-color 0.18s ease-out;
+  transition: transform 0.18s ease-out, box-shadow 0.18s ease-out, border-color 0.18s ease-out;
 }
 
 .promo-card:hover {
   transform: translateY(-4px);
-  box-shadow: 0 22px 50px rgba(0, 0, 0, 0.7);
+  box-shadow: 0 22px 50px rgba(0, 0, 0, 0.6);
   border-color: rgba(246, 178, 26, 0.6);
 }
 
 .promo-image-wrapper {
   position: relative;
-  padding-top: 65%;
+  aspect-ratio: 16 / 10;
   overflow: hidden;
 }
 
@@ -32,30 +36,40 @@
 }
 
 .promo-body {
-  padding: 14px 16px 16px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 16px 18px 18px;
 }
 
 .promo-title {
-  margin: 0 0 4px;
+  margin: 0 0 6px;
   font-size: 1rem;
+  color: var(--color-primary);
 }
 
 .promo-subtitle {
-  margin: 0 0 14px;
-  font-size: 0.85rem;
-  color: var(--color-text-muted);
+  margin: 0 0 16px;
+  font-size: 0.92rem;
+  line-height: 1.45;
+  color: var(--color-text);
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
 }
 
 .promo-button {
+  margin-top: auto;
   width: 100%;
   border: none;
   border-radius: 999px;
-  padding: 8px 0;
+  padding: 10px 0;
   background: var(--color-primary);
   color: #2b1b0a;
-  font-weight: 600;
+  font-weight: 700;
   cursor: pointer;
-  font-size: 0.9rem;
+  font-size: 0.92rem;
 }
 
 .promo-button:hover {
