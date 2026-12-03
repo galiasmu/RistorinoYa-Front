@@ -15,7 +15,10 @@ export class ContenidosResource extends Resource {
   }
 
   @ResourceAction({ method: ResourceRequestMethod.Get, path: '', responseBodyType: ResourceResponseBodyType.Json })
-  declare getContenidos: IResourceMethodObservable<{nroRestaurante?: number} | void, IContenido[]>;
+  declare getContenidos: IResourceMethodObservable<void, IContenido[]>;
+
+  @ResourceAction({ method: ResourceRequestMethod.Get, path: '/restaurante/{!nroRestaurante}', responseBodyType: ResourceResponseBodyType.Json })
+  declare getContenidosRestaurante: IResourceMethodObservable<{nroRestaurante: number}, IContenido[]>;
 
   @ResourceAction({ method: ResourceRequestMethod.Post, path: '/clicks', requestBodyType: ResourceRequestBodyType.JSON, responseBodyType: ResourceResponseBodyType.Json })
   declare registrarClick: IResourceMethodObservable<{nroRestaurante: number, nroIdioma: number, nroContenido: number}, {nroClick: number}>;

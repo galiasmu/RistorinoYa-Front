@@ -74,8 +74,8 @@ export class ReservaPage implements OnInit {
       nroRestaurante: this.sucursal.nroRestaurante,
       nroSucursal: this.sucursal.nroSucursal,
       fecha: datos.fecha,
-      adultos: datos.adultos,
-      menores: datos.menores
+      cantAdultos: datos.adultos,
+      cantMenores: datos.menores
     }).subscribe((disponibilidad: IDisponibilidad[]) => {
       this.disponibilidad.set(disponibilidad);
       this.turnoElegido.set(disponibilidad.find(d => d.codZona === codZona && d.horaDesde === horaDesde && d.disponible) ?? null);

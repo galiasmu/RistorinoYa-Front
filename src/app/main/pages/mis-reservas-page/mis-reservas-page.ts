@@ -29,16 +29,10 @@ export class MisReservasPage implements OnInit {
 
   buscar(): void {
     const datos = this.filtroForm.getRawValue();
-    const filtros: { codEstado?: number, fechaDesde?: string, fechaHasta?: string } = {};
-    if (datos.codEstado) {
-      filtros.codEstado = datos.codEstado;
-    }
-    if (datos.fechaDesde) {
-      filtros.fechaDesde = datos.fechaDesde;
-    }
-    if (datos.fechaHasta) {
-      filtros.fechaHasta = datos.fechaHasta;
-    }
-    this._resource.getReservas(filtros).subscribe((reservas: IReservaCliente[]) => this.reservas.set(reservas));
+    this._resource.getReservas({
+      codEstado: datos.codEstado || null,
+      fechaDesde: datos.fechaDesde || null,
+      fechaHasta: datos.fechaHasta || null
+    }).subscribe((reservas: IReservaCliente[]) => this.reservas.set(reservas));
   }
 }

@@ -1,5 +1,5 @@
 import { Injectable } from '@angular/core';
-import { Resource, ResourceAction, ResourceHandler, ResourceParams, ResourceRequestMethod, ResourceResponseBodyType } from '@ngx-resource/core';
+import { Resource, ResourceAction, ResourceHandler, ResourceParams, ResourceRequestBodyType, ResourceRequestMethod, ResourceResponseBodyType } from '@ngx-resource/core';
 import type { IResourceMethodObservable } from '@ngx-resource/core';
 import { IRestaurante } from '../models/i-restaurante';
 import { ISucursal } from '../models/i-sucursal';
@@ -25,6 +25,6 @@ export class RestaurantesResource extends Resource {
   @ResourceAction({ method: ResourceRequestMethod.Get, path: '/{!nroRestaurante}/sucursales', responseBodyType: ResourceResponseBodyType.Json })
   declare getSucursales: IResourceMethodObservable<{nroRestaurante: number}, ISucursal[]>;
 
-  @ResourceAction({ method: ResourceRequestMethod.Get, path: '/{!nroRestaurante}/sucursales/{!nroSucursal}/disponibilidad', responseBodyType: ResourceResponseBodyType.Json })
-  declare getDisponibilidad: IResourceMethodObservable<{nroRestaurante: number, nroSucursal: number, fecha: string, adultos: number, menores: number}, IDisponibilidad[]>;
+  @ResourceAction({ method: ResourceRequestMethod.Post, path: '/{!nroRestaurante}/sucursales/{!nroSucursal}/disponibilidad', requestBodyType: ResourceRequestBodyType.JSON, responseBodyType: ResourceResponseBodyType.Json })
+  declare getDisponibilidad: IResourceMethodObservable<{nroRestaurante: number, nroSucursal: number, fecha: string, cantAdultos: number, cantMenores: number}, IDisponibilidad[]>;
 }

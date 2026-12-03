@@ -4,5 +4,5 @@ import { IContenido } from '../api/models/i-contenido';
 import { ContenidosResource } from '../api/resources/contenidos-resource';
 
 export const contenidosRestauranteResolver: ResolveFn<IContenido[]> = (route, state) => {
-  return inject(ContenidosResource).getContenidos({ nroRestaurante: Number(route.params['nroRestaurante']) });
+  return inject(ContenidosResource).getContenidosRestaurante({ nroRestaurante: Number(route.params['nroRestaurante']) });
 };

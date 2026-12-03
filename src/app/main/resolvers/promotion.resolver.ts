@@ -10,7 +10,7 @@ export const promotionResolver: ResolveFn<IContenido | undefined> = (route, stat
   const nroIdioma = Number(route.params['nroIdioma']);
   const nroContenido = Number(route.params['nroContenido']);
 
-  return inject(ContenidosResource).getContenidos({ nroRestaurante }).pipe(
+  return inject(ContenidosResource).getContenidosRestaurante({ nroRestaurante }).pipe(
     map(contenidos => contenidos.find(c => c.nroIdioma === nroIdioma && c.nroContenido === nroContenido))
   );
 };
