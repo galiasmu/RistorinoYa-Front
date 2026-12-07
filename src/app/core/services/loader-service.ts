@@ -5,9 +5,7 @@ export declare type Loader = {
   loaded: boolean
 };
 
-@Injectable({
-  providedIn: 'root'
-})
+@Injectable()
 export class LoaderService {
 
   private _subject = new Subject<Loader>();

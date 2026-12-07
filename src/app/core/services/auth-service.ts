@@ -2,9 +2,7 @@ import { Injectable, computed, signal } from '@angular/core';
 import { ISesion } from '../models/i-sesion';
 
 // La sesión se guarda en sessionStorage y se borra al cerrar sesión (Req 5)
-@Injectable({
-  providedIn: 'root'
-})
+@Injectable()
 export class AuthService {
 
   private readonly _sesion = signal<ISesion | null>(this.leerSesion());
