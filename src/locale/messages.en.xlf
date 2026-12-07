@@ -8,6 +8,18 @@
           <context context-type="sourcefile">src/app/core/handlers/app-error-handler.ts</context>
           <context context-type="linenumber">27</context>
         </context-group>
+      </trans-unit><trans-unit id="4798961227159743968" datatype="html">
+        <source>Cerrar</source><target state="final">Close</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/layouts/message-dialog/message-dialog.html</context>
+          <context context-type="linenumber">6,7</context>
+        </context-group>
+      </trans-unit><trans-unit id="740484157946723524" datatype="html">
+        <source>Mensaje de error</source><target state="final">Error message</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/layouts/message-dialog/message-dialog.ts</context>
+          <context context-type="linenumber">24</context>
+        </context-group>
       </trans-unit><trans-unit id="8080858490490276855" datatype="html">
         <source>Tu próxima gran comida te espera.</source><target state="final">Your next great meal awaits.</target>
         <context-group purpose="location">

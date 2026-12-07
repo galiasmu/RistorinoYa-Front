@@ -1,23 +1,20 @@
-import { Injectable, inject } from '@angular/core';
-import { MatSnackBar } from '@angular/material/snack-bar';
-import { Imessage } from '../models/Imessage';
+import { inject, Injectable } from '@angular/core';
+import { IMessage } from '../models/i-message';
+import { MatDialog } from '@angular/material/dialog';
+import { MessageDialog } from '../layouts/message-dialog/message-dialog';
 
-@Injectable({
-  providedIn: 'root'
-})
+@Injectable()
 export class AppMessageService {
 
-  private readonly _snackBar = inject(MatSnackBar);
+  private dialog = inject(MatDialog);
 
-  showMessage(message: Imessage): void {
-    const text = message.num !== undefined
-      ? `[${message.num}] ${message.text}`
-      : message.text;
-
-    this._snackBar.open(text, 'Cerrar', {
-      duration: 5000,
-      horizontalPosition: 'center',
-      verticalPosition: 'top'
+  showMessage(message: IMessage): void {
+    this.dialog.open(MessageDialog, {
+      data: message,
+      width: '380px',
+      disableClose: true,
+      autoFocus: false,
     });
   }
+
 }

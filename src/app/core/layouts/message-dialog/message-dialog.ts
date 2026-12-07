@@ -2,7 +2,7 @@ import { Component, Inject, OnInit } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { MAT_DIALOG_DATA, MatDialogModule, MatDialogRef } from '@angular/material/dialog';
 import { MatButtonModule } from '@angular/material/button';
-import type {Imessage} from '../../models/Imessage';
+import type { IMessage } from '../../models/i-message';
 
 @Component({
   selector: 'app-message-dialog',
@@ -18,7 +18,7 @@ export class MessageDialog implements OnInit{
 
   title!: string;
 
-  constructor(@Inject(MAT_DIALOG_DATA) public message: Imessage, public ref: MatDialogRef<MessageDialog>) {}
+  constructor(@Inject(MAT_DIALOG_DATA) public message: IMessage, public ref: MatDialogRef<MessageDialog>) {}
 
   ngOnInit(): void {
     this.title = this.message.title || $localize`Mensaje de error`;

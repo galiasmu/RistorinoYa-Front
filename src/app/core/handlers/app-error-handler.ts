@@ -1,6 +1,6 @@
 import { ErrorHandler, Injectable, inject, isDevMode, NgZone } from '@angular/core';
-import {Imessage} from '../models/Imessage';
-import {AppMessageService} from '../services/app-message-service';
+import { IMessage } from '../models/i-message';
+import { AppMessageService } from '../services/app-message-service';
 
 @Injectable()
 export class AppErrorHandler implements ErrorHandler {
@@ -9,7 +9,7 @@ export class AppErrorHandler implements ErrorHandler {
   private readonly _zone = inject(NgZone);
 
   handleError(error: any): void {
-    let message: Imessage;
+    let message: IMessage;
 
     if (error.rejection) {
       error = error.rejection;
