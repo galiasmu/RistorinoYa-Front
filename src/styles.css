@@ -229,7 +229,7 @@ p.text-muted > a {
   color: var(--color-primary);
 }
 
-@media (max-width: 720px) {
+@media (max-width: 900px) {
   .page {
     padding: 0 12px;
   }
@@ -239,15 +239,15 @@ p.text-muted > a {
   }
 
   .table td {
-    display: block;
+    display: flex;
+    gap: 12px;
     border: none;
     padding: 3px 0;
   }
 
   .table td[data-label]::before {
     content: attr(data-label);
-    display: inline-block;
-    min-width: 110px;
+    flex: 0 0 110px;
     color: var(--color-text-muted);
     font-size: 0.85rem;
   }
