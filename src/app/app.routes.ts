@@ -55,6 +55,7 @@ export const routes: Routes = [
   {
     path: 'reservar/:nroRestaurante/:nroSucursal',
     loadComponent: () => import('./main/pages/reserva-page/reserva-page').then(m => m.ReservaPage),
+    canActivate: [authGuard],
     resolve: { sucursales: sucursalesResolver },
     providers: [RestaurantesResource, ReservasResource]
   },

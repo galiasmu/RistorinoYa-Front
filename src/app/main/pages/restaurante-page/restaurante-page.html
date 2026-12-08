@@ -10,10 +10,7 @@
     <h2 i18n>Promociones</h2>
     <div class="cards">
       @for (contenido of contenidos; track contenido.nroContenido) {
-        <article class="card">
-          <p>{{ contenido.contenidoPromocional }}</p>
-          <span class="chip">{{ contenido.nomSucursal || restaurante.razonSocial }}</span>
-        </article>
+        <rs-promotion-card [promotion]="contenido"></rs-promotion-card>
       }
     </div>
   }

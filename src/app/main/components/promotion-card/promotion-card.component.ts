@@ -16,8 +16,7 @@ export class PromotionCardComponent {
   }
 
   // Req 50: cada clic en un contenido generado por IA se registra en el portal (fee + aviso al restaurante)
-  onClick(event: Event): void {
-    event.stopPropagation();
+  onClick(): void {
     const promo = this.promotion();
 
     this._resource

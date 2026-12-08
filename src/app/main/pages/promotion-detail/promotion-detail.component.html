@@ -41,9 +41,7 @@
         <section class="pd-card pd-cta-card">
           <h3 i18n>Reservá ahora</h3>
           <p i18n>Asegurá tu mesa en {{ promo.razonSocial }}.</p>
-          <button class="pd-btn-primary"
-                  [routerLink]="promo.nroSucursal ? ['/reservar', promo.nroRestaurante, promo.nroSucursal] : ['/restaurantes', promo.nroRestaurante]"
-                  i18n>
+          <button class="pd-btn-primary" type="button" (click)="reservar(promo)" i18n>
             Reservar →
           </button>
         </section>

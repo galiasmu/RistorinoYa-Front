@@ -1,4 +1,4 @@
-<article class="promo-card">
+<article class="promo-card" (click)="onClick()">
   <div class="promo-image-wrapper">
     <img
       [src]="promotion().imagenPromocional || 'promo-default.jpg'"
@@ -10,13 +10,5 @@
   <div class="promo-body">
     <h3 class="promo-title">{{ promotion().nomSucursal || promotion().razonSocial }}</h3>
     <p class="promo-subtitle">{{ promotion().contenidoPromocional }}</p>
-    <button
-      class="promo-button"
-      type="button"
-      (click)="onClick($event)"
-      i18n
-    >
-      Ver promo
-    </button>
   </div>
 </article>

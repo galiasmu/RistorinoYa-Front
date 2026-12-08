@@ -50,28 +50,31 @@
           <context context-type="sourcefile">src/app/main/components/home/home.component.html</context>
           <context context-type="linenumber">20,21</context>
         </context-group>
+      </trans-unit><trans-unit id="3635503835212228017" datatype="html">
+        <source>Usá solo letras, números y los signos , . ¿? ¡!</source><target state="final">Use only letters, numbers and the signs , . ¿? ¡!</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/main/components/home/home.component.html</context>
+          <context context-type="linenumber">24,25</context>
+        </context-group>
+      </trans-unit><trans-unit id="9097276787325319210" datatype="html">
+        <source>Escribí entre 3 y 100 caracteres.</source><target state="final">Type between 3 and 100 characters.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/main/components/home/home.component.html</context>
+          <context context-type="linenumber">26,27</context>
+        </context-group>
       </trans-unit><trans-unit id="7080417981276354701" datatype="html">
         <source>Promociones exclusivas</source><target state="final">Exclusive promotions</target>
         
-      <context-group purpose="location"><context context-type="sourcefile">src/app/main/components/home/home.component.html</context><context context-type="linenumber">28</context></context-group></trans-unit><trans-unit id="1698456867848569513" datatype="html">
+      <context-group purpose="location"><context context-type="sourcefile">src/app/main/components/home/home.component.html</context><context context-type="linenumber">35</context></context-group></trans-unit><trans-unit id="1698456867848569513" datatype="html">
         <source>Las mejores ofertas de los restaurantes de Córdoba.</source><target state="final">The best deals from Córdoba's restaurants.</target>
         
-      <context-group purpose="location"><context context-type="sourcefile">src/app/main/components/home/home.component.html</context><context context-type="linenumber">29</context></context-group></trans-unit><trans-unit id="3853471717723290565" datatype="html">
+      <context-group purpose="location"><context context-type="sourcefile">src/app/main/components/home/home.component.html</context><context context-type="linenumber">36</context></context-group></trans-unit><trans-unit id="3853471717723290565" datatype="html">
         <source>Por el momento no hay promociones.</source><target state="final">There are no promotions at the moment.</target>
         
-      <context-group purpose="location"><context context-type="sourcefile">src/app/main/components/home/home.component.html</context><context context-type="linenumber">36</context></context-group></trans-unit><trans-unit id="2067586804348215952" datatype="html">
+      <context-group purpose="location"><context context-type="sourcefile">src/app/main/components/home/home.component.html</context><context context-type="linenumber">43</context></context-group></trans-unit><trans-unit id="2067586804348215952" datatype="html">
         <source>No se pudieron cargar las promociones</source><target state="final">The promotions could not be loaded</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/main/components/home/home.component.ts</context>
-          <context context-type="linenumber">44</context>
-        </context-group>
-      </trans-unit><trans-unit id="3744126472423924590" datatype="html">
-        <source> Ver promo </source><target state="final"> View deal </target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/main/components/promotion-card/promotion-card.component.html</context>
-          <context context-type="linenumber">19,20</context>
-        </context-group>
-      </trans-unit><trans-unit id="186667601832144868" datatype="html">
+        
+      <context-group purpose="location"><context context-type="sourcefile">src/app/main/components/home/home.component.ts</context><context context-type="linenumber">48</context></context-group></trans-unit><trans-unit id="186667601832144868" datatype="html">
         <source>← Volver al inicio</source><target state="final">← Back to home</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/main/pages/busqueda-page/busqueda-page.html</context>
@@ -85,41 +88,53 @@
         </context-group>
       </trans-unit><trans-unit id="3645928500174565006" datatype="html">
         <source>Ver restaurante</source><target state="final">View restaurant</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/main/pages/busqueda-page/busqueda-page.html</context>
-          <context context-type="linenumber">10,11</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/main/pages/restaurantes-page/restaurantes-page.html</context>
-          <context context-type="linenumber">9,10</context>
-        </context-group>
-      </trans-unit><trans-unit id="5379196306172170620" datatype="html">
+        
+        
+      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/busqueda-page/busqueda-page.html</context><context context-type="linenumber">11</context></context-group><context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/restaurantes-page/restaurantes-page.html</context><context context-type="linenumber">9</context></context-group></trans-unit><trans-unit id="5379196306172170620" datatype="html">
         <source>Reservar</source><target state="final">Book</target>
+        
+        
+      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/busqueda-page/busqueda-page.html</context><context context-type="linenumber">12</context></context-group><context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/restaurante-page/restaurante-page.html</context><context context-type="linenumber">45</context></context-group></trans-unit><trans-unit id="834240679229103649" datatype="html">
+        <source>No encontramos restaurantes para tu búsqueda</source><target state="final">We couldn't find restaurants for your search</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/main/pages/busqueda-page/busqueda-page.html</context>
-          <context context-type="linenumber">11,12</context>
+          <context context-type="linenumber">19,20</context>
         </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/main/pages/restaurante-page/restaurante-page.html</context>
-          <context context-type="linenumber">48,49</context>
-        </context-group>
-      </trans-unit><trans-unit id="1568617868466235802" datatype="html">
-        <source>No encontramos restaurantes para tu búsqueda.</source><target state="final">We couldn't find restaurants for your search.</target>
+      </trans-unit><trans-unit id="2614020608723364952" datatype="html">
+        <source>Contanos qué querés comer y en qué barrio. Por ejemplo:</source><target state="final">Tell us what you want to eat and in which neighborhood. For example:</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/main/pages/busqueda-page/busqueda-page.html</context>
-          <context context-type="linenumber">14,15</context>
+          <context context-type="linenumber">20,21</context>
+        </context-group>
+      </trans-unit><trans-unit id="4758078507180001818" datatype="html">
+        <source>Ver todos los restaurantes</source><target state="final">See all restaurants</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/main/pages/busqueda-page/busqueda-page.html</context>
+          <context context-type="linenumber">26,27</context>
+        </context-group>
+      </trans-unit><trans-unit id="4774529295548619134" datatype="html">
+        <source>pizza en General Paz</source><target state="final">pizza in General Paz</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/main/pages/busqueda-page/busqueda-page.ts</context>
+          <context context-type="linenumber">14</context>
+        </context-group>
+      </trans-unit><trans-unit id="906770550883458978" datatype="html">
+        <source>sushi en Nueva Córdoba</source><target state="final">sushi in Nueva Córdoba</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/main/pages/busqueda-page/busqueda-page.ts</context>
+          <context context-type="linenumber">14</context>
+        </context-group>
+      </trans-unit><trans-unit id="2032090761558062697" datatype="html">
+        <source>hamburguesas</source><target state="final">burgers</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/main/pages/busqueda-page/busqueda-page.ts</context>
+          <context context-type="linenumber">14</context>
         </context-group>
       </trans-unit><trans-unit id="4311569858228721961" datatype="html">
         <source>Iniciar sesión</source><target state="final">Log in</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/main/pages/login-page/login-page.html</context>
-          <context context-type="linenumber">2,3</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/shared/components/sidenav/sidenav.html</context>
-          <context context-type="linenumber">19,20</context>
-        </context-group>
-      </trans-unit><trans-unit id="8513757866513506702" datatype="html">
+        
+        
+      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/login-page/login-page.html</context><context context-type="linenumber">2</context></context-group><context-group purpose="location"><context context-type="sourcefile">src/app/shared/components/sidenav/sidenav.html</context><context context-type="linenumber">20</context></context-group></trans-unit><trans-unit id="8513757866513506702" datatype="html">
         <source>Ingresá con tu correo para reservar y ver tus reservas.</source><target state="final">Log in with your email to book and see your reservations.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/main/pages/login-page/login-page.html</context>
@@ -183,15 +198,9 @@
         </context-group>
       </trans-unit><trans-unit id="7748145165405672260" datatype="html">
         <source>Mis reservas</source><target state="final">My reservations</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/main/pages/mis-reservas-page/mis-reservas-page.html</context>
-          <context context-type="linenumber">2,4</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/shared/components/sidenav/sidenav.html</context>
-          <context context-type="linenumber">11,12</context>
-        </context-group>
-      </trans-unit><trans-unit id="4155087585589578541" datatype="html">
+        
+        
+      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/mis-reservas-page/mis-reservas-page.html</context><context context-type="linenumber">2</context></context-group><context-group purpose="location"><context context-type="sourcefile">src/app/shared/components/sidenav/sidenav.html</context><context context-type="linenumber">12</context></context-group></trans-unit><trans-unit id="4155087585589578541" datatype="html">
         <source>Desde</source><target state="final">From</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/main/pages/mis-reservas-page/mis-reservas-page.html</context>
@@ -240,19 +249,10 @@
         
       <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/mis-reservas-page/mis-reservas-page.html</context><context context-type="linenumber">36</context></context-group><context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/mis-reservas-page/mis-reservas-page.html</context><context context-type="linenumber">49</context></context-group></trans-unit><trans-unit id="1523491197190090153" datatype="html">
         <source>Cómo llegar</source><target state="final">Get directions</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/main/pages/mis-reservas-page/mis-reservas-page.html</context>
-          <context context-type="linenumber">51,52</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/main/pages/reserva-page/reserva-page.html</context>
-          <context context-type="linenumber">12,13</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/main/pages/restaurante-page/restaurante-page.html</context>
-          <context context-type="linenumber">49,50</context>
-        </context-group>
-      </trans-unit><trans-unit id="7607640201383582989" datatype="html">
+        
+        
+        
+      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/mis-reservas-page/mis-reservas-page.html</context><context context-type="linenumber">51</context></context-group><context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/reserva-page/reserva-page.html</context><context context-type="linenumber">12</context></context-group><context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/restaurante-page/restaurante-page.html</context><context context-type="linenumber">46</context></context-group></trans-unit><trans-unit id="7607640201383582989" datatype="html">
         <source>No tenés reservas con esos filtros.</source><target state="final">You have no reservations with those filters.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/main/pages/mis-reservas-page/mis-reservas-page.html</context>
@@ -300,28 +300,28 @@
       <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/promotion-detail/promotion-detail.component.html</context><context context-type="linenumber">43</context></context-group></trans-unit><trans-unit id="7181207144978609201" datatype="html">
         <source> Reservar → </source><target state="final"> Book → </target>
         
-      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/promotion-detail/promotion-detail.component.html</context><context context-type="linenumber">47</context></context-group></trans-unit><trans-unit id="7384227833763809022" datatype="html">
+      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/promotion-detail/promotion-detail.component.html</context><context context-type="linenumber">45</context></context-group></trans-unit><trans-unit id="7384227833763809022" datatype="html">
         <source>Vigencia</source><target state="final">Validity</target>
         
-      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/promotion-detail/promotion-detail.component.html</context><context context-type="linenumber">52</context></context-group></trans-unit><trans-unit id="8333510701103333064" datatype="html">
+      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/promotion-detail/promotion-detail.component.html</context><context context-type="linenumber">50</context></context-group></trans-unit><trans-unit id="8333510701103333064" datatype="html">
         <source><x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong>"/>Desde:<x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong>"/> <x id="INTERPOLATION" equiv-text="{{ promo.fechaIniVigencia | date:'mediumDate' }}"/><x id="LINE_BREAK" ctype="lb" equiv-text="&lt;br>"/><x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong>"/>Hasta:<x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong>"/> <x id="INTERPOLATION_1" equiv-text="{{ promo.fechaFinVigencia | date:'mediumDate' }}"/> </source><target state="final"><x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong>"/>From:<x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong>"/> <x id="INTERPOLATION" equiv-text="{{ promo.fechaIniVigencia | date:'mediumDate' }}"/><x id="LINE_BREAK" ctype="lb" equiv-text="&lt;br>"/><x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong>"/>To:<x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong>"/> <x id="INTERPOLATION_1" equiv-text="{{ promo.fechaFinVigencia | date:'mediumDate' }}"/> </target>
         
-      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/promotion-detail/promotion-detail.component.html</context><context context-type="linenumber">54</context></context-group></trans-unit><trans-unit id="432192169005490602" datatype="html">
+      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/promotion-detail/promotion-detail.component.html</context><context context-type="linenumber">52</context></context-group></trans-unit><trans-unit id="432192169005490602" datatype="html">
         <source>Dónde vale</source><target state="final">Where it applies</target>
         
-      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/promotion-detail/promotion-detail.component.html</context><context context-type="linenumber">60</context></context-group></trans-unit><trans-unit id="8169573902162958383" datatype="html">
+      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/promotion-detail/promotion-detail.component.html</context><context context-type="linenumber">58</context></context-group></trans-unit><trans-unit id="8169573902162958383" datatype="html">
         <source>Sucursal: <x id="INTERPOLATION" equiv-text="{{ promo.nomSucursal }}"/></source><target state="final">Branch: <x id="INTERPOLATION" equiv-text="{{ promo.nomSucursal }}"/></target>
         
-      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/promotion-detail/promotion-detail.component.html</context><context context-type="linenumber">63</context></context-group></trans-unit><trans-unit id="3680570854355381373" datatype="html">
+      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/promotion-detail/promotion-detail.component.html</context><context context-type="linenumber">61</context></context-group></trans-unit><trans-unit id="3680570854355381373" datatype="html">
         <source>Todas las sucursales</source><target state="final">All branches</target>
         
-      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/promotion-detail/promotion-detail.component.html</context><context context-type="linenumber">65</context></context-group></trans-unit><trans-unit id="5344080349535323036" datatype="html">
+      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/promotion-detail/promotion-detail.component.html</context><context context-type="linenumber">63</context></context-group></trans-unit><trans-unit id="5344080349535323036" datatype="html">
         <source>No encontramos la promoción.</source><target state="final">We couldn't find the promotion.</target>
         
-      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/promotion-detail/promotion-detail.component.html</context><context context-type="linenumber">72</context></context-group></trans-unit><trans-unit id="8841236845508281123" datatype="html">
+      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/promotion-detail/promotion-detail.component.html</context><context context-type="linenumber">70</context></context-group></trans-unit><trans-unit id="8841236845508281123" datatype="html">
         <source>Cargando la promoción…</source><target state="final">Loading the promotion…</target>
         
-      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/promotion-detail/promotion-detail.component.html</context><context context-type="linenumber">76</context></context-group></trans-unit><trans-unit id="8180795891255083525" datatype="html">
+      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/promotion-detail/promotion-detail.component.html</context><context context-type="linenumber">74</context></context-group></trans-unit><trans-unit id="8180795891255083525" datatype="html">
         <source>Crear cuenta</source><target state="final">Create account</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/main/pages/registro-page/registro-page.html</context>
@@ -453,43 +453,22 @@
           <context context-type="sourcefile">src/app/main/pages/reserva-page/reserva-page.html</context>
           <context context-type="linenumber">46,47</context>
         </context-group>
-      </trans-unit><trans-unit id="2945657779181744785" datatype="html">
-        <source>Para confirmar la reserva vas a tener que iniciar sesión.</source><target state="final">To confirm the reservation you will need to log in.</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/main/pages/reserva-page/reserva-page.html</context>
-          <context context-type="linenumber">57,58</context>
-        </context-group>
       </trans-unit><trans-unit id="6541292526819823881" datatype="html">
         <source>Confirmar reserva</source><target state="final">Confirm reservation</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/main/pages/reserva-page/reserva-page.html</context>
-          <context context-type="linenumber">59,60</context>
-        </context-group>
-      </trans-unit><trans-unit id="5666250635466583820" datatype="html">
+        
+      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/reserva-page/reserva-page.html</context><context context-type="linenumber">56</context></context-group></trans-unit><trans-unit id="5666250635466583820" datatype="html">
         <source>Ya no hay lugar en ese turno. Elegí otro.</source><target state="final">There is no room left in that time slot. Choose another one.</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/main/pages/reserva-page/reserva-page.ts</context>
-          <context context-type="linenumber">40</context>
-        </context-group>
-      </trans-unit><trans-unit id="5458558797228010862" datatype="html">
+        
+      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/reserva-page/reserva-page.ts</context><context context-type="linenumber">39</context></context-group></trans-unit><trans-unit id="5458558797228010862" datatype="html">
         <source>Esa zona o turno no admite menores.</source><target state="final">That area or time slot does not allow children.</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/main/pages/reserva-page/reserva-page.ts</context>
-          <context context-type="linenumber">41</context>
-        </context-group>
-      </trans-unit><trans-unit id="3275628904160318730" datatype="html">
+        
+      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/reserva-page/reserva-page.ts</context><context context-type="linenumber">40</context></context-group></trans-unit><trans-unit id="3275628904160318730" datatype="html">
         <source>Ese turno ya no se puede reservar (fecha pasada o fuera de la anticipación mínima).</source><target state="final">That time slot can no longer be booked (past date or outside the minimum notice).</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/main/pages/reserva-page/reserva-page.ts</context>
-          <context context-type="linenumber">42</context>
-        </context-group>
-      </trans-unit><trans-unit id="5382630503212206770" datatype="html">
+        
+      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/reserva-page/reserva-page.ts</context><context context-type="linenumber">41</context></context-group></trans-unit><trans-unit id="5382630503212206770" datatype="html">
         <source>El restaurante no pudo registrar la reserva.</source><target state="final">The restaurant could not register the reservation.</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/main/pages/reserva-page/reserva-page.ts</context>
-          <context context-type="linenumber">108</context>
-        </context-group>
-      </trans-unit><trans-unit id="6749073202828702201" datatype="html">
+        
+      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/reserva-page/reserva-page.ts</context><context context-type="linenumber">84</context></context-group></trans-unit><trans-unit id="6749073202828702201" datatype="html">
         <source>← Volver a restaurantes</source><target state="final">← Back to restaurants</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/main/pages/restaurante-page/restaurante-page.html</context>
@@ -503,45 +482,24 @@
         </context-group>
       </trans-unit><trans-unit id="7922404467701065306" datatype="html">
         <source>Sucursales</source><target state="final">Branches</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/main/pages/restaurante-page/restaurante-page.html</context>
-          <context context-type="linenumber">21,22</context>
-        </context-group>
-      </trans-unit><trans-unit id="7973357311896155212" datatype="html">
+        
+      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/restaurante-page/restaurante-page.html</context><context context-type="linenumber">18</context></context-group></trans-unit><trans-unit id="7973357311896155212" datatype="html">
         <source>Barrio</source><target state="final">Neighborhood</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/main/pages/restaurante-page/restaurante-page.html</context>
-          <context context-type="linenumber">23,24</context>
-        </context-group>
-      </trans-unit><trans-unit id="8964785253601965506" datatype="html">
+        
+      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/restaurante-page/restaurante-page.html</context><context context-type="linenumber">20</context></context-group></trans-unit><trans-unit id="8964785253601965506" datatype="html">
         <source>Todos los barrios</source><target state="final">All neighborhoods</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/main/pages/restaurante-page/restaurante-page.html</context>
-          <context context-type="linenumber">25,26</context>
-        </context-group>
-      </trans-unit><trans-unit id="5485399834697696528" datatype="html">
+        
+      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/restaurante-page/restaurante-page.html</context><context context-type="linenumber">22</context></context-group></trans-unit><trans-unit id="5485399834697696528" datatype="html">
         <source>Zonas:</source><target state="final">Areas:</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/main/pages/restaurante-page/restaurante-page.html</context>
-          <context context-type="linenumber">43</context>
-        </context-group>
-      </trans-unit><trans-unit id="319105801329915809" datatype="html">
+        
+      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/restaurante-page/restaurante-page.html</context><context context-type="linenumber">40</context></context-group></trans-unit><trans-unit id="319105801329915809" datatype="html">
         <source>No hay sucursales en ese barrio.</source><target state="final">There are no branches in that neighborhood.</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/main/pages/restaurante-page/restaurante-page.html</context>
-          <context context-type="linenumber">52,53</context>
-        </context-group>
-      </trans-unit><trans-unit id="3241115855410558696" datatype="html">
+        
+      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/restaurante-page/restaurante-page.html</context><context context-type="linenumber">49</context></context-group></trans-unit><trans-unit id="3241115855410558696" datatype="html">
         <source>Restaurantes</source><target state="final">Restaurants</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/main/pages/restaurantes-page/restaurantes-page.html</context>
-          <context context-type="linenumber">2,3</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/shared/components/sidenav/sidenav.html</context>
-          <context context-type="linenumber">10,11</context>
-        </context-group>
-      </trans-unit><trans-unit id="4031548482775256606" datatype="html">
+        
+        
+      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/restaurantes-page/restaurantes-page.html</context><context context-type="linenumber">2</context></context-group><context-group purpose="location"><context context-type="sourcefile">src/app/shared/components/sidenav/sidenav.html</context><context context-type="linenumber">11</context></context-group></trans-unit><trans-unit id="4031548482775256606" datatype="html">
         <source>Elegí un restaurante para ver sus sucursales y reservar.</source><target state="final">Choose a restaurant to see its branches and book.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/main/pages/restaurantes-page/restaurantes-page.html</context>
@@ -585,17 +543,11 @@
         </context-group>
       </trans-unit><trans-unit id="727615537020395389" datatype="html">
         <source>Descubrir</source><target state="final">Discover</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/shared/components/sidenav/sidenav.html</context>
-          <context context-type="linenumber">9,10</context>
-        </context-group>
-      </trans-unit><trans-unit id="1294390259244223882" datatype="html">
+        
+      <context-group purpose="location"><context context-type="sourcefile">src/app/shared/components/sidenav/sidenav.html</context><context context-type="linenumber">10</context></context-group></trans-unit><trans-unit id="1294390259244223882" datatype="html">
         <source>Cerrar sesión</source><target state="final">Log out</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/shared/components/sidenav/sidenav.html</context>
-          <context context-type="linenumber">17,18</context>
-        </context-group>
-      </trans-unit>
+        
+      <context-group purpose="location"><context context-type="sourcefile">src/app/shared/components/sidenav/sidenav.html</context><context context-type="linenumber">18</context></context-group></trans-unit>
       
       
       

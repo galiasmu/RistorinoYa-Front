@@ -5,10 +5,11 @@ import type { IRestaurante } from '../../api/models/i-restaurante';
 import { IPreferenciaSucursal, ISucursal, IZona } from '../../api/models/i-sucursal';
 import { IContenido } from '../../api/models/i-contenido';
 import { MapaPipe } from '../../../shared/pipes/mapa-pipe';
+import { PromotionCardComponent } from '../../components/promotion-card/promotion-card.component';
 
 @Component({
   selector: 'app-restaurante-page',
-  imports: [ReactiveFormsModule, RouterModule, MapaPipe],
+  imports: [ReactiveFormsModule, RouterModule, MapaPipe, PromotionCardComponent],
   templateUrl: './restaurante-page.html'
 })
 export class RestaurantePage {
