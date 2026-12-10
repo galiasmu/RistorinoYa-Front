@@ -2,16 +2,28 @@
   <a routerLink="/" class="text-muted" i18n>← Volver al inicio</a>
   <h1 i18n>Resultados para "{{ texto }}"</h1>
 
-  <div class="cards">
-    @for (resultado of resultados; track resultado.nroRestaurante + '-' + resultado.nroSucursal) {
-      <article class="card">
-        <h3>{{ resultado.nomSucursal }}</h3>
-        <p class="text-muted">{{ resultado.calle }} {{ resultado.nroCalle }}, {{ resultado.barrio }}</p>
-        <a class="btn" [routerLink]="['/restaurantes', resultado.nroRestaurante]" i18n>Ver restaurante</a>
-        <a class="btn btn-outline" [routerLink]="['/reservar', resultado.nroRestaurante, resultado.nroSucursal]" i18n>Reservar</a>
-      </article>
-    } @empty {
-      <p class="text-muted" i18n>No encontramos restaurantes para tu búsqueda.</p>
-    }
-  </div>
+  @if (resultados.length > 0) {
+    <div class="cards">
+      @for (resultado of resultados; track resultado.nroRestaurante + '-' + resultado.nroSucursal) {
+        <article class="card">
+          <h3>{{ resultado.nomSucursal }}</h3>
+          <p class="text-muted">{{ resultado.calle }} {{ resultado.nroCalle }}, {{ resultado.barrio }}</p>
+          <a class="btn" [routerLink]="['/restaurantes', resultado.nroRestaurante]" i18n>Ver restaurante</a>
+          <a class="btn btn-outline" [routerLink]="['/reservar', resultado.nroRestaurante, resultado.nroSucursal]" i18n>Reservar</a>
+        </article>
+      }
+    </div>
+  } @else {
+    <!-- Sin resultados: la IA no entendió el pedido o no hay restaurantes que coincidan -->
+    <div class="card">
+      <h3 i18n>No encontramos restaurantes para tu búsqueda</h3>
+      <p class="text-muted" i18n>Contanos qué querés comer y en qué barrio. Por ejemplo:</p>
+      <p>
+        @for (ejemplo of ejemplos; track ejemplo) {
+          <a class="chip" routerLink="/buscar" [queryParams]="{ texto: ejemplo }">{{ ejemplo }}</a>
+        }
+      </p>
+      <a class="btn btn-outline" routerLink="/restaurantes" i18n>Ver todos los restaurantes</a>
+    </div>
+  }
 </section>

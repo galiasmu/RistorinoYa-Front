@@ -58,39 +58,32 @@
           <context context-type="linenumber">20,21</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="3635503835212228017" datatype="html">
-        <source>Usá solo letras, números y los signos , . ¿? ¡!</source>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/main/components/home/home.component.html</context>
-          <context context-type="linenumber">24,25</context>
-        </context-group>
-      </trans-unit>
       <trans-unit id="9097276787325319210" datatype="html">
         <source>Escribí entre 3 y 100 caracteres.</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/main/components/home/home.component.html</context>
-          <context context-type="linenumber">26,27</context>
+          <context context-type="linenumber">23,24</context>
         </context-group>
       </trans-unit>
       <trans-unit id="7080417981276354701" datatype="html">
         <source>Promociones exclusivas</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/main/components/home/home.component.html</context>
-          <context context-type="linenumber">35,36</context>
+          <context context-type="linenumber">31,32</context>
         </context-group>
       </trans-unit>
       <trans-unit id="1698456867848569513" datatype="html">
         <source>Las mejores ofertas de los restaurantes de Córdoba.</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/main/components/home/home.component.html</context>
-          <context context-type="linenumber">36,37</context>
+          <context context-type="linenumber">32,33</context>
         </context-group>
       </trans-unit>
       <trans-unit id="3853471717723290565" datatype="html">
         <source>Por el momento no hay promociones.</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/main/components/home/home.component.html</context>
-          <context context-type="linenumber">43,44</context>
+          <context context-type="linenumber">39,40</context>
         </context-group>
       </trans-unit>
       <trans-unit id="2067586804348215952" datatype="html">

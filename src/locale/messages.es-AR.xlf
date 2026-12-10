@@ -50,28 +50,19 @@
           <context context-type="sourcefile">src/app/main/components/home/home.component.html</context>
           <context context-type="linenumber">20,21</context>
         </context-group>
-      </trans-unit><trans-unit id="3635503835212228017" datatype="html">
-        <source>Usá solo letras, números y los signos , . ¿? ¡!</source><target state="final">Usá solo letras, números y los signos , . ¿? ¡!</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/main/components/home/home.component.html</context>
-          <context context-type="linenumber">24,25</context>
-        </context-group>
       </trans-unit><trans-unit id="9097276787325319210" datatype="html">
         <source>Escribí entre 3 y 100 caracteres.</source><target state="final">Escribí entre 3 y 100 caracteres.</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/main/components/home/home.component.html</context>
-          <context context-type="linenumber">26,27</context>
-        </context-group>
-      </trans-unit><trans-unit id="7080417981276354701" datatype="html">
+        
+      <context-group purpose="location"><context context-type="sourcefile">src/app/main/components/home/home.component.html</context><context context-type="linenumber">23</context></context-group></trans-unit><trans-unit id="7080417981276354701" datatype="html">
         <source>Promociones exclusivas</source><target state="final">Promociones exclusivas</target>
         
-      <context-group purpose="location"><context context-type="sourcefile">src/app/main/components/home/home.component.html</context><context context-type="linenumber">35</context></context-group></trans-unit><trans-unit id="1698456867848569513" datatype="html">
+      <context-group purpose="location"><context context-type="sourcefile">src/app/main/components/home/home.component.html</context><context context-type="linenumber">31</context></context-group></trans-unit><trans-unit id="1698456867848569513" datatype="html">
         <source>Las mejores ofertas de los restaurantes de Córdoba.</source><target state="final">Las mejores ofertas de los restaurantes de Córdoba.</target>
         
-      <context-group purpose="location"><context context-type="sourcefile">src/app/main/components/home/home.component.html</context><context context-type="linenumber">36</context></context-group></trans-unit><trans-unit id="3853471717723290565" datatype="html">
+      <context-group purpose="location"><context context-type="sourcefile">src/app/main/components/home/home.component.html</context><context context-type="linenumber">32</context></context-group></trans-unit><trans-unit id="3853471717723290565" datatype="html">
         <source>Por el momento no hay promociones.</source><target state="final">Por el momento no hay promociones.</target>
         
-      <context-group purpose="location"><context context-type="sourcefile">src/app/main/components/home/home.component.html</context><context context-type="linenumber">43</context></context-group></trans-unit><trans-unit id="2067586804348215952" datatype="html">
+      <context-group purpose="location"><context context-type="sourcefile">src/app/main/components/home/home.component.html</context><context context-type="linenumber">39</context></context-group></trans-unit><trans-unit id="2067586804348215952" datatype="html">
         <source>No se pudieron cargar las promociones</source><target state="final">No se pudieron cargar las promociones</target>
         
       <context-group purpose="location"><context context-type="sourcefile">src/app/main/components/home/home.component.ts</context><context context-type="linenumber">48</context></context-group></trans-unit><trans-unit id="186667601832144868" datatype="html">

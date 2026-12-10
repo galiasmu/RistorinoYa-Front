@@ -1,7 +1,7 @@
 import { Component, OnInit, signal } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { Router, RouterModule } from '@angular/router';
-import { FormControl, FormGroup, ReactiveFormsModule } from '@angular/forms';
+import { FormControl, FormGroup, ReactiveFormsModule, Validators } from '@angular/forms';
 
 import { IContenido } from '../../api/models/i-contenido';
 import { ContenidosResource } from '../../api/resources/contenidos-resource';
@@ -28,9 +28,13 @@ export class HomeComponent implements OnInit {
   promos = signal<IContenido[]>([]);
   error = signal<string | null>(null);
 
-  // Req 10: lo que el usuario escribe en el buscador
+  // Req 10: lo que el usuario escribe en el buscador. Se valida recién al tocar "Buscar" (updateOn: 'submit')
   buscadorForm = new FormGroup({
-    texto: new FormControl('', { nonNullable: true })
+    texto: new FormControl('', {
+      nonNullable: true,
+      updateOn: 'submit',
+      validators: [Validators.required, Validators.minLength(3), Validators.maxLength(100)]
+    })
   });
 
   // Req 12: promociones vigentes en la portada
@@ -49,9 +53,12 @@ export class HomeComponent implements OnInit {
 
   // Req 10: lleva a /buscar?texto=..., donde el resolver hace la búsqueda con IA
   buscar(): void {
-    const texto = this.buscadorForm.controls.texto.value.trim();
-    if (texto) {
-      this._router.navigate(['/buscar'], { queryParams: { texto } });
+    const texto = this.buscadorForm.controls.texto;
+    texto.setValue(texto.value.trim());
+    if (this.buscadorForm.invalid) {
+      this.buscadorForm.markAllAsTouched();
+      return;
     }
+    this._router.navigate(['/buscar'], { queryParams: { texto: texto.value } });
   }
 }

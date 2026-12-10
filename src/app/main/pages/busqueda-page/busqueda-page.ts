@@ -10,4 +10,6 @@ import { IResultadoBusqueda } from '../../api/models/i-resultado-busqueda';
 export class BusquedaPage {
   @Input() texto = '';
   @Input() resultados: IResultadoBusqueda[] = [];
+
+  ejemplos = [$localize`pizza en General Paz`, $localize`sushi en Nueva Córdoba`, $localize`hamburguesas`];
 }
