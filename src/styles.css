@@ -9,6 +9,12 @@
   --radius-lg: 16px;
   --radius-xl: 24px;
   --shadow-soft: 0 18px 40px rgba(0, 0, 0, 0.55);
+  /* Colores de los diálogos de Angular Material (MatDialog) */
+  --mat-dialog-container-color: var(--color-bg-elevated);
+  --mat-dialog-container-shape: var(--radius-lg);
+  --mat-dialog-subhead-color: var(--color-text);
+  --mat-dialog-supporting-text-color: var(--color-text-muted);
+  --mat-button-text-label-text-color: var(--color-primary);
   color-scheme: dark;
 }
 
@@ -158,6 +164,19 @@ p.text-muted > a {
 .btn-outline:hover {
   background: transparent;
   border-color: var(--color-primary);
+}
+
+.btn-chico {
+  padding: 4px 12px;
+  font-size: 0.85rem;
+}
+
+.sin-corte {
+  white-space: nowrap;
+}
+
+.acciones .btn {
+  margin-left: 12px;
 }
 
 .alert {

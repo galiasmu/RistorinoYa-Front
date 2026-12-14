@@ -41,14 +41,19 @@
     <tbody>
       @for (reserva of reservas(); track reserva.nroReserva) {
         <tr>
-          <td data-label="Código" i18n-data-label>{{ reserva.codReservaSucursal }}</td>
+          <td class="sin-corte" data-label="Código" i18n-data-label>{{ reserva.codReservaSucursal }}</td>
           <td data-label="Restaurante" i18n-data-label>{{ reserva.razonSocial }} · {{ reserva.nomSucursal }}</td>
-          <td data-label="Fecha" i18n-data-label>{{ reserva.fechaReserva }}</td>
+          <td class="sin-corte" data-label="Fecha" i18n-data-label>{{ reserva.fechaReserva }}</td>
           <td data-label="Hora" i18n-data-label>{{ reserva.horaReserva }}</td>
           <td data-label="Zona" i18n-data-label>{{ reserva.zona }}</td>
           <td data-label="Comensales" i18n-data-label>{{ reserva.cantAdultos + reserva.cantMenores }}</td>
           <td data-label="Estado" i18n-data-label>{{ reserva.estado }}</td>
-          <td><a [href]="reserva | mapa" target="_blank" rel="noopener" i18n>Cómo llegar</a></td>
+          <td class="acciones sin-corte">
+            <a [href]="reserva | mapa" target="_blank" rel="noopener" i18n>Cómo llegar</a>
+            @if (puedeCancelar(reserva)) {
+              <button class="btn btn-outline btn-chico" type="button" (click)="confirmarCancelacion(reserva)" i18n>Cancelar Reserva</button>
+            }
+          </td>
         </tr>
       } @empty {
         <tr><td colspan="8" class="text-muted" i18n>No tenés reservas con esos filtros.</td></tr>

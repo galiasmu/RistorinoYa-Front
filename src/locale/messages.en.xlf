@@ -65,7 +65,31 @@
       <context-group purpose="location"><context context-type="sourcefile">src/app/main/components/home/home.component.html</context><context context-type="linenumber">39</context></context-group></trans-unit><trans-unit id="2067586804348215952" datatype="html">
         <source>No se pudieron cargar las promociones</source><target state="final">The promotions could not be loaded</target>
         
-      <context-group purpose="location"><context context-type="sourcefile">src/app/main/components/home/home.component.ts</context><context context-type="linenumber">48</context></context-group></trans-unit><trans-unit id="186667601832144868" datatype="html">
+      <context-group purpose="location"><context context-type="sourcefile">src/app/main/components/home/home.component.ts</context><context context-type="linenumber">48</context></context-group></trans-unit><trans-unit id="8078880838361415537" datatype="html">
+        <source>Cancelar reserva</source><target state="final">Cancel booking</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/main/components/modal-cancelar-reserva/modal-cancelar-reserva.html</context>
+          <context context-type="linenumber">1,2</context>
+        </context-group>
+      </trans-unit><trans-unit id="6106252693698271399" datatype="html">
+        <source>¿Seguro que querés cancelar la reserva <x id="INTERPOLATION" equiv-text="{{ codReserva }}"/>?</source><target state="final">Are you sure you want to cancel booking <x id="INTERPOLATION" equiv-text="{{ codReserva }}"/>?</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/main/components/modal-cancelar-reserva/modal-cancelar-reserva.html</context>
+          <context context-type="linenumber">3,5</context>
+        </context-group>
+      </trans-unit><trans-unit id="3542042671420335679" datatype="html">
+        <source>No</source><target state="final">No</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/main/components/modal-cancelar-reserva/modal-cancelar-reserva.html</context>
+          <context context-type="linenumber">6,7</context>
+        </context-group>
+      </trans-unit><trans-unit id="521863528147294423" datatype="html">
+        <source>Sí, cancelar</source><target state="final">Yes, cancel</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/main/components/modal-cancelar-reserva/modal-cancelar-reserva.html</context>
+          <context context-type="linenumber">7,8</context>
+        </context-group>
+      </trans-unit><trans-unit id="186667601832144868" datatype="html">
         <source>← Volver al inicio</source><target state="final">← Back to home</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/main/pages/busqueda-page/busqueda-page.html</context>
@@ -243,13 +267,16 @@
         
         
         
-      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/mis-reservas-page/mis-reservas-page.html</context><context context-type="linenumber">51</context></context-group><context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/reserva-page/reserva-page.html</context><context context-type="linenumber">12</context></context-group><context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/restaurante-page/restaurante-page.html</context><context context-type="linenumber">46</context></context-group></trans-unit><trans-unit id="7607640201383582989" datatype="html">
-        <source>No tenés reservas con esos filtros.</source><target state="final">You have no reservations with those filters.</target>
+      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/mis-reservas-page/mis-reservas-page.html</context><context context-type="linenumber">52</context></context-group><context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/reserva-page/reserva-page.html</context><context context-type="linenumber">12</context></context-group><context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/restaurante-page/restaurante-page.html</context><context context-type="linenumber">46</context></context-group></trans-unit><trans-unit id="1788963045726733910" datatype="html">
+        <source>Cancelar Reserva</source><target state="final">Cancel booking</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/main/pages/mis-reservas-page/mis-reservas-page.html</context>
-          <context context-type="linenumber">54</context>
+          <context context-type="linenumber">54,55</context>
         </context-group>
-      </trans-unit><trans-unit id="871958225631053015" datatype="html">
+      </trans-unit><trans-unit id="7607640201383582989" datatype="html">
+        <source>No tenés reservas con esos filtros.</source><target state="final">You have no reservations with those filters.</target>
+        
+      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/mis-reservas-page/mis-reservas-page.html</context><context context-type="linenumber">59</context></context-group></trans-unit><trans-unit id="871958225631053015" datatype="html">
         <source> ← Volver a las promociones </source><target state="final"> ← Back to promotions </target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/main/pages/promotion-detail/promotion-detail.component.html</context>

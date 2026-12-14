@@ -1,0 +1,8 @@
+<h2 mat-dialog-title i18n>Cancelar reserva</h2>
+<div mat-dialog-content>
+  <p i18n>¿Seguro que querés cancelar la reserva {{ codReserva }}?</p>
+</div>
+<div mat-dialog-actions align="end">
+  <button type="button" mat-button (click)="cancelar()" i18n>No</button>
+  <button type="button" mat-button (click)="aceptar()" i18n>Sí, cancelar</button>
+</div>
