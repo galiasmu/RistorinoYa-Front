@@ -16,6 +16,8 @@ import { estadosReservasResolver } from './main/resolvers/estados-reservas-resol
 import { authGuard } from './main/guards/auth-guard';
 import { BusquedaResource } from './main/api/resources/busqueda-resource';
 import { busquedaResolver } from './main/resolvers/busqueda-resolver';
+import { ClientesResource } from './main/api/resources/clientes-resource';
+import { perfilResolver } from './main/resolvers/perfil-resolver';
 
 export const routes: Routes = [
   {
@@ -65,6 +67,13 @@ export const routes: Routes = [
     canActivate: [authGuard],
     resolve: { estados: estadosReservasResolver },
     providers: [ReservasResource, CatalogoResource]
+  },
+  {
+    path: 'perfil',
+    loadComponent: () => import('./main/pages/perfil-page/perfil-page').then(m => m.PerfilPage),
+    canActivate: [authGuard],
+    resolve: { cliente: perfilResolver, localidades: localidadesResolver },
+    providers: [ClientesResource, CatalogoResource]
   },
     {
     path: 'buscar',

@@ -301,6 +301,10 @@
           <context context-type="linenumber">11,12</context>
         </context-group>
         <context-group purpose="location">
+          <context context-type="sourcefile">src/app/main/pages/perfil-page/perfil-page.html</context>
+          <context context-type="linenumber">25,26</context>
+        </context-group>
+        <context-group purpose="location">
           <context context-type="sourcefile">src/app/main/pages/registro-page/registro-page.html</context>
           <context context-type="linenumber">22,23</context>
         </context-group>
@@ -531,6 +535,167 @@
           <context context-type="linenumber">91</context>
         </context-group>
       </trans-unit>
+      <trans-unit id="771879419236270848" datatype="html">
+        <source>Mi perfil</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/main/pages/perfil-page/perfil-page.html</context>
+          <context context-type="linenumber">2,3</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/components/sidenav/sidenav.html</context>
+          <context context-type="linenumber">17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1763862770933945720" datatype="html">
+        <source>Revisá y actualizá tus datos personales.</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/main/pages/perfil-page/perfil-page.html</context>
+          <context context-type="linenumber">3,5</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5357661269973482487" datatype="html">
+        <source>Nombre</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/main/pages/perfil-page/perfil-page.html</context>
+          <context context-type="linenumber">15,16</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/main/pages/registro-page/registro-page.html</context>
+          <context context-type="linenumber">12,13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6121280062403357056" datatype="html">
+        <source>Apellido</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/main/pages/perfil-page/perfil-page.html</context>
+          <context context-type="linenumber">19,20</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/main/pages/registro-page/registro-page.html</context>
+          <context context-type="linenumber">16,17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="9090828893744740071" datatype="html">
+        <source>El correo es tu usuario y no se puede cambiar.</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/main/pages/perfil-page/perfil-page.html</context>
+          <context context-type="linenumber">27,28</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8437243144618493917" datatype="html">
+        <source>Teléfono</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/main/pages/perfil-page/perfil-page.html</context>
+          <context context-type="linenumber">32,33</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/main/pages/registro-page/registro-page.html</context>
+          <context context-type="linenumber">28,29</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5531631945901427487" datatype="html">
+        <source>Localidad</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/main/pages/perfil-page/perfil-page.html</context>
+          <context context-type="linenumber">36,37</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/main/pages/registro-page/registro-page.html</context>
+          <context context-type="linenumber">32,33</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3142530983662016885" datatype="html">
+        <source>Completá tu nombre, apellido, teléfono y localidad.</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/main/pages/perfil-page/perfil-page.html</context>
+          <context context-type="linenumber">46,47</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1931762566997034883" datatype="html">
+        <source>Guardar cambios</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/main/pages/perfil-page/perfil-page.html</context>
+          <context context-type="linenumber">49</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7928969176246457139" datatype="html">
+        <source>Cambiar clave</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/main/pages/perfil-page/perfil-page.html</context>
+          <context context-type="linenumber">53,55</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/main/pages/perfil-page/perfil-page.html</context>
+          <context context-type="linenumber">75</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3039748398548526552" datatype="html">
+        <source>Clave actual</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/main/pages/perfil-page/perfil-page.html</context>
+          <context context-type="linenumber">56,57</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4492818288933454512" datatype="html">
+        <source>Clave nueva</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/main/pages/perfil-page/perfil-page.html</context>
+          <context context-type="linenumber">62,63</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8173466567035611475" datatype="html">
+        <source>Repetir clave nueva</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/main/pages/perfil-page/perfil-page.html</context>
+          <context context-type="linenumber">66,67</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6824006601191258162" datatype="html">
+        <source>Completá las tres claves (la nueva debe tener al menos 4 caracteres).</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/main/pages/perfil-page/perfil-page.html</context>
+          <context context-type="linenumber">72,73</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="9162552057599259868" datatype="html">
+        <source>Tus datos se guardaron.</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/main/pages/perfil-page/perfil-page.ts</context>
+          <context context-type="linenumber">51</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="690536126285399035" datatype="html">
+        <source>No se pudieron guardar tus datos.</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/main/pages/perfil-page/perfil-page.ts</context>
+          <context context-type="linenumber">53</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3005196104108557872" datatype="html">
+        <source>Las claves no coinciden</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/main/pages/perfil-page/perfil-page.ts</context>
+          <context context-type="linenumber">67</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/main/pages/registro-page/registro-page.ts</context>
+          <context context-type="linenumber">61</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="43252806789005107" datatype="html">
+        <source>Tu clave se cambió.</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/main/pages/perfil-page/perfil-page.ts</context>
+          <context context-type="linenumber">72</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4783985013592659561" datatype="html">
+        <source>La clave actual no es correcta</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/main/pages/perfil-page/perfil-page.ts</context>
+          <context context-type="linenumber">75</context>
+        </context-group>
+      </trans-unit>
       <trans-unit id="871958225631053015" datatype="html">
         <source> ← Volver a las promociones </source>
         <context-group purpose="location">
@@ -664,34 +829,6 @@
           <context context-type="linenumber">3,5</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="5357661269973482487" datatype="html">
-        <source>Nombre</source>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/main/pages/registro-page/registro-page.html</context>
-          <context context-type="linenumber">12,13</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="6121280062403357056" datatype="html">
-        <source>Apellido</source>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/main/pages/registro-page/registro-page.html</context>
-          <context context-type="linenumber">16,17</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="8437243144618493917" datatype="html">
-        <source>Teléfono</source>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/main/pages/registro-page/registro-page.html</context>
-          <context context-type="linenumber">28,29</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="5531631945901427487" datatype="html">
-        <source>Localidad</source>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/main/pages/registro-page/registro-page.html</context>
-          <context context-type="linenumber">32,33</context>
-        </context-group>
-      </trans-unit>
       <trans-unit id="3648546305883552166" datatype="html">
         <source>Repetir clave</source>
         <context-group purpose="location">
@@ -718,13 +855,6 @@
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/main/pages/registro-page/registro-page.html</context>
           <context context-type="linenumber">66</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="3005196104108557872" datatype="html">
-        <source>Las claves no coinciden</source>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/main/pages/registro-page/registro-page.ts</context>
-          <context context-type="linenumber">61</context>
         </context-group>
       </trans-unit>
       <trans-unit id="6998439972394018706" datatype="html">

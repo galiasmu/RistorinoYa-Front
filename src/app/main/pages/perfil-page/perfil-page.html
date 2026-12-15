@@ -1,0 +1,77 @@
+<section class="page page-narrow">
+  <h1 i18n>Mi perfil</h1>
+  <p class="text-muted" i18n>Revisá y actualizá tus datos personales.</p>
+
+  @if (mensaje()) {
+    <div class="alert alert-ok">{{ mensaje() }}</div>
+  }
+  @if (error()) {
+    <div class="alert">{{ error() }}</div>
+  }
+
+  <form class="card" [formGroup]="perfilForm" (ngSubmit)="guardar()">
+    <div class="form-row">
+      <div class="form-field">
+        <label for="nombre" i18n>Nombre</label>
+        <input id="nombre" formControlName="nombre">
+      </div>
+      <div class="form-field">
+        <label for="apellido" i18n>Apellido</label>
+        <input id="apellido" formControlName="apellido">
+      </div>
+    </div>
+
+    <div class="form-field">
+      <label for="correo" i18n>Correo electrónico</label>
+      <input id="correo" type="email" [value]="cliente.correo" disabled>
+      <small class="text-muted" i18n>El correo es tu usuario y no se puede cambiar.</small>
+    </div>
+
+    <div class="form-row">
+      <div class="form-field">
+        <label for="telefonos" i18n>Teléfono</label>
+        <input id="telefonos" formControlName="telefonos">
+      </div>
+      <div class="form-field">
+        <label for="localidad" i18n>Localidad</label>
+        <select id="localidad" formControlName="nroLocalidad">
+          @for (localidad of localidades; track localidad.nroLocalidad) {
+            <option [ngValue]="localidad.nroLocalidad">{{ localidad.nomLocalidad }}, {{ localidad.nomProvincia }}</option>
+          }
+        </select>
+      </div>
+    </div>
+
+    @if (perfilForm.invalid && perfilForm.touched) {
+      <p class="form-error" i18n>Completá tu nombre, apellido, teléfono y localidad.</p>
+    }
+
+    <p><button class="btn" type="submit" i18n>Guardar cambios</button></p>
+  </form>
+
+  <form class="card" [formGroup]="claveForm" (ngSubmit)="cambiarClave()">
+    <h3 i18n>Cambiar clave</h3>
+
+    <div class="form-field">
+      <label for="claveActual" i18n>Clave actual</label>
+      <input id="claveActual" type="password" formControlName="claveActual">
+    </div>
+
+    <div class="form-row">
+      <div class="form-field">
+        <label for="claveNueva" i18n>Clave nueva</label>
+        <input id="claveNueva" type="password" formControlName="claveNueva">
+      </div>
+      <div class="form-field">
+        <label for="confirmarClave" i18n>Repetir clave nueva</label>
+        <input id="confirmarClave" type="password" formControlName="confirmarClave">
+      </div>
+    </div>
+
+    @if (claveForm.invalid && claveForm.touched) {
+      <p class="form-error" i18n>Completá las tres claves (la nueva debe tener al menos 4 caracteres).</p>
+    }
+
+    <p><button class="btn" type="submit" i18n>Cambiar clave</button></p>
+  </form>
+</section>
