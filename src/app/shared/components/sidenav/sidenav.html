@@ -14,7 +14,7 @@
 
   <div class="navbar-right">
     @if (sesion) {
-      <span class="nav-link">{{ sesion.nombre }}</span>
+      <a routerLink="/perfil" routerLinkActive="active" class="nav-link" i18n-title title="Mi perfil">{{ sesion.nombre }}</a>
       <button class="btn-ghost" type="button" (click)="cerrarSesion()" i18n>Cerrar sesión</button>
     } @else {
       <a class="btn-ghost" routerLink="/login" i18n>Iniciar sesión</a>
