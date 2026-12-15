@@ -25,6 +25,10 @@
     </div>
   </form>
 
+  @if (mensaje()) {
+    <div class="alert">{{ mensaje() }}</div>
+  }
+
   <table class="table">
     <thead>
       <tr>
@@ -51,6 +55,7 @@
           <td class="acciones sin-corte">
             <a [href]="reserva | mapa" target="_blank" rel="noopener" i18n>Cómo llegar</a>
             @if (puedeCancelar(reserva)) {
+              <button class="btn btn-outline btn-chico" type="button" (click)="confirmarModificacion(reserva)" i18n>Modificar</button>
               <button class="btn btn-outline btn-chico" type="button" (click)="confirmarCancelacion(reserva)" i18n>Cancelar Reserva</button>
             }
           </td>

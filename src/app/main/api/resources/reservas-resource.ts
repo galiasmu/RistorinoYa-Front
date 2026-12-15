@@ -22,4 +22,7 @@ export class ReservasResource extends Resource {
 
     @ResourceAction({ method: ResourceRequestMethod.Put, path: '/{!nroReserva}/cancelacion', responseBodyType: ResourceResponseBodyType.Json })
     declare cancelarReserva: IResourceMethodObservable<{nroReserva: number}, IReservaResponse>;
+
+    @ResourceAction({ method: ResourceRequestMethod.Put, path: '/{!nroReserva}/modificacion', requestBodyType: ResourceRequestBodyType.JSON, responseBodyType: ResourceResponseBodyType.Json })
+    declare modificarReserva: IResourceMethodObservable<{nroReserva: number, fecha: string, hora: string, cantAdultos: number, cantMenores: number}, IReservaResponse>;
 }

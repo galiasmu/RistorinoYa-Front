@@ -1,0 +1,25 @@
+<h2 mat-dialog-title i18n>Modificar reserva {{ reserva.codReservaSucursal }}</h2>
+<form [formGroup]="form" (ngSubmit)="aceptar()">
+  <div mat-dialog-content>
+    <div class="form-field">
+      <label for="fecha" i18n>Fecha</label>
+      <input id="fecha" type="date" formControlName="fecha">
+    </div>
+    <div class="form-field">
+      <label for="hora" i18n>Hora</label>
+      <input id="hora" type="time" formControlName="hora">
+    </div>
+    <div class="form-field">
+      <label for="adultos" i18n>Adultos</label>
+      <input id="adultos" type="number" min="1" formControlName="adultos">
+    </div>
+    <div class="form-field">
+      <label for="menores" i18n>Menores</label>
+      <input id="menores" type="number" min="0" formControlName="menores">
+    </div>
+  </div>
+  <div mat-dialog-actions align="end">
+    <button type="button" mat-button (click)="cancelar()" i18n>Cancelar</button>
+    <button type="submit" mat-button [disabled]="form.invalid" i18n>Guardar</button>
+  </div>
+</form>
