@@ -279,4 +279,12 @@ p.text-muted > a {
     padding: 12px 16px;
     margin-bottom: 12px;
   }
+
+  .table td.acciones {
+    flex-wrap: wrap;
+  }
+
+  .acciones .btn {
+    margin-left: 0;
+  }
 }
