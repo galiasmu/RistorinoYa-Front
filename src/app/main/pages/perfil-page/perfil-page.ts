@@ -4,6 +4,8 @@ import { ClientesResource } from '../../api/resources/clientes-resource';
 import { AuthService } from '../../../core/services/auth-service';
 import type { ICliente } from '../../api/models/i-cliente';
 import { ILocalidad } from '../../api/models/i-localidad';
+import { IValorPreferencia } from '../../api/models/i-valor-preferencia';
+import { IPreferenciaCliente } from '../../api/models/i-registro';
 
 @Component({
   selector: 'app-perfil-page',
@@ -13,6 +15,8 @@ import { ILocalidad } from '../../api/models/i-localidad';
 export class PerfilPage implements OnInit {
   @Input() cliente!: ICliente;
   @Input() localidades: ILocalidad[] = [];
+  @Input() preferencias: IValorPreferencia[] = [];
+  @Input() misPreferencias: IPreferenciaCliente[] = [];
 
   perfilForm = new FormGroup({
     apellido: new FormControl<string>('', { nonNullable: true, validators: [Validators.required] }),
@@ -29,11 +33,35 @@ export class PerfilPage implements OnInit {
 
   mensaje = signal<string | null>(null);
   error = signal<string | null>(null);
+  seleccionadas: IPreferenciaCliente[] = [];
 
   constructor(private _resource: ClientesResource, private _auth: AuthService) { }
 
   ngOnInit(): void {
     this.perfilForm.patchValue(this.cliente);
+    // Arranca con las preferencias que ya tiene
+    this.seleccionadas = [...this.misPreferencias];
+  }
+
+  get categorias(): string[] {
+    return [...new Set(this.preferencias.map(p => p.categoria))];
+  }
+
+  valoresDe(categoria: string): IValorPreferencia[] {
+    return this.preferencias.filter(p => p.categoria === categoria);
+  }
+
+  estaTildada(valor: IValorPreferencia): boolean {
+    return this.seleccionadas.some(p => p.codCategoria === valor.codCategoria && p.nroValorDominio === valor.nroValorDominio);
+  }
+
+  cambiarPreferencia(valor: IValorPreferencia, event: Event): void {
+    if ((event.target as HTMLInputElement).checked) {
+      this.seleccionadas.push({ codCategoria: valor.codCategoria, nroValorDominio: valor.nroValorDominio });
+    }
+    else {
+      this.seleccionadas = this.seleccionadas.filter(p => p.nroValorDominio !== valor.nroValorDominio || p.codCategoria !== valor.codCategoria);
+    }
   }
 
   guardar(): void {
@@ -73,6 +101,16 @@ export class PerfilPage implements OnInit {
         this.claveForm.reset();
       },
       error: () => this.error.set($localize`La clave actual no es correcta`)
+    });
+  }
+
+  // Req 8
+  guardarPreferencias(): void {
+    this.mensaje.set(null);
+    this.error.set(null);
+    this._resource.modificarPreferencias(this.seleccionadas).subscribe({
+      next: () => this.mensaje.set($localize`Tus preferencias se guardaron.`),
+      error: () => this.error.set($localize`No se pudieron guardar tus preferencias.`)
     });
   }
 }

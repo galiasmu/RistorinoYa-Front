@@ -49,6 +49,19 @@
     <p><button class="btn" type="submit" i18n>Guardar cambios</button></p>
   </form>
 
+  <div class="card">
+    <h3 i18n>Preferencias gastronómicas</h3>
+    @for (categoria of categorias; track categoria) {
+      <p class="text-muted">{{ categoria }}</p>
+      @for (valor of valoresDe(categoria); track valor.nroValorDominio) {
+        <label class="chip">
+          <input type="checkbox" [checked]="estaTildada(valor)" (change)="cambiarPreferencia(valor, $event)"> {{ valor.valorDominio }}
+        </label>
+      }
+    }
+    <p><button class="btn" type="button" (click)="guardarPreferencias()" i18n>Guardar preferencias</button></p>
+  </div>
+
   <form class="card" [formGroup]="claveForm" (ngSubmit)="cambiarClave()">
     <h3 i18n>Cambiar clave</h3>
 

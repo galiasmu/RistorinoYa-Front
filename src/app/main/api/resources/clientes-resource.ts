@@ -3,6 +3,7 @@ import { Resource, ResourceAction, ResourceHandler, ResourceParams, ResourceRequ
 import type { IResourceMethodObservable } from '@ngx-resource/core';
 import { ICambioClave, ICliente } from '../models/i-cliente';
 import { environment } from '../../../../environments/environment';
+import { IPreferenciaCliente } from '../models/i-registro';
 
 @Injectable()
 @ResourceParams({
@@ -25,4 +26,13 @@ export class ClientesResource extends Resource {
   //Cambiar Clave
   @ResourceAction({method: ResourceRequestMethod.Put, path: '/me/clave', requestBodyType: ResourceRequestBodyType.JSON})
   declare modificarClave: IResourceMethodObservable<ICambioClave, void>
+
+
+  //ver y modificar preferencias de clientes
+
+  @ResourceAction({ method: ResourceRequestMethod.Get, path: '/me/preferencias', responseBodyType: ResourceResponseBodyType.Json })
+  declare getPreferencias: IResourceMethodObservable<void, IPreferenciaCliente[]>;
+
+   @ResourceAction({method: ResourceRequestMethod.Put, path: '/me/preferencias', requestBodyType: ResourceRequestBodyType.JSON})
+  declare modificarPreferencias: IResourceMethodObservable<IPreferenciaCliente[], void>
 }

@@ -18,6 +18,7 @@ import { BusquedaResource } from './main/api/resources/busqueda-resource';
 import { busquedaResolver } from './main/resolvers/busqueda-resolver';
 import { ClientesResource } from './main/api/resources/clientes-resource';
 import { perfilResolver } from './main/resolvers/perfil-resolver';
+import { preferenciasClienteResolver } from './main/resolvers/preferencias-clientes-resolver';
 
 export const routes: Routes = [
   {
@@ -72,8 +73,9 @@ export const routes: Routes = [
     path: 'perfil',
     loadComponent: () => import('./main/pages/perfil-page/perfil-page').then(m => m.PerfilPage),
     canActivate: [authGuard],
-    resolve: { cliente: perfilResolver, localidades: localidadesResolver },
+    resolve: { cliente: perfilResolver, localidades: localidadesResolver, preferencias: preferenciasResolver, misPreferencias: preferenciasClienteResolver},
     providers: [ClientesResource, CatalogoResource]
+    
   },
     {
     path: 'buscar',
@@ -83,6 +85,8 @@ export const routes: Routes = [
     providers: [BusquedaResource]
   },
   { path: '**', redirectTo: '', pathMatch: 'full' }
+
+  
   
 
 

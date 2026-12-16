@@ -398,45 +398,27 @@
         </context-group>
       </trans-unit><trans-unit id="7928969176246457139" datatype="html">
         <source>Cambiar clave</source><target state="final">Change password</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/main/pages/perfil-page/perfil-page.html</context>
-          <context context-type="linenumber">53,55</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/main/pages/perfil-page/perfil-page.html</context>
-          <context context-type="linenumber">75</context>
-        </context-group>
-      </trans-unit><trans-unit id="3039748398548526552" datatype="html">
+        
+        
+      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/perfil-page/perfil-page.html</context><context context-type="linenumber">66</context></context-group><context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/perfil-page/perfil-page.html</context><context context-type="linenumber">88</context></context-group></trans-unit><trans-unit id="3039748398548526552" datatype="html">
         <source>Clave actual</source><target state="final">Current password</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/main/pages/perfil-page/perfil-page.html</context>
-          <context context-type="linenumber">56,57</context>
-        </context-group>
-      </trans-unit><trans-unit id="4492818288933454512" datatype="html">
+        
+      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/perfil-page/perfil-page.html</context><context context-type="linenumber">69</context></context-group></trans-unit><trans-unit id="4492818288933454512" datatype="html">
         <source>Clave nueva</source><target state="final">New password</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/main/pages/perfil-page/perfil-page.html</context>
-          <context context-type="linenumber">62,63</context>
-        </context-group>
-      </trans-unit><trans-unit id="8173466567035611475" datatype="html">
+        
+      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/perfil-page/perfil-page.html</context><context context-type="linenumber">75</context></context-group></trans-unit><trans-unit id="8173466567035611475" datatype="html">
         <source>Repetir clave nueva</source><target state="final">Repeat new password</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/main/pages/perfil-page/perfil-page.html</context>
-          <context context-type="linenumber">66,67</context>
-        </context-group>
-      </trans-unit><trans-unit id="6824006601191258162" datatype="html">
+        
+      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/perfil-page/perfil-page.html</context><context context-type="linenumber">79</context></context-group></trans-unit><trans-unit id="6824006601191258162" datatype="html">
         <source>Completá las tres claves (la nueva debe tener al menos 4 caracteres).</source><target state="final">Fill in the three passwords (the new one must have at least 4 characters).</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/main/pages/perfil-page/perfil-page.html</context>
-          <context context-type="linenumber">72,73</context>
-        </context-group>
-      </trans-unit><trans-unit id="9162552057599259868" datatype="html">
+        
+      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/perfil-page/perfil-page.html</context><context context-type="linenumber">85</context></context-group></trans-unit><trans-unit id="9162552057599259868" datatype="html">
         <source>Tus datos se guardaron.</source><target state="final">Your details were saved.</target>
         
-      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/perfil-page/perfil-page.ts</context><context context-type="linenumber">51</context></context-group></trans-unit><trans-unit id="690536126285399035" datatype="html">
+      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/perfil-page/perfil-page.ts</context><context context-type="linenumber">79</context></context-group></trans-unit><trans-unit id="690536126285399035" datatype="html">
         <source>No se pudieron guardar tus datos.</source><target state="final">Your details could not be saved.</target>
         
-      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/perfil-page/perfil-page.ts</context><context context-type="linenumber">53</context></context-group></trans-unit><trans-unit id="3648546305883552166" datatype="html">
+      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/perfil-page/perfil-page.ts</context><context context-type="linenumber">81</context></context-group></trans-unit><trans-unit id="3648546305883552166" datatype="html">
         <source>Repetir clave</source><target state="final">Repeat password</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/main/pages/registro-page/registro-page.html</context>
@@ -450,9 +432,12 @@
         </context-group>
       </trans-unit><trans-unit id="7123998722524044053" datatype="html">
         <source>Preferencias gastronómicas</source><target state="final">Food preferences</target>
+        
+      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/perfil-page/perfil-page.html</context><context context-type="linenumber">53</context></context-group><context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/registro-page/registro-page.html</context><context context-type="linenumber">56</context></context-group></trans-unit><trans-unit id="7572987559792477361" datatype="html">
+        <source>Guardar preferencias</source><target state="final">Save preferences</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/main/pages/registro-page/registro-page.html</context>
-          <context context-type="linenumber">56,57</context>
+          <context context-type="sourcefile">src/app/main/pages/perfil-page/perfil-page.html</context>
+          <context context-type="linenumber">62</context>
         </context-group>
       </trans-unit><trans-unit id="4026539031251334889" datatype="html">
         <source>Registrarme</source><target state="final">Sign me up</target>
@@ -463,17 +448,23 @@
       </trans-unit><trans-unit id="3005196104108557872" datatype="html">
         <source>Las claves no coinciden</source><target state="final">The passwords don't match</target>
         
-      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/perfil-page/perfil-page.ts</context><context context-type="linenumber">67</context></context-group><context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/registro-page/registro-page.ts</context><context context-type="linenumber">61</context></context-group></trans-unit><trans-unit id="43252806789005107" datatype="html">
+      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/perfil-page/perfil-page.ts</context><context context-type="linenumber">95</context></context-group><context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/registro-page/registro-page.ts</context><context context-type="linenumber">61</context></context-group></trans-unit><trans-unit id="43252806789005107" datatype="html">
         <source>Tu clave se cambió.</source><target state="final">Your password was changed.</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/main/pages/perfil-page/perfil-page.ts</context>
-          <context context-type="linenumber">72</context>
-        </context-group>
-      </trans-unit><trans-unit id="4783985013592659561" datatype="html">
+        
+      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/perfil-page/perfil-page.ts</context><context context-type="linenumber">100</context></context-group></trans-unit><trans-unit id="4783985013592659561" datatype="html">
         <source>La clave actual no es correcta</source><target state="final">The current password is not correct</target>
+        
+      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/perfil-page/perfil-page.ts</context><context context-type="linenumber">103</context></context-group></trans-unit><trans-unit id="5870741615960163713" datatype="html">
+        <source>Tus preferencias se guardaron.</source><target state="final">Your preferences were saved.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/main/pages/perfil-page/perfil-page.ts</context>
-          <context context-type="linenumber">75</context>
+          <context context-type="linenumber">112</context>
+        </context-group>
+      </trans-unit><trans-unit id="7860808047867804311" datatype="html">
+        <source>No se pudieron guardar tus preferencias.</source><target state="final">Your preferences could not be saved.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/main/pages/perfil-page/perfil-page.ts</context>
+          <context context-type="linenumber">113</context>
         </context-group>
       </trans-unit><trans-unit id="6998439972394018706" datatype="html">
         <source>Ya existe una cuenta con ese correo</source><target state="final">An account with that email already exists</target>
