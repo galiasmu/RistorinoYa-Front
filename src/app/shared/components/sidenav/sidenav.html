@@ -7,10 +7,19 @@
   </a>
 
   <nav class="navbar-center">
-    <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }" class="nav-link" i18n>Descubrir</a>
-    <a routerLink="/restaurantes" routerLinkActive="active" class="nav-link" i18n>Restaurantes</a>
-    <a routerLink="/filtros" routerLinkActive="active" class="nav-link" i18n>Buscar con filtros</a>
-    <a routerLink="/mis-reservas" routerLinkActive="active" class="nav-link" i18n>Mis reservas</a>
+    @if (esAdmin) {
+      <a routerLink="/admin/usuarios" routerLinkActive="active" class="nav-link" i18n>Usuarios</a>
+      <a routerLink="/admin/restaurantes" routerLinkActive="active" class="nav-link" i18n>Restaurantes</a>
+      <a routerLink="/admin/metricas" routerLinkActive="active" class="nav-link" i18n>Métricas</a>
+      <a routerLink="/admin/configuracion" routerLinkActive="active" class="nav-link" i18n>Configuración</a>
+      <a routerLink="/admin/contenidos" routerLinkActive="active" class="nav-link" i18n>Contenidos IA</a>
+      <a routerLink="/admin/liquidacion" routerLinkActive="active" class="nav-link" i18n>Liquidación</a>
+    } @else {
+      <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }" class="nav-link" i18n>Descubrir</a>
+      <a routerLink="/restaurantes" routerLinkActive="active" class="nav-link" i18n>Restaurantes</a>
+      <a routerLink="/filtros" routerLinkActive="active" class="nav-link" i18n>Buscar con filtros</a>
+      <a routerLink="/mis-reservas" routerLinkActive="active" class="nav-link" i18n>Mis reservas</a>
+    }
   </nav>
 
   <div class="navbar-right">

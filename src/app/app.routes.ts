@@ -20,6 +20,18 @@ import { ClientesResource } from './main/api/resources/clientes-resource';
 import { perfilResolver } from './main/resolvers/perfil-resolver';
 import { preferenciasClienteResolver } from './main/resolvers/preferencias-clientes-resolver';
 import { barriosResolver } from './main/resolvers/barrios-resolver';
+import { favoritosResolver } from './main/resolvers/favoritos-resolver';
+import { adminGuard } from './main/guards/admin-guard';
+import { AdminClientesResource } from './main/api/resources/admin-clientes-resource';
+import { AdminRestaurantesResource } from './main/api/resources/admin-restaurantes-resource';
+import { MetricasResource } from './main/api/resources/metricas-resource';
+import { ReglasResource } from './main/api/resources/reglas-resource';
+import { CostosResource } from './main/api/resources/costos-resource';
+import { AdminContenidosResource } from './main/api/resources/admin-contenidos-resource';
+import { LiquidacionesResource } from './main/api/resources/liquidaciones-resource';
+import { restaurantesAdminResolver } from './main/resolvers/restaurantes-admin-resolver';
+import { reglasResolver } from './main/resolvers/reglas-resolver';
+import { costosResolver } from './main/resolvers/costos-resolver';
 
 export const routes: Routes = [
   {
@@ -39,6 +51,11 @@ export const routes: Routes = [
     providers: [AuthResource]
   },
   {
+    path: 'recuperar-clave',
+    loadComponent: () => import('./main/pages/recuperar-clave-page/recuperar-clave-page').then(m => m.RecuperarClavePage),
+    providers: [AuthResource]
+  },
+  {
     path: 'registro',
     loadComponent: () => import('./main/pages/registro-page/registro-page').then(m => m.RegistroPage),
     resolve: { preferencias: preferenciasResolver, localidades: localidadesResolver },
@@ -53,8 +70,8 @@ export const routes: Routes = [
   {
     path: 'restaurantes/:nroRestaurante',
     loadComponent: () => import('./main/pages/restaurante-page/restaurante-page').then(m => m.RestaurantePage),
-    resolve: { restaurante: restauranteResolver, sucursales: sucursalesResolver, contenidos: contenidosRestauranteResolver },
-    providers: [RestaurantesResource, ContenidosResource]
+    resolve: { restaurante: restauranteResolver, sucursales: sucursalesResolver, contenidos: contenidosRestauranteResolver, favoritos: favoritosResolver },
+    providers: [RestaurantesResource, ContenidosResource, ClientesResource]
   },
   {
     path: 'reservar/:nroRestaurante/:nroSucursal',
@@ -74,7 +91,7 @@ export const routes: Routes = [
     path: 'perfil',
     loadComponent: () => import('./main/pages/perfil-page/perfil-page').then(m => m.PerfilPage),
     canActivate: [authGuard],
-    resolve: { cliente: perfilResolver, localidades: localidadesResolver, preferencias: preferenciasResolver, misPreferencias: preferenciasClienteResolver},
+    resolve: { cliente: perfilResolver, localidades: localidadesResolver, preferencias: preferenciasResolver, misPreferencias: preferenciasClienteResolver, favoritos: favoritosResolver },
     providers: [ClientesResource, CatalogoResource]
     
   },
@@ -90,6 +107,46 @@ export const routes: Routes = [
     loadComponent: () => import('./main/pages/filtros-page/filtros-page').then(m => m.FiltrosPage),
     resolve: { preferencias: preferenciasResolver, barrios: barriosResolver },
     providers: [CatalogoResource, BusquedaResource]
+  },
+  // Administración (Req 23 a 33): solo con rol ADMIN
+  {
+    path: 'admin/usuarios',
+    loadComponent: () => import('./main/pages/admin-usuarios-page/admin-usuarios-page').then(m => m.AdminUsuariosPage),
+    canActivate: [adminGuard],
+    providers: [AdminClientesResource]
+  },
+  {
+    path: 'admin/restaurantes',
+    loadComponent: () => import('./main/pages/admin-restaurantes-page/admin-restaurantes-page').then(m => m.AdminRestaurantesPage),
+    canActivate: [adminGuard],
+    resolve: { restaurantes: restaurantesAdminResolver },
+    providers: [AdminRestaurantesResource]
+  },
+  {
+    path: 'admin/metricas',
+    loadComponent: () => import('./main/pages/admin-metricas-page/admin-metricas-page').then(m => m.AdminMetricasPage),
+    canActivate: [adminGuard],
+    providers: [MetricasResource]
+  },
+  {
+    path: 'admin/configuracion',
+    loadComponent: () => import('./main/pages/admin-configuracion-page/admin-configuracion-page').then(m => m.AdminConfiguracionPage),
+    canActivate: [adminGuard],
+    resolve: { reglas: reglasResolver, costos: costosResolver },
+    providers: [ReglasResource, CostosResource]
+  },
+  {
+    path: 'admin/contenidos',
+    loadComponent: () => import('./main/pages/admin-contenidos-page/admin-contenidos-page').then(m => m.AdminContenidosPage),
+    canActivate: [adminGuard],
+    resolve: { restaurantes: restaurantesAdminResolver },
+    providers: [AdminContenidosResource, AdminRestaurantesResource]
+  },
+  {
+    path: 'admin/liquidacion',
+    loadComponent: () => import('./main/pages/admin-liquidacion-page/admin-liquidacion-page').then(m => m.AdminLiquidacionPage),
+    canActivate: [adminGuard],
+    providers: [LiquidacionesResource]
   },
   { path: '**', redirectTo: '', pathMatch: 'full' }
 

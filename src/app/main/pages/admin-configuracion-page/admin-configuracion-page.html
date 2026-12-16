@@ -1,0 +1,81 @@
+<section class="page">
+  <h1 i18n>Configuración del portal</h1>
+
+  @if (mensaje()) {
+    <div class="alert alert-ok">{{ mensaje() }}</div>
+  }
+  @if (error()) {
+    <div class="alert">{{ error() }}</div>
+  }
+
+  <div class="card">
+    <h3 i18n>Reglas de funcionamiento</h3>
+    <div class="form-row">
+      @for (regla of reglas; track regla.codRegla; let i = $index) {
+        <div class="form-field">
+          <label [for]="regla.codRegla">{{ nombresReglas[regla.codRegla] || regla.nomRegla }}</label>
+          <input [id]="regla.codRegla" type="number" min="1" [formControl]="reglasForm.controls[i]">
+        </div>
+      }
+    </div>
+    @if (reglasForm.invalid && reglasForm.touched) {
+      <p class="form-error" i18n>Cada regla tiene que ser un número mayor a cero.</p>
+    }
+    <button class="btn" type="button" (click)="guardarReglas()" i18n>Guardar reglas</button>
+  </div>
+
+  <div class="card">
+    <h3 i18n>Tasas por reserva y por clic</h3>
+    <table class="table">
+      <thead>
+        <tr>
+          <th i18n>Tipo</th>
+          <th i18n>Desde</th>
+          <th i18n>Hasta</th>
+          <th i18n>Monto</th>
+        </tr>
+      </thead>
+      <tbody>
+        @for (costo of costos; track costo.tipoCosto + costo.fechaIniVigencia) {
+          <tr>
+            <td data-label="Tipo" i18n-data-label>
+              @if (costo.tipoCosto === 'RESERVA') {
+                <ng-container i18n>Reserva</ng-container>
+              } @else {
+                <ng-container i18n>Clic</ng-container>
+              }
+            </td>
+            <td class="sin-corte" data-label="Desde" i18n-data-label>{{ costo.fechaIniVigencia }}</td>
+            <td class="sin-corte" data-label="Hasta" i18n-data-label>{{ costo.fechaFinVigencia ?? '—' }}</td>
+            <td data-label="Monto" i18n-data-label>$ {{ costo.monto }}</td>
+          </tr>
+        }
+      </tbody>
+    </table>
+
+    <form class="form-row" [formGroup]="costoForm" (ngSubmit)="agregarCosto()">
+      <div class="form-field">
+        <label for="tipoCosto" i18n>Tipo</label>
+        <select id="tipoCosto" formControlName="tipoCosto">
+          <option value="RESERVA" i18n>Reserva</option>
+          <option value="CLICK" i18n>Clic</option>
+        </select>
+      </div>
+      <div class="form-field">
+        <label for="fechaIniVigencia" i18n>Vigente desde</label>
+        <input id="fechaIniVigencia" type="date" formControlName="fechaIniVigencia">
+      </div>
+      <div class="form-field">
+        <label for="monto" i18n>Monto</label>
+        <input id="monto" type="number" min="0" formControlName="monto">
+      </div>
+      <div class="form-field">
+        <label>&nbsp;</label>
+        <button class="btn" type="submit" i18n>Agregar tasa</button>
+      </div>
+    </form>
+    @if (costoForm.invalid && costoForm.touched) {
+      <p class="form-error" i18n>Elegí desde qué fecha rige y un monto válido.</p>
+    }
+  </div>
+</section>

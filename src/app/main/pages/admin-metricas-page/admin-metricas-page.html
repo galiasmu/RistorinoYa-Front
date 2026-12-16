@@ -1,0 +1,62 @@
+<section class="page">
+  <h1 i18n>Métricas de uso</h1>
+
+  <form class="card form-row" [formGroup]="filtroForm" (ngSubmit)="buscar()">
+    <div class="form-field">
+      <label for="desde" i18n>Desde</label>
+      <input id="desde" type="date" formControlName="fechaDesde">
+    </div>
+    <div class="form-field">
+      <label for="hasta" i18n>Hasta</label>
+      <input id="hasta" type="date" formControlName="fechaHasta">
+    </div>
+    <div class="form-field">
+      <label>&nbsp;</label>
+      <button class="btn" type="submit" i18n>Ver</button>
+    </div>
+  </form>
+
+  @if (metricas(); as m) {
+    <div class="cards">
+      <article class="card"><p class="text-muted" i18n>Clientes registrados</p><h2>{{ m.cantClientes }}</h2></article>
+      <article class="card"><p class="text-muted" i18n>Reservas</p><h2>{{ m.cantReservas }}</h2></article>
+      <article class="card"><p class="text-muted" i18n>Cancelaciones</p><h2>{{ m.cantCanceladas }}</h2></article>
+      <article class="card"><p class="text-muted" i18n>Clics en promociones</p><h2>{{ m.cantClicks }}</h2></article>
+      <article class="card"><p class="text-muted" i18n>Favoritos marcados</p><h2>{{ m.cantFavoritos }}</h2></article>
+    </div>
+
+    <h2 i18n>Por restaurante</h2>
+    <table class="table">
+      <thead>
+        <tr>
+          <th i18n>Restaurante</th>
+          <th i18n>Reservas</th>
+          <th i18n>Cancelaciones</th>
+          <th i18n>Comensales</th>
+          <th i18n>Clics</th>
+          <th i18n>Favoritos</th>
+          <th i18n>Servicio</th>
+        </tr>
+      </thead>
+      <tbody>
+        @for (r of m.restaurantes; track r.nroRestaurante) {
+          <tr>
+            <td data-label="Restaurante" i18n-data-label>{{ r.razonSocial }}</td>
+            <td data-label="Reservas" i18n-data-label>{{ r.cantReservas }}</td>
+            <td data-label="Cancelaciones" i18n-data-label>{{ r.cantCanceladas }}</td>
+            <td data-label="Comensales" i18n-data-label>{{ r.cantComensales }}</td>
+            <td data-label="Clics" i18n-data-label>{{ r.cantClicks }}</td>
+            <td data-label="Favoritos" i18n-data-label>{{ r.cantFavoritos }}</td>
+            <td data-label="Servicio" i18n-data-label>
+              @if (r.estadoServicio === 'OK') {
+                <span class="chip">OK · {{ r.tiempoRespuesta }} ms</span>
+              } @else {
+                <span class="chip" i18n>No responde</span>
+              }
+            </td>
+          </tr>
+        }
+      </tbody>
+    </table>
+  }
+</section>

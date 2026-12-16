@@ -1,0 +1,117 @@
+<section class="page">
+  <h1 i18n>Usuarios</h1>
+
+  <form class="card form-row" [formGroup]="filtroForm" (ngSubmit)="buscar()">
+    <div class="form-field">
+      <label for="texto" i18n>Buscar</label>
+      <input id="texto" formControlName="texto" placeholder="Nombre, apellido o correo" i18n-placeholder>
+    </div>
+    <div class="form-field">
+      <label for="estado" i18n>Estado</label>
+      <select id="estado" formControlName="habilitado">
+        <option [ngValue]="null" i18n>Todos</option>
+        <option [ngValue]="true" i18n>Habilitados</option>
+        <option [ngValue]="false" i18n>Deshabilitados</option>
+      </select>
+    </div>
+    <div class="form-field">
+      <label>&nbsp;</label>
+      <button class="btn" type="submit" i18n>Filtrar</button>
+    </div>
+  </form>
+
+  @if (mensaje()) {
+    <div class="alert alert-ok">{{ mensaje() }}</div>
+  }
+  @if (error()) {
+    <div class="alert">{{ error() }}</div>
+  }
+
+  @if (elegido(); as cliente) {
+    <form class="card" [formGroup]="clienteForm" (ngSubmit)="guardar()">
+      <h3 i18n>Modificar usuario</h3>
+      <div class="form-row">
+        <div class="form-field">
+          <label for="nombre" i18n>Nombre</label>
+          <input id="nombre" formControlName="nombre">
+        </div>
+        <div class="form-field">
+          <label for="apellido" i18n>Apellido</label>
+          <input id="apellido" formControlName="apellido">
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-field">
+          <label for="correo" i18n>Correo electrónico</label>
+          <input id="correo" [value]="cliente.correo" disabled>
+        </div>
+        <div class="form-field">
+          <label for="telefonos" i18n>Teléfono</label>
+          <input id="telefonos" formControlName="telefonos">
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-field">
+          <label for="habilitado" i18n>Estado</label>
+          <select id="habilitado" formControlName="habilitado">
+            <option [ngValue]="true" i18n>Habilitado</option>
+            <option [ngValue]="false" i18n>Deshabilitado</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label for="rol" i18n>Rol</label>
+          <select id="rol" formControlName="rol">
+            <option value="CLIENTE" i18n>Cliente</option>
+            <option value="ADMIN" i18n>Administrador</option>
+          </select>
+        </div>
+      </div>
+      @if (clienteForm.invalid && clienteForm.touched) {
+        <p class="form-error" i18n>Completá el nombre y el apellido.</p>
+      }
+      <button class="btn" type="submit" i18n>Guardar</button>
+      <button class="btn btn-outline" type="button" (click)="elegido.set(null)" i18n>Cancelar</button>
+    </form>
+  }
+
+  <table class="table">
+    <thead>
+      <tr>
+        <th i18n>Usuario</th>
+        <th i18n>Correo</th>
+        <th i18n>Teléfono</th>
+        <th i18n>Rol</th>
+        <th i18n>Estado</th>
+        <th></th>
+      </tr>
+    </thead>
+    <tbody>
+      @for (cliente of clientes(); track cliente.nroCliente) {
+        <tr>
+          <td data-label="Usuario" i18n-data-label>{{ cliente.apellido }}, {{ cliente.nombre }}</td>
+          <td data-label="Correo" i18n-data-label>{{ cliente.correo }}</td>
+          <td data-label="Teléfono" i18n-data-label>{{ cliente.telefonos }}</td>
+          <td data-label="Rol" i18n-data-label>
+            @if (cliente.rol === 'ADMIN') {
+              <ng-container i18n>Administrador</ng-container>
+            } @else {
+              <ng-container i18n>Cliente</ng-container>
+            }
+          </td>
+          <td data-label="Estado" i18n-data-label>
+            @if (cliente.habilitado) {
+              <ng-container i18n>Habilitado</ng-container>
+            } @else {
+              <ng-container i18n>Deshabilitado</ng-container>
+            }
+          </td>
+          <td class="acciones">
+            <button class="btn btn-outline btn-chico" type="button" (click)="editar(cliente)" i18n>Editar</button>
+          </td>
+        </tr>
+      } @empty {
+        <tr><td colspan="6" class="text-muted" i18n>No hay usuarios con esos filtros.</td></tr>
+      }
+    </tbody>
+  </table>
+</section>

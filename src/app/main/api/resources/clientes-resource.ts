@@ -4,6 +4,7 @@ import type { IResourceMethodObservable } from '@ngx-resource/core';
 import { ICambioClave, ICliente } from '../models/i-cliente';
 import { environment } from '../../../../environments/environment';
 import { IPreferenciaCliente } from '../models/i-registro';
+import { IRestaurante } from '../models/i-restaurante';
 
 @Injectable()
 @ResourceParams({
@@ -35,4 +36,14 @@ export class ClientesResource extends Resource {
 
    @ResourceAction({method: ResourceRequestMethod.Put, path: '/me/preferencias', requestBodyType: ResourceRequestBodyType.JSON})
   declare modificarPreferencias: IResourceMethodObservable<IPreferenciaCliente[], void>
+
+  // Req 21: restaurantes favoritos
+  @ResourceAction({ method: ResourceRequestMethod.Get, path: '/me/favoritos', responseBodyType: ResourceResponseBodyType.Json })
+  declare getFavoritos: IResourceMethodObservable<void, IRestaurante[]>;
+
+  @ResourceAction({ method: ResourceRequestMethod.Post, path: '/me/favoritos/{!nroRestaurante}' })
+  declare agregarFavorito: IResourceMethodObservable<{nroRestaurante: number}, void>;
+
+  @ResourceAction({ method: ResourceRequestMethod.Delete, path: '/me/favoritos/{!nroRestaurante}' })
+  declare quitarFavorito: IResourceMethodObservable<{nroRestaurante: number}, void>;
 }

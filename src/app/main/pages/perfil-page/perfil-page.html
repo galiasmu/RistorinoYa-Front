@@ -62,6 +62,18 @@
     <p><button class="btn" type="button" (click)="guardarPreferencias()" i18n>Guardar preferencias</button></p>
   </div>
 
+  <div class="card">
+    <h3 i18n>Mis restaurantes favoritos</h3>
+    @for (restaurante of favoritos; track restaurante.nroRestaurante) {
+      <p class="acciones">
+        <a [routerLink]="['/restaurantes', restaurante.nroRestaurante]">{{ restaurante.razonSocial }}</a>
+        <button class="btn btn-outline btn-chico" type="button" (click)="quitarFavorito(restaurante)" i18n>Quitar</button>
+      </p>
+    } @empty {
+      <p class="text-muted" i18n>Todavía no marcaste restaurantes como favoritos.</p>
+    }
+  </div>
+
   <form class="card" [formGroup]="claveForm" (ngSubmit)="cambiarClave()">
     <h3 i18n>Cambiar clave</h3>
 

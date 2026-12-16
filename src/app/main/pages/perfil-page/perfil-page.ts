@@ -6,10 +6,12 @@ import type { ICliente } from '../../api/models/i-cliente';
 import { ILocalidad } from '../../api/models/i-localidad';
 import { IValorPreferencia } from '../../api/models/i-valor-preferencia';
 import { IPreferenciaCliente } from '../../api/models/i-registro';
+import { IRestaurante } from '../../api/models/i-restaurante';
+import { RouterModule } from '@angular/router';
 
 @Component({
   selector: 'app-perfil-page',
-  imports: [ReactiveFormsModule],
+  imports: [ReactiveFormsModule, RouterModule],
   templateUrl: './perfil-page.html'
 })
 export class PerfilPage implements OnInit {
@@ -17,6 +19,7 @@ export class PerfilPage implements OnInit {
   @Input() localidades: ILocalidad[] = [];
   @Input() preferencias: IValorPreferencia[] = [];
   @Input() misPreferencias: IPreferenciaCliente[] = [];
+  @Input() favoritos: IRestaurante[] = [];
 
   perfilForm = new FormGroup({
     apellido: new FormControl<string>('', { nonNullable: true, validators: [Validators.required] }),
@@ -102,6 +105,12 @@ export class PerfilPage implements OnInit {
       },
       error: () => this.error.set($localize`La clave actual no es correcta`)
     });
+  }
+
+  // Req 21
+  quitarFavorito(restaurante: IRestaurante): void {
+    this._resource.quitarFavorito({ nroRestaurante: restaurante.nroRestaurante }).subscribe(() =>
+      this.favoritos = this.favoritos.filter(f => f.nroRestaurante !== restaurante.nroRestaurante));
   }
 
   // Req 8

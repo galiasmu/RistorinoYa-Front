@@ -1,0 +1,44 @@
+<section class="page page-narrow">
+  <h1 i18n>Recuperar clave</h1>
+  <p class="text-muted" i18n>Ingresá el correo y el teléfono con los que te registraste, y elegí una clave nueva.</p>
+
+  @if (mensaje()) {
+    <div class="alert alert-ok">{{ mensaje() }} <a routerLink="/login" i18n>Iniciar sesión</a></div>
+  }
+  @if (error()) {
+    <div class="alert">{{ error() }}</div>
+  }
+
+  <form class="card" [formGroup]="recuperarForm" (ngSubmit)="recuperar()">
+    <div class="form-field">
+      <label for="correo" i18n>Correo electrónico</label>
+      <input id="correo" type="email" formControlName="correo">
+    </div>
+
+    <div class="form-field">
+      <label for="telefonos" i18n>Teléfono</label>
+      <input id="telefonos" formControlName="telefonos">
+    </div>
+
+    <div class="form-row">
+      <div class="form-field">
+        <label for="claveNueva" i18n>Clave nueva</label>
+        <input id="claveNueva" type="password" formControlName="claveNueva">
+      </div>
+      <div class="form-field">
+        <label for="confirmacionClave" i18n>Repetir clave nueva</label>
+        <input id="confirmacionClave" type="password" formControlName="confirmacionClave">
+      </div>
+    </div>
+
+    @if (recuperarForm.invalid && recuperarForm.touched) {
+      <p class="form-error" i18n>Completá un correo válido, el teléfono y la clave nueva (al menos 4 caracteres).</p>
+    }
+
+    <button class="btn" type="submit" i18n>Cambiar clave</button>
+  </form>
+
+  <p class="text-muted">
+    <a routerLink="/login" i18n>← Volver a iniciar sesión</a>
+  </p>
+</section>

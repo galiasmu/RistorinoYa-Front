@@ -38,7 +38,8 @@ export class ReservaPage implements OnInit {
   private motivos: Record<string, string> = {
     SIN_DISPONIBILIDAD: $localize`Ya no hay lugar en ese turno. Elegí otro.`,
     MENORES_NO_PERMITIDOS: $localize`Esa zona o turno no admite menores.`,
-    FECHA_PASADA: $localize`Ese turno ya no se puede reservar (fecha pasada o fuera de la anticipación mínima).`
+    FECHA_PASADA: $localize`Ese turno ya no se puede reservar (fecha pasada o fuera de la anticipación mínima).`,
+    MAX_COMENSALES: $localize`Superaste la cantidad máxima de comensales por reserva.`
   };
 
   constructor(private _restaurantes: RestaurantesResource, private _reservas: ReservasResource) { }

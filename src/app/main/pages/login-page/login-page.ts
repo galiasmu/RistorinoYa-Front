@@ -30,7 +30,7 @@ export class LoginPage {
     this._resource.login(this.loginForm.getRawValue()).subscribe({
       next: (sesion: ISesion) => {
         this._auth.iniciarSesion(sesion);
-        this._router.navigateByUrl(this.returnUrl || '/');
+        this._router.navigateByUrl(this.returnUrl || (sesion.rol === 'ADMIN' ? '/admin/metricas' : '/'));
       },
       error: () => this.error.set($localize`El correo o la clave no son correctos`)
     });

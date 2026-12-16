@@ -21,6 +21,10 @@ export class SidenavComponent {
     return this._auth.sesion();
   }
 
+  get esAdmin(): boolean {
+    return this._auth.esAdmin();
+  }
+
   cerrarSesion(): void {
     this._resource.logout().subscribe({
       next: () => this.salir(),

@@ -1,4 +1,4 @@
-import { Component, Input } from '@angular/core';
+import { Component, Input, OnInit, signal } from '@angular/core';
 import { FormControl, ReactiveFormsModule } from '@angular/forms';
 import { RouterModule } from '@angular/router';
 import type { IRestaurante } from '../../api/models/i-restaurante';
@@ -6,18 +6,38 @@ import { IPreferenciaSucursal, ISucursal, IZona } from '../../api/models/i-sucur
 import { IContenido } from '../../api/models/i-contenido';
 import { MapaPipe } from '../../../shared/pipes/mapa-pipe';
 import { PromotionCardComponent } from '../../components/promotion-card/promotion-card.component';
+import { ClientesResource } from '../../api/resources/clientes-resource';
+import { AuthService } from '../../../core/services/auth-service';
 
 @Component({
   selector: 'app-restaurante-page',
   imports: [ReactiveFormsModule, RouterModule, MapaPipe, PromotionCardComponent],
   templateUrl: './restaurante-page.html'
 })
-export class RestaurantePage {
+export class RestaurantePage implements OnInit {
   @Input() restaurante!: IRestaurante;
   @Input() sucursales: ISucursal[] = [];
   @Input() contenidos: IContenido[] = [];
+  @Input() favoritos: IRestaurante[] = [];
 
   filtroBarrio = new FormControl<string>('', { nonNullable: true });
+  esFavorito = signal(false);
+
+  constructor(private _clientes: ClientesResource, public auth: AuthService) { }
+
+  ngOnInit(): void {
+    this.esFavorito.set(this.favoritos.some(f => f.nroRestaurante === this.restaurante.nroRestaurante));
+  }
+
+  // Req 21: marca o desmarca el restaurante como favorito
+  cambiarFavorito(): void {
+    const datos = { nroRestaurante: this.restaurante.nroRestaurante };
+    if (this.esFavorito()) {
+      this._clientes.quitarFavorito(datos).subscribe(() => this.esFavorito.set(false));
+    } else {
+      this._clientes.agregarFavorito(datos).subscribe(() => this.esFavorito.set(true));
+    }
+  }
 
   get barrios(): string[] {
     return [...new Set(this.sucursales.map(s => s.barrio))];

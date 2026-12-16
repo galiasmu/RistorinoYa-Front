@@ -25,7 +25,8 @@ export class MisReservasPage implements OnInit {
     SIN_DISPONIBILIDAD: $localize`No hay lugar en ese turno. Elegí otro horario.`,
     ZONA_TURNO_INEXISTENTE: $localize`Ese horario no es un turno de la sucursal.`,
     MENORES_NO_PERMITIDOS: $localize`Esa zona o turno no admite menores.`,
-    FECHA_PASADA: $localize`Esa fecha y hora ya pasaron o no cumplen la anticipación mínima.`
+    FECHA_PASADA: $localize`Esa fecha y hora ya pasaron o no cumplen la anticipación mínima.`,
+    MAX_COMENSALES: $localize`Superaste la cantidad máxima de comensales por reserva.`
   };
 
   // El restaurante rechaza cancelar una reserva cuya fecha y hora ya pasaron

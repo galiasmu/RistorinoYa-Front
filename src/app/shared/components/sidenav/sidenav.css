@@ -55,7 +55,9 @@
 /* --- CENTRO --- */
 .navbar-center {
   display: flex;
-  gap: 24px;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px 24px;
 }
 
 .nav-link {

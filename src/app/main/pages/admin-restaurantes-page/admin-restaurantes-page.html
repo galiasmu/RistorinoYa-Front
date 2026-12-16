@@ -1,0 +1,129 @@
+<section class="page">
+  <h1 i18n>Restaurantes</h1>
+  <p><button class="btn" type="button" (click)="nuevo()" i18n>Nuevo restaurante</button></p>
+
+  @if (mensaje()) {
+    <div class="alert alert-ok">{{ mensaje() }}</div>
+  }
+  @if (error()) {
+    <div class="alert">{{ error() }}</div>
+  }
+
+  @if (nroEditando() !== null) {
+    <form class="card" [formGroup]="restauranteForm" (ngSubmit)="guardar()">
+      <h3>
+        @if (nroEditando() === 0) {
+          <ng-container i18n>Nuevo restaurante</ng-container>
+        } @else {
+          <ng-container i18n>Modificar restaurante</ng-container>
+        }
+      </h3>
+      <div class="form-row">
+        <div class="form-field">
+          <label for="razonSocial" i18n>Razón social</label>
+          <input id="razonSocial" formControlName="razonSocial">
+        </div>
+        <div class="form-field">
+          <label for="cuit" i18n>CUIT</label>
+          <input id="cuit" formControlName="cuit">
+        </div>
+      </div>
+      <div class="form-field">
+        <label for="descripcion" i18n>Descripción</label>
+        <input id="descripcion" formControlName="descripcion">
+      </div>
+      <div class="form-row">
+        <div class="form-field">
+          <label for="tipoServicio" i18n>Servicio</label>
+          <select id="tipoServicio" formControlName="tipoServicio">
+            <option value="REST">REST</option>
+            <option value="SOAP">SOAP</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label for="urlServicio" i18n>URL del servicio</label>
+          <input id="urlServicio" formControlName="urlServicio">
+        </div>
+      </div>
+      @if (restauranteForm.controls.tipoServicio.value === 'REST') {
+        <div class="form-field">
+          <label for="token" i18n>Token</label>
+          <input id="token" formControlName="token">
+        </div>
+      } @else {
+        <div class="form-row">
+          <div class="form-field">
+            <label for="username" i18n>Usuario</label>
+            <input id="username" formControlName="username">
+          </div>
+          <div class="form-field">
+            <label for="password" i18n>Contraseña</label>
+            <input id="password" formControlName="password">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-field">
+            <label for="namespace">Namespace</label>
+            <input id="namespace" formControlName="namespace">
+          </div>
+          <div class="form-field">
+            <label for="serviceName">Service name</label>
+            <input id="serviceName" formControlName="serviceName">
+          </div>
+          <div class="form-field">
+            <label for="portName">Port name</label>
+            <input id="portName" formControlName="portName">
+          </div>
+        </div>
+      }
+      @if (restauranteForm.invalid && restauranteForm.touched) {
+        <p class="form-error" i18n>Completá la razón social, el CUIT y la URL del servicio.</p>
+      }
+      <button class="btn" type="submit" i18n>Guardar</button>
+      <button class="btn btn-outline" type="button" (click)="nroEditando.set(null)" i18n>Cancelar</button>
+    </form>
+  }
+
+  <table class="table">
+    <thead>
+      <tr>
+        <th>#</th>
+        <th i18n>Razón social</th>
+        <th i18n>CUIT</th>
+        <th i18n>Servicio</th>
+        <th i18n>Sucursales</th>
+        <th i18n>Estado</th>
+        <th></th>
+      </tr>
+    </thead>
+    <tbody>
+      @for (restaurante of restaurantes; track restaurante.nroRestaurante) {
+        <tr>
+          <td data-label="#">{{ restaurante.nroRestaurante }}</td>
+          <td data-label="Razón social" i18n-data-label>{{ restaurante.razonSocial }}</td>
+          <td class="sin-corte" data-label="CUIT" i18n-data-label>{{ restaurante.cuit }}</td>
+          <td data-label="Servicio" i18n-data-label>{{ restaurante.tipoServicio }}</td>
+          <td data-label="Sucursales" i18n-data-label>{{ restaurante.cantSucursales }}</td>
+          <td data-label="Estado" i18n-data-label>
+            @if (restaurante.habilitado) {
+              <ng-container i18n>Habilitado</ng-container>
+            } @else {
+              <ng-container i18n>De baja</ng-container>
+            }
+          </td>
+          <td class="acciones">
+            <button class="btn btn-outline btn-chico" type="button" (click)="editar(restaurante)" i18n>Editar</button>
+            @if (restaurante.habilitado) {
+              <button class="btn btn-outline btn-chico" type="button" (click)="sincronizar(restaurante)" i18n>Sincronizar</button>
+              <button class="btn btn-outline btn-chico" type="button" (click)="confirmarBaja(restaurante)" i18n>Dar de baja</button>
+            } @else {
+              <button class="btn btn-outline btn-chico" type="button" (click)="darDeAlta(restaurante)" i18n>Dar de alta</button>
+            }
+          </td>
+        </tr>
+      } @empty {
+        <tr><td colspan="7" class="text-muted" i18n>No hay restaurantes.</td></tr>
+      }
+    </tbody>
+  </table>
+</section>

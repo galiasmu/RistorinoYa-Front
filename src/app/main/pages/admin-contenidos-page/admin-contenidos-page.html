@@ -1,0 +1,69 @@
+<section class="page">
+  <h1 i18n>Promociones generadas con IA</h1>
+
+  <form class="card form-row" [formGroup]="filtroForm" (ngSubmit)="buscar()">
+    <div class="form-field">
+      <label for="restaurante" i18n>Restaurante</label>
+      <select id="restaurante" formControlName="nroRestaurante">
+        <option [ngValue]="null" i18n>Todos</option>
+        @for (restaurante of restaurantes; track restaurante.nroRestaurante) {
+          <option [ngValue]="restaurante.nroRestaurante">{{ restaurante.razonSocial }}</option>
+        }
+      </select>
+    </div>
+    <div class="form-field">
+      <label for="idioma" i18n>Idioma</label>
+      <select id="idioma" formControlName="codIdioma">
+        <option [ngValue]="null" i18n>Todos</option>
+        <option value="es" i18n>Español</option>
+        <option value="en" i18n>Inglés</option>
+      </select>
+    </div>
+    <div class="form-field">
+      <label>&nbsp;</label>
+      <label class="chip"><input type="checkbox" formControlName="soloVigentes"> <ng-container i18n>Solo vigentes</ng-container></label>
+    </div>
+    <div class="form-field">
+      <label>&nbsp;</label>
+      <button class="btn" type="submit" i18n>Filtrar</button>
+    </div>
+  </form>
+
+  <p><button class="btn btn-outline" type="button" (click)="generar()" i18n>Generar ahora con IA</button></p>
+
+  @if (mensaje()) {
+    <div class="alert alert-ok">{{ mensaje() }}</div>
+  }
+  @if (error()) {
+    <div class="alert">{{ error() }}</div>
+  }
+
+  <table class="table">
+    <thead>
+      <tr>
+        <th i18n>Restaurante</th>
+        <th i18n>Idioma</th>
+        <th i18n>Texto del restaurante</th>
+        <th i18n>Texto de la IA</th>
+        <th i18n>Vigencia</th>
+        <th></th>
+      </tr>
+    </thead>
+    <tbody>
+      @for (contenido of contenidos(); track contenido.nroRestaurante + '-' + contenido.nroContenido + '-' + contenido.codIdioma) {
+        <tr>
+          <td data-label="Restaurante" i18n-data-label>{{ contenido.razonSocial }}@if (contenido.nomSucursal) { · {{ contenido.nomSucursal }}}</td>
+          <td data-label="Idioma" i18n-data-label>{{ contenido.codIdioma }}</td>
+          <td data-label="Texto del restaurante" i18n-data-label>{{ contenido.contenidoAPublicar }}</td>
+          <td data-label="Texto de la IA" i18n-data-label>{{ contenido.contenidoPromocional }}</td>
+          <td class="sin-corte" data-label="Vigencia" i18n-data-label>{{ contenido.fechaIniVigencia }} → {{ contenido.fechaFinVigencia }}</td>
+          <td class="acciones">
+            <button class="btn btn-outline btn-chico" type="button" (click)="confirmarEliminar(contenido)" i18n>Eliminar</button>
+          </td>
+        </tr>
+      } @empty {
+        <tr><td colspan="6" class="text-muted" i18n>No hay textos generados con esos filtros.</td></tr>
+      }
+    </tbody>
+  </table>
+</section>

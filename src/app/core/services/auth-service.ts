@@ -9,6 +9,7 @@ export class AuthService {
 
   readonly sesion = this._sesion.asReadonly();
   readonly logueado = computed(() => this._sesion() !== null);
+  readonly esAdmin = computed(() => this._sesion()?.rol === 'ADMIN');
 
   get token(): string | null {
     return this._sesion()?.token ?? null;

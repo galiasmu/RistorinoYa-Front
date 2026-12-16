@@ -27,6 +27,10 @@
   </form>
 
   <p class="text-muted">
+    <a routerLink="/recuperar-clave" i18n>¿Olvidaste tu clave?</a>
+  </p>
+
+  <p class="text-muted">
     <ng-container i18n>¿No tenés cuenta?</ng-container>
     <a routerLink="/registro" [queryParams]="{ returnUrl: returnUrl }" i18n>Registrate</a>
   </p>

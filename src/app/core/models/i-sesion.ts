@@ -4,4 +4,5 @@ export interface ISesion {
   apellido: string;
   nombre: string;
   correo: string;
+  rol: string;
 }
