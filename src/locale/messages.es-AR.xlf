@@ -46,11 +46,8 @@
         </context-group>
       </trans-unit><trans-unit id="8713073708350341933" datatype="html">
         <source>Buscar</source><target state="final">Buscar</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/main/components/home/home.component.html</context>
-          <context context-type="linenumber">20,21</context>
-        </context-group>
-      </trans-unit><trans-unit id="9097276787325319210" datatype="html">
+        
+      <context-group purpose="location"><context context-type="sourcefile">src/app/main/components/home/home.component.html</context><context context-type="linenumber">20</context></context-group><context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/filtros-page/filtros-page.html</context><context context-type="linenumber">28</context></context-group></trans-unit><trans-unit id="9097276787325319210" datatype="html">
         <source>Escribí entre 3 y 100 caracteres.</source><target state="final">Escribí entre 3 y 100 caracteres.</target>
         
       <context-group purpose="location"><context context-type="sourcefile">src/app/main/components/home/home.component.html</context><context context-type="linenumber">23</context></context-group></trans-unit><trans-unit id="7080417981276354701" datatype="html">
@@ -111,11 +108,11 @@
         <source>Ver restaurante</source><target state="final">Ver restaurante</target>
         
         
-      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/busqueda-page/busqueda-page.html</context><context context-type="linenumber">11</context></context-group><context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/restaurantes-page/restaurantes-page.html</context><context context-type="linenumber">9</context></context-group></trans-unit><trans-unit id="5379196306172170620" datatype="html">
+      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/busqueda-page/busqueda-page.html</context><context context-type="linenumber">11</context></context-group><context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/filtros-page/filtros-page.html</context><context context-type="linenumber">38</context></context-group><context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/restaurantes-page/restaurantes-page.html</context><context context-type="linenumber">9</context></context-group></trans-unit><trans-unit id="5379196306172170620" datatype="html">
         <source>Reservar</source><target state="final">Reservar</target>
         
         
-      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/busqueda-page/busqueda-page.html</context><context context-type="linenumber">12</context></context-group><context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/restaurante-page/restaurante-page.html</context><context context-type="linenumber">45</context></context-group></trans-unit><trans-unit id="834240679229103649" datatype="html">
+      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/busqueda-page/busqueda-page.html</context><context context-type="linenumber">12</context></context-group><context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/filtros-page/filtros-page.html</context><context context-type="linenumber">39</context></context-group><context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/restaurante-page/restaurante-page.html</context><context context-type="linenumber">45</context></context-group></trans-unit><trans-unit id="834240679229103649" datatype="html">
         <source>No encontramos restaurantes para tu búsqueda</source><target state="final">No encontramos restaurantes para tu búsqueda</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/main/pages/busqueda-page/busqueda-page.html</context>
@@ -151,11 +148,27 @@
           <context context-type="sourcefile">src/app/main/pages/busqueda-page/busqueda-page.ts</context>
           <context context-type="linenumber">14</context>
         </context-group>
+      </trans-unit><trans-unit id="5086349991733161971" datatype="html">
+        <source>Buscar con filtros</source><target state="final">Buscar con filtros</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/main/pages/filtros-page/filtros-page.html</context>
+          <context context-type="linenumber">2,3</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/components/sidenav/sidenav.html</context>
+          <context context-type="linenumber">12,13</context>
+        </context-group>
+      </trans-unit><trans-unit id="5524947058086631467" datatype="html">
+        <source>Elegí lo que te gusta y el barrio, y te mostramos los restaurantes que coinciden.</source><target state="final">Elegí lo que te gusta y el barrio, y te mostramos los restaurantes que coinciden.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/main/pages/filtros-page/filtros-page.html</context>
+          <context context-type="linenumber">3,5</context>
+        </context-group>
       </trans-unit><trans-unit id="4311569858228721961" datatype="html">
         <source>Iniciar sesión</source><target state="final">Iniciar sesión</target>
         
         
-      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/login-page/login-page.html</context><context context-type="linenumber">2</context></context-group><context-group purpose="location"><context context-type="sourcefile">src/app/shared/components/sidenav/sidenav.html</context><context context-type="linenumber">20</context></context-group></trans-unit><trans-unit id="8513757866513506702" datatype="html">
+      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/login-page/login-page.html</context><context context-type="linenumber">2</context></context-group><context-group purpose="location"><context context-type="sourcefile">src/app/shared/components/sidenav/sidenav.html</context><context context-type="linenumber">21</context></context-group></trans-unit><trans-unit id="8513757866513506702" datatype="html">
         <source>Ingresá con tu correo para reservar y ver tus reservas.</source><target state="final">Ingresá con tu correo para reservar y ver tus reservas.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/main/pages/login-page/login-page.html</context>
@@ -215,7 +228,7 @@
         <source>Mis reservas</source><target state="final">Mis reservas</target>
         
         
-      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/mis-reservas-page/mis-reservas-page.html</context><context context-type="linenumber">2</context></context-group><context-group purpose="location"><context context-type="sourcefile">src/app/shared/components/sidenav/sidenav.html</context><context context-type="linenumber">12</context></context-group></trans-unit><trans-unit id="4155087585589578541" datatype="html">
+      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/mis-reservas-page/mis-reservas-page.html</context><context context-type="linenumber">2</context></context-group><context-group purpose="location"><context context-type="sourcefile">src/app/shared/components/sidenav/sidenav.html</context><context context-type="linenumber">13</context></context-group></trans-unit><trans-unit id="4155087585589578541" datatype="html">
         <source>Desde</source><target state="final">Desde</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/main/pages/mis-reservas-page/mis-reservas-page.html</context>
@@ -561,15 +574,9 @@
         </context-group>
       </trans-unit><trans-unit id="771879419236270848" datatype="html">
         <source>Mi perfil</source><target state="final">Mi perfil</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/main/pages/perfil-page/perfil-page.html</context>
-          <context context-type="linenumber">2,3</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/shared/components/sidenav/sidenav.html</context>
-          <context context-type="linenumber">17</context>
-        </context-group>
-      </trans-unit><trans-unit id="1763862770933945720" datatype="html">
+        
+        
+      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/perfil-page/perfil-page.html</context><context context-type="linenumber">2</context></context-group><context-group purpose="location"><context context-type="sourcefile">src/app/shared/components/sidenav/sidenav.html</context><context context-type="linenumber">18</context></context-group></trans-unit><trans-unit id="1763862770933945720" datatype="html">
         <source>Revisá y actualizá tus datos personales.</source><target state="final">Revisá y actualizá tus datos personales.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/main/pages/perfil-page/perfil-page.html</context>
@@ -599,10 +606,28 @@
       <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/restaurante-page/restaurante-page.html</context><context context-type="linenumber">18</context></context-group></trans-unit><trans-unit id="7973357311896155212" datatype="html">
         <source>Barrio</source><target state="final">Barrio</target>
         
-      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/restaurante-page/restaurante-page.html</context><context context-type="linenumber">20</context></context-group></trans-unit><trans-unit id="8964785253601965506" datatype="html">
+      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/filtros-page/filtros-page.html</context><context context-type="linenumber">11</context></context-group><context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/restaurante-page/restaurante-page.html</context><context context-type="linenumber">20</context></context-group></trans-unit><trans-unit id="8964785253601965506" datatype="html">
         <source>Todos los barrios</source><target state="final">Todos los barrios</target>
         
-      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/restaurante-page/restaurante-page.html</context><context context-type="linenumber">22</context></context-group></trans-unit><trans-unit id="5485399834697696528" datatype="html">
+      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/filtros-page/filtros-page.html</context><context context-type="linenumber">13</context></context-group><context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/restaurante-page/restaurante-page.html</context><context context-type="linenumber">22</context></context-group></trans-unit><trans-unit id="4835053458180998239" datatype="html">
+        <source>No encontramos restaurantes con esos filtros</source><target state="final">No encontramos restaurantes con esos filtros</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/main/pages/filtros-page/filtros-page.html</context>
+          <context context-type="linenumber">45,46</context>
+        </context-group>
+      </trans-unit><trans-unit id="4239209579233702633" datatype="html">
+        <source>Probá con otro barrio o con menos preferencias.</source><target state="final">Probá con otro barrio o con menos preferencias.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/main/pages/filtros-page/filtros-page.html</context>
+          <context context-type="linenumber">46,47</context>
+        </context-group>
+      </trans-unit><trans-unit id="5838411519052260959" datatype="html">
+        <source>No se pudo hacer la búsqueda.</source><target state="final">No se pudo hacer la búsqueda.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/main/pages/filtros-page/filtros-page.ts</context>
+          <context context-type="linenumber">51</context>
+        </context-group>
+      </trans-unit><trans-unit id="5485399834697696528" datatype="html">
         <source>Zonas:</source><target state="final">Zonas:</target>
         
       <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/restaurante-page/restaurante-page.html</context><context context-type="linenumber">40</context></context-group></trans-unit><trans-unit id="319105801329915809" datatype="html">
@@ -660,7 +685,7 @@
       <context-group purpose="location"><context context-type="sourcefile">src/app/shared/components/sidenav/sidenav.html</context><context context-type="linenumber">10</context></context-group></trans-unit><trans-unit id="1294390259244223882" datatype="html">
         <source>Cerrar sesión</source><target state="final">Cerrar sesión</target>
         
-      <context-group purpose="location"><context context-type="sourcefile">src/app/shared/components/sidenav/sidenav.html</context><context context-type="linenumber">18</context></context-group></trans-unit>
+      <context-group purpose="location"><context context-type="sourcefile">src/app/shared/components/sidenav/sidenav.html</context><context context-type="linenumber">19</context></context-group></trans-unit>
       
       
       

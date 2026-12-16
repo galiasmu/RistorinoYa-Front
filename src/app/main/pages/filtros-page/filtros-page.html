@@ -1,0 +1,50 @@
+<section class="page">
+  <h1 i18n>Buscar con filtros</h1>
+  <p class="text-muted" i18n>Elegí lo que te gusta y el barrio, y te mostramos los restaurantes que coinciden.</p>
+
+  @if (error()) {
+    <div class="alert">{{ error() }}</div>
+  }
+
+  <form class="card" [formGroup]="filtrosForm" (ngSubmit)="buscar()">
+    <div class="form-field">
+      <label for="barrio" i18n>Barrio</label>
+      <select id="barrio" formControlName="barrio">
+        <option [ngValue]="null" i18n>Todos los barrios</option>
+        @for (barrio of barrios; track barrio.barrio) {
+          <option [ngValue]="barrio.barrio">{{ barrio.barrio }}</option>
+        }
+      </select>
+    </div>
+
+    @for (categoria of categorias; track categoria) {
+      <p class="text-muted">{{ categoria }}</p>
+      @for (valor of valoresDe(categoria); track valor.nroValorDominio) {
+        <label class="chip">
+          <input type="checkbox" (change)="cambiarPreferencia(valor, $event)"> {{ valor.valorDominio }}
+        </label>
+      }
+    }
+    <p><button class="btn" type="submit" i18n>Buscar</button></p>
+  </form>
+
+  @if (resultados(); as lista) {
+    @if (lista.length > 0) {
+      <div class="cards">
+        @for (resultado of lista; track resultado.nroRestaurante + '-' + resultado.nroSucursal) {
+          <article class="card">
+            <h3>{{ resultado.nomSucursal }}</h3>
+            <p class="text-muted">{{ resultado.calle }} {{ resultado.nroCalle }}, {{ resultado.barrio }}</p>
+            <a class="btn" [routerLink]="['/restaurantes', resultado.nroRestaurante]" i18n>Ver restaurante</a>
+            <a class="btn btn-outline" [routerLink]="['/reservar', resultado.nroRestaurante, resultado.nroSucursal]" i18n>Reservar</a>
+          </article>
+        }
+      </div>
+    } @else {
+      <div class="card">
+        <h3 i18n>No encontramos restaurantes con esos filtros</h3>
+        <p class="text-muted" i18n>Probá con otro barrio o con menos preferencias.</p>
+      </div>
+    }
+  }
+</section>

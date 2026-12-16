@@ -19,6 +19,7 @@ import { busquedaResolver } from './main/resolvers/busqueda-resolver';
 import { ClientesResource } from './main/api/resources/clientes-resource';
 import { perfilResolver } from './main/resolvers/perfil-resolver';
 import { preferenciasClienteResolver } from './main/resolvers/preferencias-clientes-resolver';
+import { barriosResolver } from './main/resolvers/barrios-resolver';
 
 export const routes: Routes = [
   {
@@ -83,6 +84,12 @@ export const routes: Routes = [
     resolve: { resultados: busquedaResolver },
     runGuardsAndResolvers: 'paramsOrQueryParamsChange',
     providers: [BusquedaResource]
+  },
+  {
+    path: 'filtros',
+    loadComponent: () => import('./main/pages/filtros-page/filtros-page').then(m => m.FiltrosPage),
+    resolve: { preferencias: preferenciasResolver, barrios: barriosResolver },
+    providers: [CatalogoResource, BusquedaResource]
   },
   { path: '**', redirectTo: '', pathMatch: 'full' }
 
