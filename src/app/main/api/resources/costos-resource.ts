@@ -4,6 +4,7 @@ import type { IResourceMethodObservable } from '@ngx-resource/core';
 import { ICosto } from '../models/i-costo';
 import { environment } from '../../../../environments/environment';
 
+// Resource de /admin/costos: lo usa la pantalla de configuración del admin
 @Injectable()
 @ResourceParams({
   pathPrefix: `${environment.apiUrl}/admin/costos`

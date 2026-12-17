@@ -11,6 +11,7 @@ import { IReservaResponse } from '../../api/models/i-reserva';
 import { MapaPipe } from '../../../shared/pipes/mapa-pipe';
 import { AuthService } from '../../../core/services/auth-service';
 
+// Página /reservar: grilla de disponibilidad de la sucursal y confirmación de la reserva
 @Component({
   selector: 'app-reserva-page',
   imports: [ReactiveFormsModule, RouterModule, MapaPipe],

@@ -1,3 +1,4 @@
+// Modelos de la sucursal, sus turnos y zonas: ficha, reserva y pedido
 export interface ISucursal {
   nroRestaurante: number;
   razonSocial: string;

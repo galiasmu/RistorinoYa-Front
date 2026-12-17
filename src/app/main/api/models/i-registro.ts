@@ -1,3 +1,4 @@
+// Modelos del registro: datos del alta, preferencias del cliente y respuesta
 export interface IPreferenciaCliente {
   codCategoria: number;
   nroValorDominio: number;

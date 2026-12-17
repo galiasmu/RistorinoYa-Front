@@ -7,6 +7,7 @@ import { IPreferenciaCliente } from '../../api/models/i-registro';
 import { IBarrio } from '../../api/models/i-barrio';
 import { IResultadoBusqueda } from '../../api/models/i-resultado-busqueda';
 
+// Página /filtros: búsqueda por preferencias y barrio
 @Component({
   selector: 'app-filtros-page',
   imports: [ReactiveFormsModule, RouterModule],

@@ -5,6 +5,7 @@ import { AuthResource } from '../../../main/api/resources/auth-resource';
 import { AuthService } from '../../../core/services/auth-service';
 import { ISesion } from '../../../core/models/i-sesion';
 
+// Menú lateral: links según la sesión y el rol, y cerrar sesión
 @Component({
   selector: 'app-sidenav',
   standalone: true,

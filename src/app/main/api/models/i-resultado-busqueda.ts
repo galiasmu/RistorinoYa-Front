@@ -1,3 +1,4 @@
+// Modelo de un resultado de búsqueda: páginas /buscar y /filtros
 export interface IResultadoBusqueda {
   nroRestaurante: number;
   razonSocial: string;

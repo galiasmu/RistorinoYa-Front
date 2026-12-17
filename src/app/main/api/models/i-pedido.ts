@@ -1,3 +1,4 @@
+// Modelos del pedido para retirar: página de pedido, Mis reservas y modal de modificar pedido
 export interface IItemPedido {
   nroPlato: number;
   cantidad: number;

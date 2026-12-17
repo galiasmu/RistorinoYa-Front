@@ -5,6 +5,7 @@ import { IResultadoBusqueda } from '../models/i-resultado-busqueda';
 import { IFiltrosBusqueda } from '../models/i-filtros-busqueda';
 import { environment } from '../../../../environments/environment';
 
+// Resource de /busqueda: lo usan busquedaResolver y la página de filtros
 @Injectable()
 @ResourceParams({
   pathPrefix: `${environment.apiUrl}/busqueda`

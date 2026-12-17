@@ -1,3 +1,4 @@
+// Modelo de un restaurante para el admin: pantallas de restaurantes y de contenidos del admin
 export interface IRestauranteAdmin {
   nroRestaurante: number;
   razonSocial: string;

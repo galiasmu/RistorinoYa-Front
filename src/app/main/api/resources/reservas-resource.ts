@@ -4,6 +4,7 @@ import type { IResourceMethodObservable } from '@ngx-resource/core';
 import { IReservaCliente, IReservaRequest, IReservaResponse } from '../models/i-reserva';
 import { environment } from '../../../../environments/environment';
 
+// Resource de /reservas: lo usan la página de reserva y Mis reservas
 @Injectable()
 @ResourceParams({
   pathPrefix: `${environment.apiUrl}/reservas`

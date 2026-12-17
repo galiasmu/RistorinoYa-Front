@@ -4,6 +4,7 @@ import type { IResourceMethodObservable } from '@ngx-resource/core';
 import { IMetricas } from '../models/i-metricas';
 import { environment } from '../../../../environments/environment';
 
+// Resource de /admin/metricas: lo usa la pantalla de métricas
 @Injectable()
 @ResourceParams({
   pathPrefix: `${environment.apiUrl}/admin/metricas`

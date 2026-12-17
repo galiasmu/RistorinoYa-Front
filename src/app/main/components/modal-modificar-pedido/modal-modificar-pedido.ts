@@ -5,6 +5,7 @@ import { MatButtonModule } from '@angular/material/button';
 import type { IItemPedido, IItemPedidoCliente, IPedidoCliente } from '../../api/models/i-pedido';
 import type { IPlato } from '../../api/models/i-plato';
 
+// Modal de modificar pedido: nueva fecha, hora y platos (Mis reservas)
 // Recibe el pedido y el menú del restaurante; devuelve la fecha, la hora y los platos nuevos
 @Component({
   selector: 'app-modal-modificar-pedido',

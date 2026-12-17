@@ -3,6 +3,7 @@ import { Component, OnDestroy, OnInit } from '@angular/core';
   import { Loader, LoaderService } from '../../services/loader-service';
   import { CommonModule } from '@angular/common';
 
+  // Ícono de carga: se ve mientras hay un pedido al backend
   @Component({
     selector: 'app-loader-icon',
     imports: [

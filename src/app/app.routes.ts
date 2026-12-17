@@ -37,6 +37,7 @@ import { resenasResolver } from './main/resolvers/resenas-resolver';
 import { PedidosResource } from './main/api/resources/pedidos-resource';
 import { ResenasResource } from './main/api/resources/resenas-resource';
 
+// Rutas del front: qué página abre cada URL, con sus resolvers, guards y resources
 export const routes: Routes = [
   {
     path: '',

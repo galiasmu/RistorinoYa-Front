@@ -9,6 +9,7 @@ import { IPreferenciaCliente } from '../../api/models/i-registro';
 import { IRestaurante } from '../../api/models/i-restaurante';
 import { RouterModule } from '@angular/router';
 
+// Página Mi perfil: datos, clave, preferencias y favoritos del cliente
 @Component({
   selector: 'app-perfil-page',
   imports: [ReactiveFormsModule, RouterModule],

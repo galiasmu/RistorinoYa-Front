@@ -4,6 +4,7 @@ import type { IResourceMethodObservable } from '@ngx-resource/core';
 import { IResenaRequest, IResenaResponse } from '../models/i-resena';
 import { environment } from '../../../../environments/environment';
 
+// Resource de /resenas: lo usa Mis reservas para dejar una reseña
 @Injectable()
 @ResourceParams({
   pathPrefix: `${environment.apiUrl}/resenas`

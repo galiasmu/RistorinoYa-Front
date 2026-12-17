@@ -7,6 +7,7 @@ import { IContenido } from '../../api/models/i-contenido';
 import { ContenidosResource } from '../../api/resources/contenidos-resource';
 import { PromotionCardComponent } from '../promotion-card/promotion-card.component';
 
+// Portada: buscador con IA (Req 10) y promos vigentes (Req 12)
 @Component({
   selector: 'rs-home',
   standalone: true,

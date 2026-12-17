@@ -4,6 +4,7 @@ import type { IResourceMethodObservable } from '@ngx-resource/core';
 import { ILiquidacion } from '../models/i-liquidacion';
 import { environment } from '../../../../environments/environment';
 
+// Resource de /admin/liquidaciones: lo usa la pantalla de liquidación
 @Injectable()
 @ResourceParams({
   pathPrefix: `${environment.apiUrl}/admin/liquidaciones`

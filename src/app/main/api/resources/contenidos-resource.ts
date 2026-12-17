@@ -4,6 +4,7 @@ import type { IResourceMethodObservable } from '@ngx-resource/core';
 import { IContenido } from '../models/i-contenido';
 import { environment } from '../../../../environments/environment';
 
+// Resource de /contenidos: promos de la portada y de la ficha, y registro de clics
 @Injectable()
 @ResourceParams({
   pathPrefix: `${environment.apiUrl}/contenidos`

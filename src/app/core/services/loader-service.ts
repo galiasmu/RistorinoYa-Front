@@ -1,6 +1,7 @@
 import { Injectable } from '@angular/core';
 import { Observable, Subject } from 'rxjs';
 
+// Servicio del loader: avisa cuándo empieza y termina un pedido; lo usa el interceptor
 export declare type Loader = {
   loaded: boolean
 };

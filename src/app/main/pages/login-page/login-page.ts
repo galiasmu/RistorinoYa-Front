@@ -5,6 +5,7 @@ import { AuthResource } from '../../api/resources/auth-resource';
 import { AuthService } from '../../../core/services/auth-service';
 import { ISesion } from '../../../core/models/i-sesion';
 
+// Página de login (Req 2): guarda la sesión y vuelve a returnUrl
 @Component({
   selector: 'app-login-page',
   imports: [ReactiveFormsModule, RouterModule],

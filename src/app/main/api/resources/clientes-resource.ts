@@ -6,6 +6,7 @@ import { environment } from '../../../../environments/environment';
 import { IPreferenciaCliente } from '../models/i-registro';
 import { IRestaurante } from '../models/i-restaurante';
 
+// Resource de /clientes/me: perfil, clave, preferencias y favoritos (Mi perfil y ficha)
 @Injectable()
 @ResourceParams({
   pathPrefix: `${environment.apiUrl}/clientes`

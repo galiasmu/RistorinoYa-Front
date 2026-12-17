@@ -1,3 +1,4 @@
+// Modelo de un valor de preferencia: registro, perfil y filtros
 export interface IValorPreferencia {
   codCategoria: number;
   categoria: string;
