@@ -25,6 +25,21 @@
     </div>
   }
 
+    @if (menu.length > 0) {
+    <h2 i18n>Menú</h2>
+    <div class="cards">
+      @for (plato of menu; track plato.nroPlato) {
+        <article class="card">
+          <h3>{{ plato.nomPlato }}</h3>
+          @if (plato.descripcion) {
+            <p class="text-muted">{{ plato.descripcion }}</p>
+          }
+          <p><strong>$ {{ plato.precio }}</strong></p>
+        </article>
+      }
+    </div>
+  }
+
   <h2 i18n>Sucursales</h2>
   <div class="form-field page-narrow">
     <label for="barrio" i18n>Barrio</label>

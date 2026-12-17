@@ -979,7 +979,7 @@
         </context-group>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/main/pages/restaurante-page/restaurante-page.html</context>
-          <context context-type="linenumber">28,29</context>
+          <context context-type="linenumber">43,44</context>
         </context-group>
       </trans-unit>
       <trans-unit id="4963172891871550734" datatype="html">
@@ -1371,7 +1371,7 @@
         </context-group>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/main/pages/restaurante-page/restaurante-page.html</context>
-          <context context-type="linenumber">55,56</context>
+          <context context-type="linenumber">70,71</context>
         </context-group>
       </trans-unit>
       <trans-unit id="834240679229103649" datatype="html">
@@ -1442,7 +1442,7 @@
         </context-group>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/main/pages/restaurante-page/restaurante-page.html</context>
-          <context context-type="linenumber">30,31</context>
+          <context context-type="linenumber">45,46</context>
         </context-group>
       </trans-unit>
       <trans-unit id="8964785253601965506" datatype="html">
@@ -1453,7 +1453,7 @@
         </context-group>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/main/pages/restaurante-page/restaurante-page.html</context>
-          <context context-type="linenumber">32,33</context>
+          <context context-type="linenumber">47,48</context>
         </context-group>
       </trans-unit>
       <trans-unit id="4835053458180998239" datatype="html">
@@ -1604,7 +1604,7 @@
         </context-group>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/main/pages/restaurante-page/restaurante-page.html</context>
-          <context context-type="linenumber">56,57</context>
+          <context context-type="linenumber">71,72</context>
         </context-group>
       </trans-unit>
       <trans-unit id="902070586281448184" datatype="html">
@@ -2183,18 +2183,25 @@
           <context context-type="linenumber">20,21</context>
         </context-group>
       </trans-unit>
+      <trans-unit id="65806099342243534" datatype="html">
+        <source>Menú</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/main/pages/restaurante-page/restaurante-page.html</context>
+          <context context-type="linenumber">29,30</context>
+        </context-group>
+      </trans-unit>
       <trans-unit id="5485399834697696528" datatype="html">
         <source>Zonas:</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/main/pages/restaurante-page/restaurante-page.html</context>
-          <context context-type="linenumber">50</context>
+          <context context-type="linenumber">65</context>
         </context-group>
       </trans-unit>
       <trans-unit id="319105801329915809" datatype="html">
         <source>No hay sucursales en ese barrio.</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/main/pages/restaurante-page/restaurante-page.html</context>
-          <context context-type="linenumber">59,60</context>
+          <context context-type="linenumber">74,75</context>
         </context-group>
       </trans-unit>
       <trans-unit id="4031548482775256606" datatype="html">

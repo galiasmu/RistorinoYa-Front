@@ -8,6 +8,7 @@ import { MapaPipe } from '../../../shared/pipes/mapa-pipe';
 import { PromotionCardComponent } from '../../components/promotion-card/promotion-card.component';
 import { ClientesResource } from '../../api/resources/clientes-resource';
 import { AuthService } from '../../../core/services/auth-service';
+import { IPlato } from '../../api/models/i-plato';
 
 @Component({
   selector: 'app-restaurante-page',
@@ -19,6 +20,7 @@ export class RestaurantePage implements OnInit {
   @Input() sucursales: ISucursal[] = [];
   @Input() contenidos: IContenido[] = [];
   @Input() favoritos: IRestaurante[] = [];
+  @Input() menu: IPlato[] = [];
 
   filtroBarrio = new FormControl<string>('', { nonNullable: true });
   esFavorito = signal(false);

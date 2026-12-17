@@ -121,7 +121,7 @@
         <source>Reservar</source><target state="final">Reservar</target>
         
         
-      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/busqueda-page/busqueda-page.html</context><context context-type="linenumber">12</context></context-group><context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/filtros-page/filtros-page.html</context><context context-type="linenumber">39</context></context-group><context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/restaurante-page/restaurante-page.html</context><context context-type="linenumber">55</context></context-group></trans-unit><trans-unit id="834240679229103649" datatype="html">
+      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/busqueda-page/busqueda-page.html</context><context context-type="linenumber">12</context></context-group><context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/filtros-page/filtros-page.html</context><context context-type="linenumber">39</context></context-group><context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/restaurante-page/restaurante-page.html</context><context context-type="linenumber">70</context></context-group></trans-unit><trans-unit id="834240679229103649" datatype="html">
         <source>No encontramos restaurantes para tu búsqueda</source><target state="final">No encontramos restaurantes para tu búsqueda</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/main/pages/busqueda-page/busqueda-page.html</context>
@@ -585,7 +585,7 @@
         
         
         
-      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/mis-reservas-page/mis-reservas-page.html</context><context context-type="linenumber">56</context></context-group><context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/reserva-page/reserva-page.html</context><context context-type="linenumber">12</context></context-group><context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/restaurante-page/restaurante-page.html</context><context context-type="linenumber">56</context></context-group></trans-unit><trans-unit id="902070586281448184" datatype="html">
+      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/mis-reservas-page/mis-reservas-page.html</context><context context-type="linenumber">56</context></context-group><context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/reserva-page/reserva-page.html</context><context context-type="linenumber">12</context></context-group><context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/restaurante-page/restaurante-page.html</context><context context-type="linenumber">71</context></context-group></trans-unit><trans-unit id="902070586281448184" datatype="html">
         <source>Modificar</source><target state="final">Modificar</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/main/pages/mis-reservas-page/mis-reservas-page.html</context>
@@ -1265,16 +1265,22 @@
       </trans-unit><trans-unit id="7976033268821733717" datatype="html">
         <source>Promociones</source><target state="final">Promociones</target>
         
-      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/restaurante-page/restaurante-page.html</context><context context-type="linenumber">20</context></context-group></trans-unit><trans-unit id="7922404467701065306" datatype="html">
+      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/restaurante-page/restaurante-page.html</context><context context-type="linenumber">20</context></context-group></trans-unit><trans-unit id="65806099342243534" datatype="html">
+        <source>Menú</source><target state="final">Menú</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/main/pages/restaurante-page/restaurante-page.html</context>
+          <context context-type="linenumber">29,30</context>
+        </context-group>
+      </trans-unit><trans-unit id="7922404467701065306" datatype="html">
         <source>Sucursales</source><target state="final">Sucursales</target>
         
-      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/admin-restaurantes-page/admin-restaurantes-page.html</context><context context-type="linenumber">94</context></context-group><context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/admin-restaurantes-page/admin-restaurantes-page.html</context><context context-type="linenumber">106</context></context-group><context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/restaurante-page/restaurante-page.html</context><context context-type="linenumber">28</context></context-group></trans-unit><trans-unit id="7973357311896155212" datatype="html">
+      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/admin-restaurantes-page/admin-restaurantes-page.html</context><context context-type="linenumber">94</context></context-group><context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/admin-restaurantes-page/admin-restaurantes-page.html</context><context context-type="linenumber">106</context></context-group><context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/restaurante-page/restaurante-page.html</context><context context-type="linenumber">43</context></context-group></trans-unit><trans-unit id="7973357311896155212" datatype="html">
         <source>Barrio</source><target state="final">Barrio</target>
         
-      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/filtros-page/filtros-page.html</context><context context-type="linenumber">11</context></context-group><context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/restaurante-page/restaurante-page.html</context><context context-type="linenumber">30</context></context-group></trans-unit><trans-unit id="8964785253601965506" datatype="html">
+      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/filtros-page/filtros-page.html</context><context context-type="linenumber">11</context></context-group><context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/restaurante-page/restaurante-page.html</context><context context-type="linenumber">45</context></context-group></trans-unit><trans-unit id="8964785253601965506" datatype="html">
         <source>Todos los barrios</source><target state="final">Todos los barrios</target>
         
-      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/filtros-page/filtros-page.html</context><context context-type="linenumber">13</context></context-group><context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/restaurante-page/restaurante-page.html</context><context context-type="linenumber">32</context></context-group></trans-unit><trans-unit id="4835053458180998239" datatype="html">
+      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/filtros-page/filtros-page.html</context><context context-type="linenumber">13</context></context-group><context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/restaurante-page/restaurante-page.html</context><context context-type="linenumber">47</context></context-group></trans-unit><trans-unit id="4835053458180998239" datatype="html">
         <source>No encontramos restaurantes con esos filtros</source><target state="final">No encontramos restaurantes con esos filtros</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/main/pages/filtros-page/filtros-page.html</context>
@@ -1295,10 +1301,10 @@
       </trans-unit><trans-unit id="5485399834697696528" datatype="html">
         <source>Zonas:</source><target state="final">Zonas:</target>
         
-      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/restaurante-page/restaurante-page.html</context><context context-type="linenumber">50</context></context-group></trans-unit><trans-unit id="319105801329915809" datatype="html">
+      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/restaurante-page/restaurante-page.html</context><context context-type="linenumber">65</context></context-group></trans-unit><trans-unit id="319105801329915809" datatype="html">
         <source>No hay sucursales en ese barrio.</source><target state="final">No hay sucursales en ese barrio.</target>
         
-      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/restaurante-page/restaurante-page.html</context><context context-type="linenumber">59</context></context-group></trans-unit><trans-unit id="3241115855410558696" datatype="html">
+      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/restaurante-page/restaurante-page.html</context><context context-type="linenumber">74</context></context-group></trans-unit><trans-unit id="3241115855410558696" datatype="html">
         <source>Restaurantes</source><target state="final">Restaurantes</target>
         
         

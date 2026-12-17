@@ -32,6 +32,7 @@ import { LiquidacionesResource } from './main/api/resources/liquidaciones-resour
 import { restaurantesAdminResolver } from './main/resolvers/restaurantes-admin-resolver';
 import { reglasResolver } from './main/resolvers/reglas-resolver';
 import { costosResolver } from './main/resolvers/costos-resolver';
+import { menuResolver } from './main/resolvers/menu-resolver';
 
 export const routes: Routes = [
   {
@@ -70,7 +71,7 @@ export const routes: Routes = [
   {
     path: 'restaurantes/:nroRestaurante',
     loadComponent: () => import('./main/pages/restaurante-page/restaurante-page').then(m => m.RestaurantePage),
-    resolve: { restaurante: restauranteResolver, sucursales: sucursalesResolver, contenidos: contenidosRestauranteResolver, favoritos: favoritosResolver },
+    resolve: { restaurante: restauranteResolver, sucursales: sucursalesResolver, contenidos: contenidosRestauranteResolver, favoritos: favoritosResolver, menu: menuResolver },
     providers: [RestaurantesResource, ContenidosResource, ClientesResource]
   },
   {
