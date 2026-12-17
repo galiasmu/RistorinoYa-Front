@@ -1,0 +1,25 @@
+<h2 mat-dialog-title i18n>Modificar pedido {{ datos.pedido.codPedidoSucursal }}</h2>
+<form [formGroup]="form" (ngSubmit)="aceptar()">
+  <div mat-dialog-content>
+    <div class="form-field">
+      <label for="fecha" i18n>Fecha de retiro</label>
+      <input id="fecha" type="date" formControlName="fechaRetiro">
+    </div>
+    <div class="form-field">
+      <label for="hora" i18n>Hora de retiro</label>
+      <input id="hora" type="time" formControlName="horaRetiro">
+    </div>
+    <div formArrayName="cantidades">
+      @for (plato of datos.menu; track plato.nroPlato) {
+        <div class="form-field">
+          <label [for]="'plato' + plato.nroPlato">{{ plato.nomPlato }} ($ {{ plato.precio }})</label>
+          <input [id]="'plato' + plato.nroPlato" type="number" min="0" [formControlName]="$index">
+        </div>
+      }
+    </div>
+  </div>
+  <div mat-dialog-actions align="end">
+    <button type="button" mat-button (click)="cancelar()" i18n>Cancelar</button>
+    <button type="submit" mat-button [disabled]="form.invalid" i18n>Guardar</button>
+  </div>
+</form>

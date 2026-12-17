@@ -1,5 +1,5 @@
 <section class="page">
-  <h1 i18n>Mis reservas</h1>
+  <h1 i18n>Mis reservas y pedidos</h1>
 
   <form class="card form-row" [formGroup]="filtroForm" (ngSubmit)="buscar()">
     <div class="form-field">
@@ -20,6 +20,14 @@
       </select>
     </div>
     <div class="form-field">
+      <label for="tipo" i18n>Tipo</label>
+      <select id="tipo" formControlName="tipo">
+        <option value="" i18n>Reservas y pedidos</option>
+        <option value="R" i18n>Reservas</option>
+        <option value="P" i18n>Pedidos</option>
+      </select>
+    </div>
+    <div class="form-field">
       <label>&nbsp;</label>
       <button class="btn" type="submit" i18n>Filtrar</button>
     </div>
@@ -29,40 +37,91 @@
     <div class="alert">{{ mensaje() }}</div>
   }
 
-  <table class="table">
-    <thead>
-      <tr>
-        <th i18n>Código</th>
-        <th i18n>Restaurante</th>
-        <th i18n>Fecha</th>
-        <th i18n>Hora</th>
-        <th i18n>Zona</th>
-        <th i18n>Comensales</th>
-        <th i18n>Estado</th>
-        <th></th>
-      </tr>
-    </thead>
-    <tbody>
-      @for (reserva of reservas(); track reserva.nroReserva) {
+  @if (filtroForm.value.tipo !== 'P') {
+    <h2 i18n>Reservas</h2>
+    <table class="table">
+      <thead>
         <tr>
-          <td class="sin-corte" data-label="Código" i18n-data-label>{{ reserva.codReservaSucursal }}</td>
-          <td data-label="Restaurante" i18n-data-label>{{ reserva.razonSocial }} · {{ reserva.nomSucursal }}</td>
-          <td class="sin-corte" data-label="Fecha" i18n-data-label>{{ reserva.fechaReserva }}</td>
-          <td data-label="Hora" i18n-data-label>{{ reserva.horaReserva }}</td>
-          <td data-label="Zona" i18n-data-label>{{ reserva.zona }}</td>
-          <td data-label="Comensales" i18n-data-label>{{ reserva.cantAdultos + reserva.cantMenores }}</td>
-          <td data-label="Estado" i18n-data-label>{{ reserva.estado }}</td>
-          <td class="acciones sin-corte">
-            <a [href]="reserva | mapa" target="_blank" rel="noopener" i18n>Cómo llegar</a>
-            @if (puedeCancelar(reserva)) {
-              <button class="btn btn-outline btn-chico" type="button" (click)="confirmarModificacion(reserva)" i18n>Modificar</button>
-              <button class="btn btn-outline btn-chico" type="button" (click)="confirmarCancelacion(reserva)" i18n>Cancelar Reserva</button>
-            }
-          </td>
+          <th i18n>Código</th>
+          <th i18n>Restaurante</th>
+          <th i18n>Fecha</th>
+          <th i18n>Hora</th>
+          <th i18n>Zona</th>
+          <th i18n>Comensales</th>
+          <th i18n>Estado</th>
+          <th></th>
         </tr>
-      } @empty {
-        <tr><td colspan="8" class="text-muted" i18n>No tenés reservas con esos filtros.</td></tr>
-      }
-    </tbody>
-  </table>
+      </thead>
+      <tbody>
+        @for (reserva of reservas(); track reserva.nroReserva) {
+          <tr>
+            <td class="sin-corte" data-label="Código" i18n-data-label>{{ reserva.codReservaSucursal }}</td>
+            <td data-label="Restaurante" i18n-data-label>{{ reserva.razonSocial }} · {{ reserva.nomSucursal }}</td>
+            <td class="sin-corte" data-label="Fecha" i18n-data-label>{{ reserva.fechaReserva }}</td>
+            <td data-label="Hora" i18n-data-label>{{ reserva.horaReserva }}</td>
+            <td data-label="Zona" i18n-data-label>{{ reserva.zona }}</td>
+            <td data-label="Comensales" i18n-data-label>{{ reserva.cantAdultos + reserva.cantMenores }}</td>
+            <td data-label="Estado" i18n-data-label>{{ reserva.estado }}</td>
+            <td class="acciones sin-corte">
+              <a [href]="reserva | mapa" target="_blank" rel="noopener" i18n>Cómo llegar</a>
+              @if (puedeCancelar(reserva)) {
+                <button class="btn btn-outline btn-chico" type="button" (click)="confirmarModificacion(reserva)" i18n>Modificar</button>
+                <button class="btn btn-outline btn-chico" type="button" (click)="confirmarCancelacion(reserva)" i18n>Cancelar Reserva</button>
+              }
+              @if (puedeEvaluar(reserva.codEstado, reserva.fechaReserva, reserva.horaReserva)) {
+                <button class="btn btn-outline btn-chico" type="button" (click)="dejarResena(reserva.codReservaSucursal, { nroReserva: reserva.nroReserva })" i18n>Dejar reseña</button>
+              }
+            </td>
+          </tr>
+        } @empty {
+          <tr><td colspan="8" class="text-muted" i18n>No tenés reservas con esos filtros.</td></tr>
+        }
+      </tbody>
+    </table>
+  }
+
+  @if (filtroForm.value.tipo !== 'R') {
+    <h2 i18n>Pedidos para retirar</h2>
+    <table class="table">
+      <thead>
+        <tr>
+          <th i18n>Código</th>
+          <th i18n>Restaurante</th>
+          <th i18n>Retiro</th>
+          <th i18n>Platos</th>
+          <th i18n>Total</th>
+          <th i18n>Estado</th>
+          <th></th>
+        </tr>
+      </thead>
+      <tbody>
+        @for (pedido of pedidos(); track pedido.nroPedido) {
+          <tr>
+            <td class="sin-corte" data-label="Código" i18n-data-label>{{ pedido.codPedidoSucursal }}</td>
+            <td data-label="Restaurante" i18n-data-label>{{ pedido.razonSocial }} · {{ pedido.nomSucursal }}</td>
+            <td class="sin-corte" data-label="Retiro" i18n-data-label>{{ pedido.fechaRetiro }} {{ pedido.horaRetiro }}</td>
+            <td data-label="Platos" i18n-data-label>
+              @for (item of platosDe(pedido); track item.nroPlato) {
+                {{ item.cantidad }} x {{ item.nomPlato }}@if (!$last) {, }
+              }
+            </td>
+            <td class="sin-corte" data-label="Total" i18n-data-label>$ {{ pedido.importeTotal }}</td>
+            <td data-label="Estado" i18n-data-label>{{ pedido.estado }}</td>
+            <td class="acciones sin-corte">
+              <a [href]="pedido | mapa" target="_blank" rel="noopener" i18n>Cómo llegar</a>
+              @if (puedeCancelarPedido(pedido)) {
+                <button class="btn btn-outline btn-chico" type="button" (click)="confirmarModificacionPedido(pedido)" i18n>Modificar</button>
+                <button class="btn btn-outline btn-chico" type="button" (click)="confirmarCancelacionPedido(pedido)" i18n>Cancelar pedido</button>
+              }
+              @if (puedeEvaluar(pedido.codEstado, pedido.fechaRetiro, pedido.horaRetiro)) {
+                <button class="btn btn-outline btn-chico" type="button" (click)="dejarResena(pedido.codPedidoSucursal, { nroPedido: pedido.nroPedido })" i18n>Dejar reseña</button>
+              }
+            </td>
+          </tr>
+        } @empty {
+          <tr><td colspan="7" class="text-muted" i18n>No tenés pedidos con esos filtros.</td></tr>
+        }
+      </tbody>
+    </table>
+  }
 </section>

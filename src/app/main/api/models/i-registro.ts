@@ -10,6 +10,8 @@ export interface IRegistro {
   clave: string;
   confirmacionClave: string;
   telefonos: string;
+  nroDocumento: string;
+  direccion: string;
   nroLocalidad: number;
   preferencias: IPreferenciaCliente[];
 }

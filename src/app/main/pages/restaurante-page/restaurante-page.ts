@@ -9,6 +9,7 @@ import { PromotionCardComponent } from '../../components/promotion-card/promotio
 import { ClientesResource } from '../../api/resources/clientes-resource';
 import { AuthService } from '../../../core/services/auth-service';
 import { IPlato } from '../../api/models/i-plato';
+import { IResena } from '../../api/models/i-resena';
 
 @Component({
   selector: 'app-restaurante-page',
@@ -21,6 +22,7 @@ export class RestaurantePage implements OnInit {
   @Input() contenidos: IContenido[] = [];
   @Input() favoritos: IRestaurante[] = [];
   @Input() menu: IPlato[] = [];
+  @Input() resenas: IResena[] = [];
 
   filtroBarrio = new FormControl<string>('', { nonNullable: true });
   esFavorito = signal(false);
@@ -39,6 +41,11 @@ export class RestaurantePage implements OnInit {
     } else {
       this._clientes.agregarFavorito(datos).subscribe(() => this.esFavorito.set(true));
     }
+  }
+
+  // Req 22: promedio de las reseñas, con un decimal
+  get promedio(): string {
+    return (this.resenas.reduce((suma, r) => suma + r.puntaje, 0) / this.resenas.length).toFixed(1);
   }
 
   get barrios(): string[] {

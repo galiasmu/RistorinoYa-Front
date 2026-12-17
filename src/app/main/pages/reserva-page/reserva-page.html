@@ -53,6 +53,9 @@
     @if (turnoElegido(); as turno) {
       <div class="card">
         <p>{{ turno.fecha }} · {{ turno.horaDesde }} · {{ turno.nomZona }}</p>
+        @if (!auth.logueado()) {
+          <p class="text-muted" i18n>Para confirmar la reserva tenés que iniciar sesión.</p>
+        }
         <button class="btn" type="button" (click)="confirmarReserva()" i18n>Confirmar reserva</button>
       </div>
     }

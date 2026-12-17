@@ -33,6 +33,9 @@ import { restaurantesAdminResolver } from './main/resolvers/restaurantes-admin-r
 import { reglasResolver } from './main/resolvers/reglas-resolver';
 import { costosResolver } from './main/resolvers/costos-resolver';
 import { menuResolver } from './main/resolvers/menu-resolver';
+import { resenasResolver } from './main/resolvers/resenas-resolver';
+import { PedidosResource } from './main/api/resources/pedidos-resource';
+import { ResenasResource } from './main/api/resources/resenas-resource';
 
 export const routes: Routes = [
   {
@@ -71,22 +74,29 @@ export const routes: Routes = [
   {
     path: 'restaurantes/:nroRestaurante',
     loadComponent: () => import('./main/pages/restaurante-page/restaurante-page').then(m => m.RestaurantePage),
-    resolve: { restaurante: restauranteResolver, sucursales: sucursalesResolver, contenidos: contenidosRestauranteResolver, favoritos: favoritosResolver, menu: menuResolver },
+    resolve: { restaurante: restauranteResolver, sucursales: sucursalesResolver, contenidos: contenidosRestauranteResolver, favoritos: favoritosResolver, menu: menuResolver, resenas: resenasResolver },
     providers: [RestaurantesResource, ContenidosResource, ClientesResource]
   },
+  // Req 14: la grilla se ve sin sesión; el login se pide recién al confirmar (Req 15)
   {
     path: 'reservar/:nroRestaurante/:nroSucursal',
     loadComponent: () => import('./main/pages/reserva-page/reserva-page').then(m => m.ReservaPage),
-    canActivate: [authGuard],
     resolve: { sucursales: sucursalesResolver },
     providers: [RestaurantesResource, ReservasResource]
+  },
+  // Req 19: el menú se ve sin sesión; el login se pide al confirmar el pedido
+  {
+    path: 'pedir/:nroRestaurante/:nroSucursal',
+    loadComponent: () => import('./main/pages/pedido-page/pedido-page').then(m => m.PedidoPage),
+    resolve: { sucursales: sucursalesResolver, menu: menuResolver },
+    providers: [RestaurantesResource, PedidosResource]
   },
   {
     path: 'mis-reservas',
     loadComponent: () => import('./main/pages/mis-reservas-page/mis-reservas-page').then(m => m.MisReservasPage),
     canActivate: [authGuard],
     resolve: { estados: estadosReservasResolver },
-    providers: [ReservasResource, CatalogoResource]
+    providers: [ReservasResource, CatalogoResource, PedidosResource, ResenasResource, RestaurantesResource]
   },
   {
     path: 'perfil',

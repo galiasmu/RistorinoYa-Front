@@ -24,6 +24,8 @@ export class RegistroPage {
     nombre: new FormControl<string>('', { nonNullable: true, validators: [Validators.required] }),
     correo: new FormControl<string>('', { nonNullable: true, validators: [Validators.required, Validators.email] }),
     telefonos: new FormControl<string>('', { nonNullable: true, validators: [Validators.required] }),
+    nroDocumento: new FormControl<string>('', { nonNullable: true, validators: [Validators.required, Validators.pattern('[0-9]{7,8}')] }),
+    direccion: new FormControl<string>('', { nonNullable: true, validators: [Validators.required] }),
     nroLocalidad: new FormControl<number | null>(null, { validators: [Validators.required] }),
     clave: new FormControl<string>('', { nonNullable: true, validators: [Validators.required, Validators.minLength(4)] }),
     confirmacionClave: new FormControl<string>('', { nonNullable: true, validators: [Validators.required] })

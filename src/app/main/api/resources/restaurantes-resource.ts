@@ -6,6 +6,7 @@ import { ISucursal } from '../models/i-sucursal';
 import { IDisponibilidad } from '../models/i-disponibilidad';
 import { environment } from '../../../../environments/environment';
 import { IPlato } from '../models/i-plato';
+import { IResena } from '../models/i-resena';
 
 @Injectable()
 @ResourceParams({
@@ -28,6 +29,9 @@ export class RestaurantesResource extends Resource {
 
   @ResourceAction({ method: ResourceRequestMethod.Get, path: '/{!nroRestaurante}/menu', responseBodyType: ResourceResponseBodyType.Json })
   declare getMenu: IResourceMethodObservable<{nroRestaurante: number}, IPlato[]>;
+
+  @ResourceAction({ method: ResourceRequestMethod.Get, path: '/{!nroRestaurante}/resenas', responseBodyType: ResourceResponseBodyType.Json })
+  declare getResenas: IResourceMethodObservable<{nroRestaurante: number}, IResena[]>;
 
   @ResourceAction({ method: ResourceRequestMethod.Post, path: '/{!nroRestaurante}/sucursales/{!nroSucursal}/disponibilidad', requestBodyType: ResourceRequestBodyType.JSON, responseBodyType: ResourceResponseBodyType.Json })
   declare getDisponibilidad: IResourceMethodObservable<{nroRestaurante: number, nroSucursal: number, fecha: string, cantAdultos: number, cantMenores: number}, IDisponibilidad[]>;

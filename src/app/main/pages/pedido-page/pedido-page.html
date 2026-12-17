@@ -1,0 +1,57 @@
+<section class="page">
+  <a [routerLink]="['/restaurantes', sucursal.nroRestaurante]" class="text-muted" i18n>← Volver al restaurante</a>
+  <h1>{{ sucursal.nomSucursal }}</h1>
+  <p class="text-muted">{{ sucursal.calle }} {{ sucursal.nroCalle }}, {{ sucursal.barrio }}</p>
+
+  @if (pedido(); as confirmado) {
+    <div class="card alert-ok">
+      <h2 i18n>¡Pedido confirmado!</h2>
+      <p i18n>Código de pedido: <strong>{{ confirmado.codPedidoSucursal }}</strong></p>
+      <p i18n>Retiro: {{ confirmado.fechaRetiro }} · {{ confirmado.horaRetiro }}</p>
+      <p i18n>Total: $ {{ confirmado.importeTotal }}</p>
+      <a class="btn" [href]="sucursal | mapa" target="_blank" rel="noopener" i18n>Cómo llegar</a>
+      <a class="btn btn-outline" routerLink="/mis-reservas" i18n>Ver mis pedidos</a>
+    </div>
+  } @else {
+    <h2 i18n>Pedir para retirar</h2>
+    <form class="card" [formGroup]="pedidoForm" (ngSubmit)="confirmarPedido()">
+      <div class="form-row">
+        <div class="form-field">
+          <label for="fecha" i18n>Fecha de retiro</label>
+          <input id="fecha" type="date" [min]="hoy" formControlName="fechaRetiro">
+        </div>
+        <div class="form-field">
+          <label for="hora" i18n>Hora de retiro</label>
+          <input id="hora" type="time" formControlName="horaRetiro">
+        </div>
+      </div>
+      <p class="text-muted"><ng-container i18n>Horarios de atención:</ng-container> {{ horarios }}</p>
+
+      <table class="table" formArrayName="cantidades">
+        <thead>
+          <tr>
+            <th i18n>Plato</th>
+            <th i18n>Precio</th>
+            <th i18n>Cantidad</th>
+          </tr>
+        </thead>
+        <tbody>
+          @for (plato of menu; track plato.nroPlato) {
+            <tr>
+              <td data-label="Plato" i18n-data-label>{{ plato.nomPlato }}</td>
+              <td data-label="Precio" i18n-data-label>$ {{ plato.precio }}</td>
+              <td data-label="Cantidad" i18n-data-label><input type="number" min="0" [formControlName]="$index"></td>
+            </tr>
+          }
+        </tbody>
+      </table>
+
+      <p><strong><ng-container i18n>Total estimado:</ng-container> $ {{ total }}</strong></p>
+      <button class="btn" type="submit" [disabled]="pedidoForm.invalid || total === 0" i18n>Confirmar pedido</button>
+    </form>
+
+    @if (mensaje()) {
+      <div class="alert">{{ mensaje() }}</div>
+    }
+  }
+</section>

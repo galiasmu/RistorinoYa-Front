@@ -68,10 +68,31 @@
           }
         </p>
         <a class="btn" [routerLink]="['/reservar', sucursal.nroRestaurante, sucursal.nroSucursal]" i18n>Reservar</a>
+        @if (menu.length > 0) {
+          <a class="btn btn-outline" [routerLink]="['/pedir', sucursal.nroRestaurante, sucursal.nroSucursal]" i18n>Pedir para retirar</a>
+        }
         <a class="btn btn-outline" [href]="sucursal | mapa" target="_blank" rel="noopener" i18n>Cómo llegar</a>
       </article>
     } @empty {
       <p class="text-muted" i18n>No hay sucursales en ese barrio.</p>
     }
   </div>
+
+  <h2 i18n>Reseñas</h2>
+  @if (resenas.length > 0) {
+    <p><strong>{{ promedio }} ★</strong> <span class="text-muted" i18n>({{ resenas.length }} reseñas)</span></p>
+    <div class="cards">
+      @for (resena of resenas; track resena.nroResena) {
+        <article class="card">
+          <h3>{{ resena.puntaje }} ★ · {{ resena.cliente }}</h3>
+          @if (resena.comentario) {
+            <p>{{ resena.comentario }}</p>
+          }
+          <p class="text-muted">{{ resena.fecha }}</p>
+        </article>
+      }
+    </div>
+  } @else {
+    <p class="text-muted" i18n>Todavía no hay reseñas. Podés dejar la tuya desde "Mis reservas y pedidos" después de tu visita.</p>
+  }
 </section>

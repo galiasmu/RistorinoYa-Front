@@ -1,0 +1,21 @@
+<h2 mat-dialog-title i18n>Dejar reseña de {{ codigo }}</h2>
+<form [formGroup]="form" (ngSubmit)="aceptar()">
+  <div mat-dialog-content>
+    <div class="form-field">
+      <label for="puntaje" i18n>Puntaje</label>
+      <select id="puntaje" formControlName="puntaje">
+        @for (puntaje of puntajes; track puntaje) {
+          <option [ngValue]="puntaje">{{ puntaje }} ★</option>
+        }
+      </select>
+    </div>
+    <div class="form-field">
+      <label for="comentario" i18n>Comentario</label>
+      <textarea id="comentario" rows="4" formControlName="comentario"></textarea>
+    </div>
+  </div>
+  <div mat-dialog-actions align="end">
+    <button type="button" mat-button (click)="cancelar()" i18n>Cancelar</button>
+    <button type="submit" mat-button [disabled]="form.invalid" i18n>Enviar</button>
+  </div>
+</form>

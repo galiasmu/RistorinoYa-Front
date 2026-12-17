@@ -2,7 +2,6 @@ import { CommonModule } from '@angular/common';
 import { Component, OnInit, signal } from '@angular/core';
 import { ActivatedRoute, Router, RouterModule } from '@angular/router';
 import { IContenido } from '../../api/models/i-contenido';
-import { AuthService } from '../../../core/services/auth-service';
 
 
 @Component({
@@ -15,7 +14,7 @@ import { AuthService } from '../../../core/services/auth-service';
 
 export class PromotionDetailComponent implements OnInit {
 
-  constructor(private _route: ActivatedRoute, private _router: Router, private _auth: AuthService) {
+  constructor(private _route: ActivatedRoute, private _router: Router) {
   }
 
   loading = signal(false);
@@ -36,16 +35,11 @@ export class PromotionDetailComponent implements OnInit {
     this._router.navigateByUrl('/');
   }
 
-  // Para reservar hay que estar logueado: si no, primero va al login y después vuelve al destino
+  // Req 14: la grilla se ve sin sesión; el login se pide al confirmar la reserva
   reservar(promo: IContenido): void {
     const destino = promo.nroSucursal
       ? `/reservar/${promo.nroRestaurante}/${promo.nroSucursal}`
       : `/restaurantes/${promo.nroRestaurante}`;
-
-    if (this._auth.logueado()) {
-      this._router.navigateByUrl(destino);
-    } else {
-      this._router.navigate(['/login'], { queryParams: { returnUrl: destino } });
-    }
+    this._router.navigateByUrl(destino);
   }
 }
