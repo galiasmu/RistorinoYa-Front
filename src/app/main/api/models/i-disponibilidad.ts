@@ -1,3 +1,4 @@
+// Modelo de un turno disponible: grilla de la página de reserva
 export interface IDisponibilidad {
   nroSucursal: number;
   codZona: number;

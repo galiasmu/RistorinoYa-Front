@@ -1,3 +1,4 @@
+// Modelo de una promo con texto de IA: pantalla de contenidos del admin
 export interface IContenidoAdmin {
   nroRestaurante: number;
   razonSocial: string;

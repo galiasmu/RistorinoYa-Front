@@ -10,6 +10,7 @@ import { IPedidoResponse } from '../../api/models/i-pedido';
 import { AuthService } from '../../../core/services/auth-service';
 import { MapaPipe } from '../../../shared/pipes/mapa-pipe';
 
+// Página /pedir: arma un pedido para retirar con el menú, la fecha y la hora
 @Component({
   selector: 'app-pedido-page',
   imports: [ReactiveFormsModule, RouterModule, MapaPipe],

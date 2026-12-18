@@ -4,6 +4,7 @@ import type { IResourceMethodObservable } from '@ngx-resource/core';
 import { IContenidoAdmin } from '../models/i-contenido-admin';
 import { environment } from '../../../../environments/environment';
 
+// Resource de /admin/contenidos: lo usa la pantalla de contenidos del admin
 @Injectable()
 @ResourceParams({
   pathPrefix: `${environment.apiUrl}/admin/contenidos`

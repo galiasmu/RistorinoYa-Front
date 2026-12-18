@@ -4,6 +4,7 @@ import { MAT_DIALOG_DATA, MatDialogModule, MatDialogRef } from '@angular/materia
 import { MatButtonModule } from '@angular/material/button';
 import type { IReservaCliente } from '../../api/models/i-reserva';
 
+// Modal de modificar reserva: nueva fecha, hora y comensales (Mis reservas)
 @Component({
   selector: 'app-modal-modificar-reserva',
   imports: [

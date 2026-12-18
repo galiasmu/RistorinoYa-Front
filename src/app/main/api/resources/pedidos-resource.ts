@@ -4,6 +4,7 @@ import type { IResourceMethodObservable } from '@ngx-resource/core';
 import { IItemPedido, IPedidoCliente, IPedidoRequest, IPedidoResponse } from '../models/i-pedido';
 import { environment } from '../../../../environments/environment';
 
+// Resource de /pedidos: lo usan la página de pedido y Mis reservas
 @Injectable()
 @ResourceParams({
   pathPrefix: `${environment.apiUrl}/pedidos`

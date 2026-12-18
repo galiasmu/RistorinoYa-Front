@@ -7,6 +7,7 @@ import { IBarrio } from '../models/i-barrio';
 import { IEstadoReserva } from '../models/i-estado-reserva';
 import { environment } from '../../../../environments/environment';
 
+// Resource de /catalogo: lo usan los resolvers de preferencias, localidades, barrios y estados
 @Injectable()
 @ResourceParams({
   pathPrefix: `${environment.apiUrl}/catalogo`

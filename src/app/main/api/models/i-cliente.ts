@@ -1,3 +1,4 @@
+// Modelos del cliente: perfil, usuarios del admin, cambio y recuperación de clave
 export interface ICliente {
   nroCliente: number;
   apellido: string;

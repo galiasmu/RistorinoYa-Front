@@ -1,3 +1,4 @@
+// Modelos de la reserva: página de reserva, Mis reservas y modal de modificar reserva
 export interface IReservaRequest {
   nroRestaurante: number;
   nroSucursal: number;

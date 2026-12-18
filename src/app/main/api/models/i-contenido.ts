@@ -1,3 +1,4 @@
+// Modelo de una promo vigente: portada, ficha y detalle de la promo
 export interface IContenido {
   nroRestaurante: number;
   nroIdioma: number;

@@ -11,6 +11,7 @@ import { AuthService } from '../../../core/services/auth-service';
 import { IPlato } from '../../api/models/i-plato';
 import { IResena } from '../../api/models/i-resena';
 
+// Ficha del restaurante: sucursales, promos, menú, reseñas y favorito
 @Component({
   selector: 'app-restaurante-page',
   imports: [ReactiveFormsModule, RouterModule, MapaPipe, PromotionCardComponent],

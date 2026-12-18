@@ -8,6 +8,7 @@ import { environment } from '../../../../environments/environment';
 import { IPlato } from '../models/i-plato';
 import { IResena } from '../models/i-resena';
 
+// Resource de /restaurantes: lista, ficha, sucursales, menú, reseñas y disponibilidad
 @Injectable()
 @ResourceParams({
   pathPrefix: `${environment.apiUrl}/restaurantes`

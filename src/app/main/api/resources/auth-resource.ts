@@ -6,6 +6,7 @@ import { ISesion } from '../../../core/models/i-sesion';
 import { IRecuperarClave } from '../models/i-cliente';
 import { environment } from '../../../../environments/environment';
 
+// Resource de /auth: login, registro, recuperar clave y logout (menú lateral)
 @Injectable()
 @ResourceParams({
   pathPrefix: `${environment.apiUrl}/auth`

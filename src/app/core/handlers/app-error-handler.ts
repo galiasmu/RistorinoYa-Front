@@ -2,6 +2,7 @@ import { ErrorHandler, Injectable, inject, isDevMode, NgZone } from '@angular/co
 import { IMessage } from '../models/i-message';
 import { AppMessageService } from '../services/app-message-service';
 
+// Manejador global de errores: muestra en un cartel los errores que no se manejaron
 @Injectable()
 export class AppErrorHandler implements ErrorHandler {
 

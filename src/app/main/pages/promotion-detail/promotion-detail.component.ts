@@ -4,6 +4,7 @@ import { ActivatedRoute, Router, RouterModule } from '@angular/router';
 import { IContenido } from '../../api/models/i-contenido';
 
 
+// Detalle de una promo: con botón para reservar en esa sucursal
 @Component({
   selector: 'rs-promotion-detail',
   standalone: true,

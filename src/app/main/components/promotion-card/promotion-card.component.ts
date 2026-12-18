@@ -3,6 +3,7 @@ import { Router } from '@angular/router';
 import { IContenido } from '../../api/models/i-contenido';
 import { ContenidosResource } from '../../api/resources/contenidos-resource';
 
+// Tarjeta de una promo: en la portada; al tocarla registra el clic y abre el detalle
 @Component({
   selector: 'rs-promotion-card',
   standalone: true,

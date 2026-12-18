@@ -4,6 +4,7 @@ import { MAT_DIALOG_DATA, MatDialogModule, MatDialogRef } from '@angular/materia
 import { MatButtonModule } from '@angular/material/button';
 import type { IMessage } from '../../models/i-message';
 
+// Cartel de mensajes: lo abre AppMessageService para mostrar errores
 @Component({
   selector: 'app-message-dialog',
   imports: [

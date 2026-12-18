@@ -4,6 +4,7 @@ import type { IResourceMethodObservable } from '@ngx-resource/core';
 import { IRestauranteAdmin } from '../models/i-restaurante-admin';
 import { environment } from '../../../../environments/environment';
 
+// Resource de /admin/restaurantes: lo usan las pantallas de restaurantes y de contenidos del admin
 @Injectable()
 @ResourceParams({
   pathPrefix: `${environment.apiUrl}/admin/restaurantes`

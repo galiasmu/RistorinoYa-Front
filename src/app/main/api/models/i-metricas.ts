@@ -1,3 +1,4 @@
+// Modelos de las métricas: pantalla de métricas del admin
 export interface IMetricaRestaurante {
   nroRestaurante: number;
   razonSocial: string;

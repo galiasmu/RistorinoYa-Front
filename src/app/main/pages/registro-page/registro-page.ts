@@ -9,6 +9,7 @@ import { IValorPreferencia } from '../../api/models/i-valor-preferencia';
 import { ILocalidad } from '../../api/models/i-localidad';
 import { IPreferenciaCliente } from '../../api/models/i-registro';
 
+// Página de registro (Req 1): alta con preferencias; después hace login
 @Component({
   selector: 'app-registro-page',
   imports: [ReactiveFormsModule, RouterModule],

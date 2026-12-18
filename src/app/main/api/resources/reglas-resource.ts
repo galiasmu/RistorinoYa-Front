@@ -4,6 +4,7 @@ import type { IResourceMethodObservable } from '@ngx-resource/core';
 import { IRegla } from '../models/i-regla';
 import { environment } from '../../../../environments/environment';
 
+// Resource de /admin/reglas: lo usa la pantalla de configuración del admin
 @Injectable()
 @ResourceParams({
   pathPrefix: `${environment.apiUrl}/admin/reglas`

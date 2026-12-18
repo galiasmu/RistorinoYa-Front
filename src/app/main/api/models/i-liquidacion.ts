@@ -1,3 +1,4 @@
+// Modelo de una fila de liquidación: pantalla de liquidación
 export interface ILiquidacion {
   nroRestaurante: number;
   razonSocial: string;

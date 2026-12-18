@@ -1,3 +1,4 @@
+// Modelos de la reseña: reseñas de la ficha y modal de reseña
 export interface IResena {
   nroResena: number;
   cliente: string;
