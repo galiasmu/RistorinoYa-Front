@@ -1,0 +1,35 @@
+<section class="page">
+  <h1 i18n>Recomendado para vos</h1>
+  <p class="text-muted" i18n>Restaurantes elegidos por la IA según las preferencias de tu perfil.</p>
+
+  <p class="acciones">
+    <button class="btn" type="button" (click)="generar()" [disabled]="generando()">
+      @if (generando()) {
+        <span i18n>Generando…</span>
+      } @else {
+        <span i18n>Generar recomendaciones nuevas</span>
+      }
+    </button>
+    <a class="btn btn-outline" routerLink="/perfil" i18n>Cambiar mis preferencias</a>
+  </p>
+
+  @if (error()) {
+    <div class="alert">{{ error() }}</div>
+  }
+
+  @if (lista().length > 0) {
+    <div class="cards">
+      @for (recomendacion of lista(); track recomendacion.nroRestaurante) {
+        <article class="card">
+          <h3>{{ recomendacion.razonSocial }}</h3>
+          <p>{{ recomendacion.motivo }}</p>
+          <a class="btn" [routerLink]="['/restaurantes', recomendacion.nroRestaurante]" i18n>Ver restaurante</a>
+        </article>
+      }
+    </div>
+  } @else {
+    <div class="card">
+      <p class="text-muted" i18n>Todavía no tenés recomendaciones. Tocá "Generar recomendaciones nuevas".</p>
+    </div>
+  }
+</section>

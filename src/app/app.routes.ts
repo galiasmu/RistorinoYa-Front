@@ -21,6 +21,7 @@ import { perfilResolver } from './main/resolvers/perfil-resolver';
 import { preferenciasClienteResolver } from './main/resolvers/preferencias-clientes-resolver';
 import { barriosResolver } from './main/resolvers/barrios-resolver';
 import { favoritosResolver } from './main/resolvers/favoritos-resolver';
+import { recomendacionesResolver } from './main/resolvers/recomendaciones-resolver';
 import { adminGuard } from './main/guards/admin-guard';
 import { AdminClientesResource } from './main/api/resources/admin-clientes-resource';
 import { AdminRestaurantesResource } from './main/api/resources/admin-restaurantes-resource';
@@ -97,6 +98,14 @@ export const routes: Routes = [
     canActivate: [authGuard],
     resolve: { estados: estadosReservasResolver },
     providers: [ReservasResource, CatalogoResource, PedidosResource, ResenasResource, RestaurantesResource]
+  },
+  // Req 13: recomendaciones de la IA para el cliente logueado
+  {
+    path: 'recomendaciones',
+    loadComponent: () => import('./main/pages/recomendaciones-page/recomendaciones-page').then(m => m.RecomendacionesPage),
+    canActivate: [authGuard],
+    resolve: { recomendaciones: recomendacionesResolver },
+    providers: [ClientesResource]
   },
   {
     path: 'perfil',

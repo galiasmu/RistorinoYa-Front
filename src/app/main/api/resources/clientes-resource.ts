@@ -5,6 +5,7 @@ import { ICambioClave, ICliente } from '../models/i-cliente';
 import { environment } from '../../../../environments/environment';
 import { IPreferenciaCliente } from '../models/i-registro';
 import { IRestaurante } from '../models/i-restaurante';
+import { IRecomendacion } from '../models/i-recomendacion';
 
 @Injectable()
 @ResourceParams({
@@ -46,4 +47,11 @@ export class ClientesResource extends Resource {
 
   @ResourceAction({ method: ResourceRequestMethod.Delete, path: '/me/favoritos/{!nroRestaurante}' })
   declare quitarFavorito: IResourceMethodObservable<{nroRestaurante: number}, void>;
+
+  // Req 13 y 36: recomendaciones de la IA (GET trae las guardadas, POST le pide nuevas a la IA)
+  @ResourceAction({ method: ResourceRequestMethod.Get, path: '/me/recomendaciones', responseBodyType: ResourceResponseBodyType.Json })
+  declare getRecomendaciones: IResourceMethodObservable<void, IRecomendacion[]>;
+
+  @ResourceAction({ method: ResourceRequestMethod.Post, path: '/me/recomendaciones', responseBodyType: ResourceResponseBodyType.Json })
+  declare generarRecomendaciones: IResourceMethodObservable<void, IRecomendacion[]>;
 }

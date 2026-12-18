@@ -156,7 +156,7 @@
         <source>Ver restaurante</source><target state="final">View restaurant</target>
         
         
-      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/busqueda-page/busqueda-page.html</context><context context-type="linenumber">11</context></context-group><context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/filtros-page/filtros-page.html</context><context context-type="linenumber">38</context></context-group><context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/restaurantes-page/restaurantes-page.html</context><context context-type="linenumber">9</context></context-group></trans-unit><trans-unit id="5379196306172170620" datatype="html">
+      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/busqueda-page/busqueda-page.html</context><context context-type="linenumber">11</context></context-group><context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/filtros-page/filtros-page.html</context><context context-type="linenumber">38</context></context-group><context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/recomendaciones-page/recomendaciones-page.html</context><context context-type="linenumber">26</context></context-group><context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/restaurantes-page/restaurantes-page.html</context><context context-type="linenumber">9</context></context-group></trans-unit><trans-unit id="5379196306172170620" datatype="html">
         <source>Reservar</source><target state="final">Book</target>
         
         
@@ -210,7 +210,7 @@
         <source>Iniciar sesión</source><target state="final">Log in</target>
         
         
-      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/login-page/login-page.html</context><context context-type="linenumber">2</context></context-group><context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/recuperar-clave-page/recuperar-clave-page.html</context><context context-type="linenumber">6</context></context-group><context-group purpose="location"><context context-type="sourcefile">src/app/shared/components/sidenav/sidenav.html</context><context context-type="linenumber">30</context></context-group></trans-unit><trans-unit id="8513757866513506702" datatype="html">
+      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/login-page/login-page.html</context><context context-type="linenumber">2</context></context-group><context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/recuperar-clave-page/recuperar-clave-page.html</context><context context-type="linenumber">6</context></context-group><context-group purpose="location"><context context-type="sourcefile">src/app/shared/components/sidenav/sidenav.html</context><context context-type="linenumber">31</context></context-group></trans-unit><trans-unit id="8513757866513506702" datatype="html">
         <source>Ingresá con tu correo para reservar y ver tus reservas.</source><target state="final">Log in with your email to book and see your reservations.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/main/pages/login-page/login-page.html</context>
@@ -931,7 +931,49 @@
       <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/promotion-detail/promotion-detail.component.html</context><context context-type="linenumber">70</context></context-group></trans-unit><trans-unit id="8841236845508281123" datatype="html">
         <source>Cargando la promoción…</source><target state="final">Loading the promotion…</target>
         
-      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/promotion-detail/promotion-detail.component.html</context><context context-type="linenumber">74</context></context-group></trans-unit><trans-unit id="1735566630094536925" datatype="html">
+      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/promotion-detail/promotion-detail.component.html</context><context context-type="linenumber">74</context></context-group></trans-unit><trans-unit id="9095264340969493793" datatype="html">
+        <source>Recomendado para vos</source><target state="final">Recommended for you</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/main/pages/recomendaciones-page/recomendaciones-page.html</context>
+          <context context-type="linenumber">2,3</context>
+        </context-group>
+      </trans-unit><trans-unit id="8986069283863952091" datatype="html">
+        <source>Restaurantes elegidos por la IA según las preferencias de tu perfil.</source><target state="final">Restaurants picked by the AI based on your profile preferences.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/main/pages/recomendaciones-page/recomendaciones-page.html</context>
+          <context context-type="linenumber">3,5</context>
+        </context-group>
+      </trans-unit><trans-unit id="378781101181427302" datatype="html">
+        <source>Generando…</source><target state="final">Generating…</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/main/pages/recomendaciones-page/recomendaciones-page.html</context>
+          <context context-type="linenumber">8,9</context>
+        </context-group>
+      </trans-unit><trans-unit id="4761444046507635739" datatype="html">
+        <source>Generar recomendaciones nuevas</source><target state="final">Get new recommendations</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/main/pages/recomendaciones-page/recomendaciones-page.html</context>
+          <context context-type="linenumber">10,11</context>
+        </context-group>
+      </trans-unit><trans-unit id="2645280577080287077" datatype="html">
+        <source>Cambiar mis preferencias</source><target state="final">Change my preferences</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/main/pages/recomendaciones-page/recomendaciones-page.html</context>
+          <context context-type="linenumber">13,14</context>
+        </context-group>
+      </trans-unit><trans-unit id="9171184981268903008" datatype="html">
+        <source>Todavía no tenés recomendaciones. Tocá "Generar recomendaciones nuevas".</source><target state="final">You have no recommendations yet. Tap "Get new recommendations".</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/main/pages/recomendaciones-page/recomendaciones-page.html</context>
+          <context context-type="linenumber">32,33</context>
+        </context-group>
+      </trans-unit><trans-unit id="6784374262528477572" datatype="html">
+        <source>No pudimos generar las recomendaciones. Probá de nuevo en un rato.</source><target state="final">We couldn't generate your recommendations. Please try again later.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/main/pages/recomendaciones-page/recomendaciones-page.ts</context>
+          <context context-type="linenumber">35</context>
+        </context-group>
+      </trans-unit><trans-unit id="1735566630094536925" datatype="html">
         <source>Recuperar clave</source><target state="final">Recover password</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/main/pages/recuperar-clave-page/recuperar-clave-page.html</context>
@@ -1483,7 +1525,7 @@
         <source>Mi perfil</source><target state="final">My profile</target>
         
         
-      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/perfil-page/perfil-page.html</context><context context-type="linenumber">2</context></context-group><context-group purpose="location"><context context-type="sourcefile">src/app/shared/components/sidenav/sidenav.html</context><context context-type="linenumber">27</context></context-group></trans-unit><trans-unit id="1763862770933945720" datatype="html">
+      <context-group purpose="location"><context context-type="sourcefile">src/app/main/pages/perfil-page/perfil-page.html</context><context context-type="linenumber">2</context></context-group><context-group purpose="location"><context context-type="sourcefile">src/app/shared/components/sidenav/sidenav.html</context><context context-type="linenumber">28</context></context-group></trans-unit><trans-unit id="1763862770933945720" datatype="html">
         <source>Revisá y actualizá tus datos personales.</source><target state="final">Review and update your personal details.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/main/pages/perfil-page/perfil-page.html</context>
@@ -1734,10 +1776,16 @@
       </trans-unit><trans-unit id="727615537020395389" datatype="html">
         <source>Descubrir</source><target state="final">Discover</target>
         
-      <context-group purpose="location"><context context-type="sourcefile">src/app/shared/components/sidenav/sidenav.html</context><context context-type="linenumber">18</context></context-group></trans-unit><trans-unit id="1294390259244223882" datatype="html">
+      <context-group purpose="location"><context context-type="sourcefile">src/app/shared/components/sidenav/sidenav.html</context><context context-type="linenumber">18</context></context-group></trans-unit><trans-unit id="6657095848507026396" datatype="html">
+        <source>Para vos</source><target state="final">For you</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/components/sidenav/sidenav.html</context>
+          <context context-type="linenumber">22,23</context>
+        </context-group>
+      </trans-unit><trans-unit id="1294390259244223882" datatype="html">
         <source>Cerrar sesión</source><target state="final">Log out</target>
         
-      <context-group purpose="location"><context context-type="sourcefile">src/app/shared/components/sidenav/sidenav.html</context><context context-type="linenumber">28</context></context-group></trans-unit>
+      <context-group purpose="location"><context context-type="sourcefile">src/app/shared/components/sidenav/sidenav.html</context><context context-type="linenumber">29</context></context-group></trans-unit>
       
       
       
